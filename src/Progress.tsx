@@ -161,8 +161,8 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
     if (!entries.length) { setSauNotice('Não encontramos códigos de disciplina no texto colado.'); return }
     const remaining = new Set(entries.map((entry) => entry.code))
     // O que não aparece em "Falta Cursar" já foi cumprido.
-    const completed = curriculum!.items.filter((item) => !remaining.has(item.code)).map((item) => item.id)
-    const notInCurriculum = entries.filter((entry) => !curriculum!.items.some((item) => item.code === entry.code)).length
+    const completed = curriculum!.items.filter((item) => !item.code.split('/').some((code) => remaining.has(code))).map((item) => item.id)
+    const notInCurriculum = entries.filter((entry) => !curriculum!.items.some((item) => item.code.split('/').includes(entry.code))).length
     setState({ completed: [...completed, ...others] })
     const met = entries.filter((entry) => entry.prerequisiteMet).map((entry) => entry.code)
     setPicks(Object.fromEntries(met.map((code) => [code, true])))
@@ -257,6 +257,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
           })}
         </section>
       })}</div>
+      {curriculum.note && <p className="progress-disclaimer"><Icon name="info" size={14} />{curriculum.note}</p>}
       <p className="progress-disclaimer"><Icon name="info" size={14} />Pré-requisitos copiados das ementas da PUC-Rio em {data.updated.split('-').reverse().join('/')}. Confira no SAU antes da matrícula: equivalências, quebras de pré-requisito e nivelamentos não são verificados aqui.</p>
     </section>
     <dialog ref={dialog} className="detail-dialog progress-dialog" aria-label={detailCode ? `Detalhes de ${detailCode}` : 'Detalhes'} onCancel={() => setDetail(null)} onClick={(event) => { if (event.target === dialog.current) setDetail(null) }}>

@@ -13,12 +13,12 @@ export interface RawProgressData {
   curriculos: {
     atualizado: string
     grupos: Record<string, { nome: string; membros: string[] }>
-    cursos: { id: string; nome: string; centro: string; fonte: string; curriculos: { id: string; nome: string; creditosTotais: number; periodos: { periodo: number; itens: [string, number][] }[] }[] }[]
+    cursos: { id: string; nome: string; centro: string; fonte: string; curriculos: { id: string; nome: string; creditosTotais: number; nota?: string; periodos: { periodo: number; itens: [string, number][] }[] }[] }[]
   }
 }
 export interface CourseInfo { code: string; name: string; credits: number; pre: Dnf; co: Dnf; preText: string; coText: string }
 export interface CurriculumItem { id: string; code: string; credits: number; period: number; group: boolean }
-export interface Curriculum { id: string; name: string; totalCredits: number; items: CurriculumItem[] }
+export interface Curriculum { id: string; name: string; totalCredits: number; note?: string; items: CurriculumItem[] }
 export interface Program { id: string; name: string; center: string; source: string; curricula: Curriculum[] }
 export interface ProgressData { updated: string; courses: Record<string, CourseInfo>; groups: Record<string, { name: string; members: string[] }>; programs: Program[] }
 export interface ProgressState {
@@ -89,7 +89,7 @@ export function buildProgressData(raw: RawProgressData): ProgressData {
   const programs = raw.curriculos.cursos.map((program) => ({
     id: program.id, name: program.nome, center: program.centro, source: program.fonte,
     curricula: program.curriculos.map((curriculum) => ({
-      id: curriculum.id, name: curriculum.nome, totalCredits: curriculum.creditosTotais,
+      id: curriculum.id, name: curriculum.nome, totalCredits: curriculum.creditosTotais, note: curriculum.nota,
       items: curriculum.periodos.flatMap((period) => period.itens.map(([code, credits], index) => {
         const group = code in groups
         // Um grupo (ex.: Eletivas de Orientação) pode aparecer em vários períodos: cada vaga é um item próprio.

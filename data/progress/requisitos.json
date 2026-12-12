@@ -1,10 +1,88 @@
 {
   "_formato": "Pré e co-requisitos copiados das ementas da PUC-Rio (ementa.aspx?cd=CODIGO). Sintaxe: '|' = ou, '&' = e, parênteses agrupam. Átomos: código da disciplina (INF1010), '120cr' (créditos mínimos), 'NIVEL:PORTUGUÊS:3' (nivelamento/nível). Vazio = sem requisito. Co-requisito: cursar junto ou já ter cursado.",
   "disciplinas": {
+    "ADM1006": {
+      "nome": "Introdução à Análise Administrativa",
+      "creditos": 4,
+      "pre": "ADM1005 | ADM1010 | ADM1951 | ENG1021",
+      "co": ""
+    },
+    "ADM1010": {
+      "nome": "Análise Empresarial",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1019": {
+      "nome": "Introdução a Finanças",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CRE1100": {
+      "nome": "O Humano e o Fenômeno Religioso",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CRE1141": {
+      "nome": "Ética Cristã",
+      "creditos": 2,
+      "pre": "CRE1112 | CRE1115 | CRE1116 | CRE1117 | CRE1118 | CRE1127 | TEO1230 | TEO1242 | TEO1245 | TEO1246 | TEO1322 | TEO1328",
+      "co": ""
+    },
+    "CRE1172": {
+      "nome": "Ética Profissional",
+      "creditos": 2,
+      "pre": "CRE1141 & 80cr",
+      "co": ""
+    },
+    "CRE1175": {
+      "nome": "Ética Socioambiental e Direitos Humanos",
+      "creditos": 2,
+      "pre": "CRE1141 & 100cr",
+      "co": ""
+    },
     "CRE1200": {
       "nome": "O Humano e o Fenômeno Religioso",
       "creditos": 4,
       "pre": "",
+      "co": ""
+    },
+    "CRE1212": {
+      "nome": "O Cristianismo e as Grandes Religiões",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1215": {
+      "nome": "Cristianismo e Judaísmo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1216": {
+      "nome": "Bíblia e Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1217": {
+      "nome": "Cristianismo e Diálogo com o Mundo Moderno",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1218": {
+      "nome": "Cristianismo e Problemas Sociais",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1227": {
+      "nome": "O Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
       "co": ""
     },
     "CRE1241": {
@@ -259,6 +337,18 @@
       "pre": "FIS1041 | FIS1071 | FIS4002",
       "co": ""
     },
+    "INF1007": {
+      "nome": "Programação II",
+      "creditos": 4,
+      "pre": "INF1005 | INF1025",
+      "co": ""
+    },
+    "INF1008": {
+      "nome": "Introdução à Arquitetura de Computadores",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
     "INF1009": {
       "nome": "Lógica para Computação",
       "creditos": 4,
@@ -281,6 +371,12 @@
       "nome": "Modelagem de Dados",
       "creditos": 2,
       "pre": "",
+      "co": ""
+    },
+    "INF1013": {
+      "nome": "Modelagem de Software",
+      "creditos": 4,
+      "pre": "INF1012 & (INF1337 | INF1636)",
       "co": ""
     },
     "INF1014": {
@@ -307,10 +403,34 @@
       "pre": "INF1006 | INF1007 | INF1037",
       "co": ""
     },
+    "INF1020": {
+      "nome": "Princípios de Sistemas de Informação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1021": {
+      "nome": "Princípios de Governança em TI",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
     "INF1022": {
       "nome": "Analisadores Léxicos e Sintáticos",
       "creditos": 4,
       "pre": "(INF1007 & INF1009) | (INF1009 & INF1037)",
+      "co": ""
+    },
+    "INF1023": {
+      "nome": "Gerenciamento de Serviços em TI",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1025": {
+      "nome": "Introdução à Programação",
+      "creditos": 4,
+      "pre": "",
       "co": ""
     },
     "INF1027": {
@@ -379,6 +499,12 @@
       "pre": "INF1027 & INF1383 & INF1636",
       "co": ""
     },
+    "INF1301": {
+      "nome": "Programação Modular",
+      "creditos": 4,
+      "pre": "INF1006 | INF1007 | INF1037 | INF1089 | INF1318 | INF1389 | INF1620",
+      "co": ""
+    },
     "INF1304": {
       "nome": "Distribuição e Concorrência",
       "creditos": 4,
@@ -389,6 +515,12 @@
       "nome": "Sistemas Operacionais",
       "creditos": 4,
       "pre": "INF1008 | INF1018 | INF1315",
+      "co": ""
+    },
+    "INF1317": {
+      "nome": "Redes de Computadores",
+      "creditos": 4,
+      "pre": "INF1019 | INF1316",
       "co": ""
     },
     "INF1340": {
@@ -451,6 +583,30 @@
       "pre": "INF1026 | INF1337 | INF1636",
       "co": ""
     },
+    "INF1408": {
+      "nome": "Análise de Processos",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1410": {
+      "nome": "Gerência de Projeto em Informática",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1413": {
+      "nome": "Teste de Software",
+      "creditos": 4,
+      "pre": "INF1301",
+      "co": ""
+    },
+    "INF1414": {
+      "nome": "Qualidade de Software",
+      "creditos": 4,
+      "pre": "INF1413",
+      "co": ""
+    },
     "INF1416": {
       "nome": "Segurança da Informação",
       "creditos": 4,
@@ -461,6 +617,12 @@
       "nome": "Análise Numérica I",
       "creditos": 4,
       "pre": "(INF1007 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "INF1626": {
+      "nome": "Linguagens Formais e Autômatos",
+      "creditos": 4,
+      "pre": "(FIL1304 & (INF1001 | INF1004 | INF1005 | INF1025)) | ((INF1009 | MAT1082) & (INF1004 | INF1005 | INF1025 | INF1381))",
       "co": ""
     },
     "INF1631": {
@@ -517,9 +679,33 @@
       "pre": "INF1372 | INF1390 | (INF1405 & INF1411) | INF1915 | INF1950",
       "co": ""
     },
+    "JUR1809": {
+      "nome": "Direito do Autor",
+      "creditos": 2,
+      "pre": "100cr | ART1021 | ART1022 | JUR1802 | JUR1831",
+      "co": ""
+    },
     "LET1920": {
       "nome": "Compreensão e Produção de Texto Técnico",
       "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1161": {
+      "nome": "Cálculo de Uma Variável",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1162": {
+      "nome": "Cálculo a Várias Variáveis I",
+      "creditos": 4,
+      "pre": "MAT1158 | MAT1161 | MAT1181 | MAT1341",
+      "co": ""
+    },
+    "MAT1260": {
+      "nome": "Álgebra Linear I",
+      "creditos": 4,
       "pre": "",
       "co": ""
     },

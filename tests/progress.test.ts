@@ -26,7 +26,9 @@ test('requisitos: "ou", "e" e parênteses viram alternativas (DNF)', () => {
 
 test('dados: toda expressão é válida e todo item do currículo tem requisitos e créditos coerentes', () => {
   for (const program of data.programs) for (const curriculum of program.curricula) {
-    assert.equal(curriculum.items.reduce((sum, item) => sum + item.credits, 0), curriculum.totalCredits, `${curriculum.id}: soma de créditos`)
+    const sum = curriculum.items.reduce((total, item) => total + item.credits, 0)
+    if (curriculum.note) assert.ok(sum <= curriculum.totalCredits, `${curriculum.id}: soma de créditos`)
+    else assert.equal(sum, curriculum.totalCredits, `${curriculum.id}: soma de créditos (explique diferenças em "nota")`)
     for (const item of curriculum.items) {
       if (item.group) { assert.ok(data.groups[item.code], `grupo ${item.code}`); continue }
       assert.ok(data.courses[item.code], `${curriculum.id}: falta ${item.code} em requisitos.json`)
