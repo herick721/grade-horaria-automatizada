@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 import type { Block, Course, Dataset, Preferences, Section, SolveResult } from './types.ts'
 import { searchCourses } from './solver.ts'
 import { Calendar, Icon } from './ui.tsx'
+import { Progress } from './Progress.tsx'
 import { COLORS, DAYS, SHORT_DAYS, duration, sectionTimes, time } from './format.ts'
 import './App.css'
 
@@ -36,6 +37,7 @@ function App() {
   const [dataset, setDataset] = useState<Dataset | null>(null)
   const [dataError, setDataError] = useState(false)
   const [config, setConfig] = useState<Config>(restoreConfig)
+  const [view, setView] = useState<'planner' | 'progress'>(() => location.hash === '#progresso' ? 'progress' : 'planner')
   const [tab, setTab] = useState<'courses' | 'blocks' | 'preferences'>('courses')
   const [query, setQuery] = useState('')
   const [result, setResult] = useState<SolveResult | null>(null)
@@ -67,6 +69,7 @@ function App() {
   }, [])
   useEffect(() => { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(config)) } catch { /* A aplicação também funciona sem armazenamento. */ } }, [config])
   useEffect(() => () => worker.current?.terminate(), [])
+  useEffect(() => { history.replaceState(null, '', view === 'progress' ? '#progresso' : location.pathname + location.search) }, [view])
   useEffect(() => {
     if (details || sourceOpen) dialog.current?.showModal()
     else dialog.current?.close()
@@ -130,6 +133,14 @@ function App() {
     const next = { ...DEFAULT_CONFIG, selected }
     update(next); setTab('courses'); run(next)
   }
+  // Recebe as disciplinas liberadas da aba Meu Progresso e já monta as grades.
+  function sendFromProgress(codes: string[]) {
+    if (!dataset) return
+    const selected = codes.filter((code) => period?.courses.some((course) => course.code === code)).slice(0, 12)
+    const next = { ...config, selected, locks: {} }
+    update(next); setTab('courses'); setView('planner'); setQuery(''); run(next)
+    window.scrollTo({ top: 0 })
+  }
   function saveGrade() {
     if (!grade) return
     const file = JSON.stringify({ application: 'GradeLIA', period: period?.label, source: dataset?.meta.sourceUrl, sourceDate: dataset?.meta.sourceDate, optimalSearchComplete: result?.complete, preferences: config.preferences, blocks: config.blocks, metrics: grade.metrics, courses: grade.sections.map((section) => ({ code: courses.find((course) => course.sections.some((item) => item.id === section.id))?.code, ...section })) }, null, 2)
@@ -143,10 +154,14 @@ function App() {
   return <>
     <header className="app-header">
       <a className="brand" href={import.meta.env.BASE_URL} aria-label="GradeLIA início"><span className="brand-mark"><Icon name="calendar" size={23} /></span>Grade<span>LIA</span></a>
+      <nav className="view-switch" aria-label="Seções do GradeLIA">
+        <button aria-pressed={view === 'planner'} onClick={() => setView('planner')}><Icon name="calendar" size={16} />Montar grade</button>
+        <button aria-pressed={view === 'progress'} onClick={() => setView('progress')}><Icon name="cap" size={16} />Meu progresso</button>
+      </nav>
       <div className="header-label"><span className="live-dot" /> Planejador de horários<span className="hackathon-tag">LIA Impact Lab</span></div>
       <button className="text-button source-button" onClick={() => setSourceOpen(true)}><Icon name="info" /> Sobre os dados</button>
     </header>
-    <main className="app-layout">
+    {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={(id) => update({ ...config, period: id, selected: [], locks: {} })} onSend={sendFromProgress} /> : <main className="app-layout">
       <aside className="planner">
         <div className="planner-intro"><span className="eyebrow">DO SEU JEITO</span><h1>Vamos montar<br />sua grade?</h1><p>Escolha as disciplinas. A gente encontra<br className="desktop-break" /> os horários que combinam com você.</p></div>
         <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => { update({ ...config, period: event.target.value, selected: [], locks: {} }); setQuery('') }}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
@@ -209,7 +224,7 @@ function App() {
         </div>
         <footer className="workspace-footer"><span>Feito para o LIA Impact Lab · PUC-Rio</span><button className="text-button" onClick={() => setSourceOpen(true)}>Oferta histórica, sem integração de matrícula <Icon name="info" size={13} /></button></footer>
       </section>
-    </main>
+    </main>}
     <dialog ref={dialog} className="detail-dialog" aria-label={details ? `Detalhes de ${details.course.code}` : 'Sobre os dados'} onCancel={() => { setDetails(null); setSourceOpen(false) }} onClick={(event) => { if (event.target === dialog.current) { setDetails(null); setSourceOpen(false) } }}><button className="icon-button dialog-close" aria-label="Fechar detalhes" onClick={() => { setDetails(null); setSourceOpen(false) }}><Icon name="close" /></button>
       {details && <><span className="eyebrow">{details.course.code} · OFERTA {period.label}</span><h2>{details.course.name}</h2><div className="detail-tags"><span>Turma {details.section.label}</span><span>{details.section.credits} créditos</span></div><h3>Todos os encontros desta turma</h3><ul className="meeting-list">{details.section.slots.map((slot) => <li key={`${slot.day}/${slot.start}`}><span>{DAYS[slot.day]}</span><strong>{time(slot.start)}–{time(slot.end)}</strong></li>)}</ul><p className="small-muted">A escolha da turma inclui todos esses encontros. Nomes de professores e salas não são exibidos porque a base do case usa identificadores anônimos.</p>{!details.course.catalogMatched && <p className="small-muted">Nome abreviado da oferta: esta disciplina não está no catálogo complementar.</p>}</>}
       {sourceOpen && <><span className="eyebrow">DADOS E LIMITES</span><h2>Uma oferta real.<br />Um recorte transparente.</h2><p>Usamos somente os CSVs oficiais do Case 3 do LIA Impact Lab, com ofertas de 2025.2 e 2026.1. Estes dados foram extraídos em 17/08/2026 e não representam a matrícula atual.</p><div className="source-stats"><div><strong>{dataset.meta.rawRows.toLocaleString('pt-BR')}</strong><span>linhas de origem</span></div><div><strong>{dataset.meta.logicalSlots.toLocaleString('pt-BR')}</strong><span>blocos distintos</span></div></div><p>Linhas repetidas de horário foram agrupadas. {dataset.meta.excluded.length} turmas com encontros internos sobrepostos foram excluídas da busca. O período escolhido contém {period.courses.length.toLocaleString('pt-BR')} disciplinas com turmas utilizáveis.</p><p>Não verificamos pré-requisitos, histórico do aluno, disponibilidade de vagas ou elegibilidade para matrícula. A turma é escolhida sempre por inteiro.</p><a className="source-link" href={dataset.meta.sourceUrl} target="_blank" rel="noreferrer">Ver repositório oficial dos dados <Icon name="arrow" size={16} /></a></>}
