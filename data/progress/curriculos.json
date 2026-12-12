@@ -2,17 +2,130 @@
   "_formato": "Currículos dos cursos de graduação, copiados das páginas de cursos da PUC-Rio (puc-rio.br/ensinopesq/ccg). Cada item de período é um código de disciplina ou de grupo (optativas/eletivas). Grupos em 'grupos'.",
   "atualizado": "2026-12-12",
   "grupos": {
-    "CRE0712": { "nome": "Optativas de Cristianismo", "membros": [] },
-    "ELL0900": { "nome": "Eletivas Livres (dentro/fora do departamento)", "membros": [] },
-    "ELO0900": { "nome": "Eletivas de Orientação", "membros": [] },
-    "EXT0100": { "nome": "Optativas de Extensão", "membros": [] },
-    "JUR0205": { "nome": "Optativas de Direito para CTC", "membros": [] },
-    "FIL0300": { "nome": "Optativa de Filosofia CB-CTC", "membros": [] },
-    "ACP0900": { "nome": "Atividades Complementares", "membros": [] },
-    "INF0377": { "nome": "Optativa de Probabilidade e Estatística", "membros": ["ENG1029", "INF1036"] },
-    "INF0400": { "nome": "Optativas de Ciência da Computação I", "membros": ["INF1011", "INF1038", "INF1304", "INF1340", "INF1370", "INF1407", "INF1761"] },
-    "INF0401": { "nome": "Optativas de Ciência da Computação II", "membros": ["ENG1456", "ENG4456", "INF1016", "INF1341", "INF1350", "INF1374", "INF1377", "INF1608"] },
-    "INF0308": { "nome": "Optativa de Programação Avançada", "membros": ["ENG1419", "ENG4033", "INF1304", "INF1406", "INF1407"] }
+    "CRE0712": {
+      "nome": "Optativas de Cristianismo",
+      "membros": []
+    },
+    "ELL0900": {
+      "nome": "Eletivas Livres (dentro/fora do departamento)",
+      "membros": []
+    },
+    "ELO0900": {
+      "nome": "Eletivas de Orientação",
+      "membros": []
+    },
+    "EXT0100": {
+      "nome": "Optativas de Extensão",
+      "membros": []
+    },
+    "JUR0205": {
+      "nome": "Optativas de Direito para CTC",
+      "membros": []
+    },
+    "FIL0300": {
+      "nome": "Optativa de Filosofia CB-CTC",
+      "membros": []
+    },
+    "ACP0900": {
+      "nome": "Atividades Complementares",
+      "membros": []
+    },
+    "INF0377": {
+      "nome": "Optativa de Probabilidade e Estatística",
+      "membros": [
+        "ENG1029",
+        "INF1036"
+      ]
+    },
+    "INF0400": {
+      "nome": "Optativas de Ciência da Computação I",
+      "membros": [
+        "INF1011",
+        "INF1038",
+        "INF1304",
+        "INF1340",
+        "INF1370",
+        "INF1407",
+        "INF1761"
+      ]
+    },
+    "INF0401": {
+      "nome": "Optativas de Ciência da Computação II",
+      "membros": [
+        "ENG1456",
+        "ENG4456",
+        "INF1016",
+        "INF1341",
+        "INF1350",
+        "INF1374",
+        "INF1377",
+        "INF1608"
+      ]
+    },
+    "INF0308": {
+      "nome": "Optativa de Programação Avançada",
+      "membros": [
+        "ENG1419",
+        "ENG4033",
+        "INF1304",
+        "INF1406",
+        "INF1407"
+      ]
+    },
+    "ENG0425": {
+      "nome": "Optativas de Fundamentos à Eletrônica Digital",
+      "membros": [
+        "ENG4418",
+        "ENG4431"
+      ]
+    },
+    "ENG0434": {
+      "nome": "Optativas de Eletrônica Digital",
+      "membros": [
+        "ENG4413",
+        "ENG4419"
+      ]
+    },
+    "ENG0382": {
+      "nome": "Optativas de Programação Modular",
+      "membros": []
+    },
+    "ENG0383": {
+      "nome": "Optativas de Engenharia de Software",
+      "membros": []
+    },
+    "ENG0558": {
+      "nome": "Optativas de Administração e Economia para Engenheiros",
+      "membros": [
+        "ENG4500",
+        "ENG9500"
+      ]
+    },
+    "INF0312": {
+      "nome": "Optativas de Programação Avançada para Engenharia",
+      "membros": [
+        "INF1304",
+        "INF1406",
+        "INF1407"
+      ]
+    },
+    "INF0303": {
+      "nome": "Optativas de Inteligência Artificial",
+      "membros": [
+        "ENG1456",
+        "ENG4456",
+        "INF1038",
+        "INF1771"
+      ]
+    },
+    "INF0305": {
+      "nome": "Optativas de Computação Científica",
+      "membros": [
+        "INF1032",
+        "INF1608",
+        "INF1761"
+      ]
+    }
   },
   "cursos": [
     {
@@ -26,15 +139,609 @@
           "nome": "Currículo 2023",
           "creditosTotais": 212,
           "periodos": [
-            { "periodo": 1, "itens": [["CRE1200", 4], ["CTC4002", 6], ["INF1009", 4], ["INF1012", 2], ["INF1034", 4], ["LET1920", 2]] },
-            { "periodo": 2, "itens": [["INF1037", 4], ["INF1039", 4], ["INF1403", 4], ["MAT4161", 6], ["MAT4200", 4]] },
-            { "periodo": 3, "itens": [["CRE0712", 4], ["INF1010", 4], ["INF1018", 4], ["INF1040", 4], ["INF1383", 4], ["MAT4162", 4], ["ELL0900", 4]] },
-            { "periodo": 4, "itens": [["INF1032", 4], ["INF1027", 4], ["INF1041", 4], ["INF1316", 4], ["INF1636", 4], ["MAT1320", 4], ["MAT4202", 4]] },
-            { "periodo": 5, "itens": [["CRE1241", 2], ["INF0377", 4], ["INF1022", 4], ["INF1029", 4], ["INF1631", 4], ["INF1643", 4], ["INF1771", 4]] },
-            { "periodo": 6, "itens": [["CRE1275", 2], ["INF0400", 4], ["INF1045", 6], ["INF1014", 1], ["INF1416", 4], ["INF1721", 4], ["INF1920", 1], ["ELO0900", 4]] },
-            { "periodo": 7, "itens": [["INF1015", 4], ["INF0308", 4], ["INF0401", 4], ["INF1950", 2], ["ELO0900", 8], ["EXT0100", 4], ["JUR0205", 2]] },
-            { "periodo": 8, "itens": [["FIL0300", 4], ["INF1951", 2], ["ELO0900", 4], ["ELL0900", 4], ["EXT0100", 8]] },
-            { "periodo": 0, "itens": [["ACP0900", 10]] }
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "CRE1200",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "INF1009",
+                  4
+                ],
+                [
+                  "INF1012",
+                  2
+                ],
+                [
+                  "INF1034",
+                  4
+                ],
+                [
+                  "LET1920",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "INF1037",
+                  4
+                ],
+                [
+                  "INF1039",
+                  4
+                ],
+                [
+                  "INF1403",
+                  4
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "MAT4200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "CRE0712",
+                  4
+                ],
+                [
+                  "INF1010",
+                  4
+                ],
+                [
+                  "INF1018",
+                  4
+                ],
+                [
+                  "INF1040",
+                  4
+                ],
+                [
+                  "INF1383",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "INF1032",
+                  4
+                ],
+                [
+                  "INF1027",
+                  4
+                ],
+                [
+                  "INF1041",
+                  4
+                ],
+                [
+                  "INF1316",
+                  4
+                ],
+                [
+                  "INF1636",
+                  4
+                ],
+                [
+                  "MAT1320",
+                  4
+                ],
+                [
+                  "MAT4202",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "CRE1241",
+                  2
+                ],
+                [
+                  "INF0377",
+                  4
+                ],
+                [
+                  "INF1022",
+                  4
+                ],
+                [
+                  "INF1029",
+                  4
+                ],
+                [
+                  "INF1631",
+                  4
+                ],
+                [
+                  "INF1643",
+                  4
+                ],
+                [
+                  "INF1771",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "INF0400",
+                  4
+                ],
+                [
+                  "INF1045",
+                  6
+                ],
+                [
+                  "INF1014",
+                  1
+                ],
+                [
+                  "INF1416",
+                  4
+                ],
+                [
+                  "INF1721",
+                  4
+                ],
+                [
+                  "INF1920",
+                  1
+                ],
+                [
+                  "ELO0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "INF1015",
+                  4
+                ],
+                [
+                  "INF0308",
+                  4
+                ],
+                [
+                  "INF0401",
+                  4
+                ],
+                [
+                  "INF1950",
+                  2
+                ],
+                [
+                  "ELO0900",
+                  8
+                ],
+                [
+                  "EXT0100",
+                  4
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "INF1951",
+                  2
+                ],
+                [
+                  "ELO0900",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  4
+                ],
+                [
+                  "EXT0100",
+                  8
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-computacao",
+      "nome": "Engenharia de Computação",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_computacao.html",
+      "curriculos": [
+        {
+          "id": "ec-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4021",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "INF1037",
+                  4
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "INF1012",
+                  2
+                ],
+                [
+                  "INF1009",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG0425",
+                  2
+                ],
+                [
+                  "ENG4033",
+                  4
+                ],
+                [
+                  "ENG4420",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "INF1383",
+                  4
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "ENG4402",
+                  2
+                ],
+                [
+                  "MAT4174",
+                  6
+                ],
+                [
+                  "INF1010",
+                  4
+                ],
+                [
+                  "INF1018",
+                  4
+                ],
+                [
+                  "ENG4011",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG0434",
+                  4
+                ],
+                [
+                  "ENG0382",
+                  4
+                ],
+                [
+                  "ENG4051",
+                  4
+                ],
+                [
+                  "ENG4421",
+                  4
+                ],
+                [
+                  "MAT1320",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4061",
+                  4
+                ],
+                [
+                  "ENG4448",
+                  4
+                ],
+                [
+                  "INF1022",
+                  4
+                ],
+                [
+                  "INF1631",
+                  4
+                ],
+                [
+                  "INF1636",
+                  4
+                ],
+                [
+                  "INF1316",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4405",
+                  4
+                ],
+                [
+                  "INF1721",
+                  4
+                ],
+                [
+                  "ENG4451",
+                  4
+                ],
+                [
+                  "INF1643",
+                  4
+                ],
+                [
+                  "INF1027",
+                  4
+                ],
+                [
+                  "ENG0383",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG0558",
+                  4
+                ],
+                [
+                  "INF0312",
+                  4
+                ],
+                [
+                  "INF0303",
+                  4
+                ],
+                [
+                  "INF0305",
+                  4
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4134",
+                  2
+                ],
+                [
+                  "ELL0900",
+                  4
+                ],
+                [
+                  "ELO0900",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "INF1014",
+                  1
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4135",
+                  2
+                ],
+                [
+                  "ENG4153",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  2
+                ],
+                [
+                  "ELO0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
           ]
         }
       ]

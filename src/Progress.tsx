@@ -7,6 +7,8 @@ import './Progress.css'
 
 const STORAGE_KEY = 'gradelia.progress.v1'
 const MAX_COURSES = 12
+/** Pré-seleção: liberadas obrigatórias dos períodos mais antigos, até uma carga típica de semestre. */
+const DEFAULT_PICKS = 8
 const EMENTA_URL = 'https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd='
 const STATUS_LABEL: Record<Status, string> = { done: 'Cursada', available: 'Liberada', corequisite: 'Liberada com co-requisito', blocked: 'Bloqueada', 'open-group': 'Grupo aberto' }
 type Filter = 'all' | 'available' | 'done' | 'blocked'
@@ -41,6 +43,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
   const [detail, setDetail] = useState<CurriculumItem | { code: string } | null>(null)
   const [sauText, setSauText] = useState('')
   const [sauNotice, setSauNotice] = useState('')
+  const [otherCode, setOtherCode] = useState('')
   const dialog = useRef<HTMLDialogElement>(null)
 
   useEffect(() => {
@@ -127,8 +130,15 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
       if ((member.evaluation.status === 'available' || member.evaluation.status === 'corequisite') && !released.some((entry) => entry.code === member.code)) released.push({ code: member.code, evaluation: member.evaluation, optional: true, group: item.code })
     }
   }
-  const picked = (code: string, optional: boolean) => picks[code] ?? (!optional && offered.has(code))
-  const chosen = released.filter((entry) => picked(entry.code, entry.optional) && offered.has(entry.code)).map((entry) => entry.code)
+  const defaultPicks = new Set<string>()
+  const byPeriod = released.filter((entry) => !entry.optional && offered.has(entry.code))
+    .sort((a, b) => (curriculum.items.find((item) => item.id === a.code)!.period || 99) - (curriculum.items.find((item) => item.id === b.code)!.period || 99))
+  for (const entry of byPeriod) {
+    const next = new Set([...defaultPicks, entry.code, ...entry.evaluation.together.filter((code) => offered.has(code))])
+    if (next.size <= DEFAULT_PICKS) for (const code of next) defaultPicks.add(code)
+  }
+  const picked = (code: string) => picks[code] ?? defaultPicks.has(code)
+  const chosen = released.filter((entry) => picked(entry.code) && offered.has(entry.code)).map((entry) => entry.code)
   const toSend = withCorequisites(data, chosen, state, credits).filter((code) => offered.has(code))
   const counts = { done: 0, available: 0, blocked: 0 }
   for (const item of curriculum.items) {
@@ -138,6 +148,14 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
   const periods = [...new Set(curriculum.items.map((item) => item.period))].sort((a, b) => (a || 99) - (b || 99))
   const visible = (status: Status) => filter === 'all' || (filter === 'available' ? status === 'available' || status === 'corequisite' : filter === 'done' ? status === 'done' : status === 'blocked' || status === 'open-group')
 
+  // Disciplinas cursadas fora do currículo (equivalências, códigos antigos, optativas de grupos abertos).
+  const curriculumIds = new Set(curriculum.items.map((item) => item.id))
+  const others = saved.completed.filter((code) => !curriculumIds.has(code) && !preferred.has(code))
+  function addOthers() {
+    const codes = (otherCode.toUpperCase().match(/[A-Z]{3}\s?\d{4}/g) ?? []).map((code) => code.replace(/\s/g, ''))
+    if (codes.length) setState({ completed: [...new Set([...saved!.completed, ...codes])] })
+    setOtherCode('')
+  }
   function importSau() {
     const entries = parseSauText(sauText)
     if (!entries.length) { setSauNotice('Não encontramos códigos de disciplina no texto colado.'); return }
@@ -145,7 +163,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
     // O que não aparece em "Falta Cursar" já foi cumprido.
     const completed = curriculum!.items.filter((item) => !remaining.has(item.code)).map((item) => item.id)
     const notInCurriculum = entries.filter((entry) => !curriculum!.items.some((item) => item.code === entry.code)).length
-    setState({ completed })
+    setState({ completed: [...completed, ...others] })
     const met = entries.filter((entry) => entry.prerequisiteMet).map((entry) => entry.code)
     setPicks(Object.fromEntries(met.map((code) => [code, true])))
     setSauNotice(`${entries.length} disciplinas pendentes lidas; ${completed.length} itens do currículo marcados como cursados.${notInCurriculum ? ` ${notInCurriculum} códigos não estão neste currículo.` : ''}${met.length ? ` ${met.length} com "Cumpriu pré-req" = Sim.` : ''}`)
@@ -180,7 +198,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
           : <div className="release-list">{released.map((entry) => {
             const course = offered.get(entry.code)
             return <label key={entry.code} className={`release-item ${course ? '' : 'not-offered'}`}>
-              <input type="checkbox" disabled={!course} checked={!!course && picked(entry.code, entry.optional)} onChange={(event) => setPicks({ ...picks, [entry.code]: event.target.checked })} />
+              <input type="checkbox" disabled={!course} checked={!!course && picked(entry.code)} onChange={(event) => setPicks({ ...picks, [entry.code]: event.target.checked })} />
               <span>
                 <span className="release-heading"><strong>{entry.code}</strong>{entry.optional && <span className="optional-tag">{entry.group}</span>}<span className="credits-tag">{data.courses[entry.code]?.credits ?? '–'} créd.</span></span>
                 <span className="release-name">{name(entry.code)}</span>
@@ -189,6 +207,11 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
             </label>
           })}</div>}
         <label className="period-field offering-field"><span>Oferta usada no gerador</span><select value={period.id} onChange={(event) => onPeriod(event.target.value)}>{offering.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
+        <details className="method-details progress-options"><summary>Outras disciplinas cursadas{others.length > 0 && ` (${others.length})`}</summary>
+          <p>Disciplinas fora deste currículo também contam como pré-requisito: códigos antigos (ex.: INF1007), equivalências ou optativas de grupos sem lista.</p>
+          <form className="other-form" onSubmit={(event) => { event.preventDefault(); addOthers() }}><input value={otherCode} onChange={(event) => setOtherCode(event.target.value)} placeholder="Ex.: INF1007, INF1301" aria-label="Códigos de outras disciplinas cursadas" /><button className="secondary" type="submit" disabled={!otherCode.trim()}>Adicionar</button></form>
+          {others.length > 0 && <div className="other-chips">{others.map((code) => <span key={code} className="req-chip req-ok" title={name(code)}>{code}<button className="icon-button" aria-label={`Remover ${code}`} onClick={() => setState({ completed: saved.completed.filter((item) => item !== code) })}><Icon name="close" size={11} /></button></span>)}</div>}
+        </details>
         <details className="method-details progress-options"><summary>Créditos extras e nivelamentos</summary>
           <label className="extra-credits">Créditos cumpridos fora deste currículo<input type="number" min={0} max={400} value={saved.extraCredits} onChange={(event) => setState({ extraCredits: Math.max(0, Math.min(400, Number(event.target.value) || 0)) })} /></label>
           <label className="check-row"><input type="checkbox" checked={saved.assumeLevels} onChange={(event) => setState({ assumeLevels: event.target.checked })} />Considerar nivelamentos (Português, Matemática, CTC) cumpridos</label>
@@ -249,7 +272,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
             <button className="text-button" onClick={() => setDetail({ code: member.code })}><span className={`status-chip chip-${member.evaluation.status}`}>{STATUS_LABEL[member.evaluation.status]}</span></button>
           </li>)}</ul>
           <p className="small-muted">Marcar uma opção como cursada também preenche uma vaga deste grupo no currículo.</p>
-        </> : detailItem?.group ? <p className="small-muted">Este grupo aceita várias disciplinas e ainda não temos a lista completa. Consulte o currículo oficial ou o SAU e marque a vaga quando cumprir os créditos.</p> : <>
+        </> : detailItem?.group ? <p className="small-muted">Este grupo aceita várias disciplinas e ainda não temos a lista. Consulte o currículo oficial ou o SAU e marque a vaga quando cumprir os créditos. Se a disciplina cursada for pré-requisito de outra, adicione o código em "Outras disciplinas cursadas".</p> : <>
           <h3>Pré-requisitos</h3>
           {detailCourse && detailCourse.pre.length ? <div className="req-options">{detailCourse.pre.map((option, index) => <div key={index} className="req-option">{index > 0 && <span className="req-or">ou</span>}{option.map((requirement, position) => requirementChip(requirement, `${index}-${position}`))}</div>)}</div> : <p className="small-muted">{detailCourse ? 'Nenhum pré-requisito.' : 'Não temos os requisitos desta disciplina.'}</p>}
           {detailCourse && detailCourse.co.length > 0 && <><h3>Co-requisitos <small>cursar junto ou já ter cursado</small></h3><div className="req-options">{detailCourse.co.map((option, index) => <div key={index} className="req-option">{index > 0 && <span className="req-or">ou</span>}{option.map((requirement, position) => requirementChip(requirement, `c${index}-${position}`))}</div>)}</div></>}

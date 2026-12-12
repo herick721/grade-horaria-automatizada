@@ -1,142 +1,10 @@
 {
   "_formato": "Pré e co-requisitos copiados das ementas da PUC-Rio (ementa.aspx?cd=CODIGO). Sintaxe: '|' = ou, '&' = e, parênteses agrupam. Átomos: código da disciplina (INF1010), '120cr' (créditos mínimos), 'NIVEL:PORTUGUÊS:3' (nivelamento/nível). Vazio = sem requisito. Co-requisito: cursar junto ou já ter cursado.",
   "disciplinas": {
-    "CTC4002": {
-      "nome": "Modelagem e Programação",
-      "creditos": 6,
-      "pre": "",
-      "co": ""
-    },
-    "INF1009": {
-      "nome": "Lógica para Computação",
-      "creditos": 4,
-      "pre": "",
-      "co": ""
-    },
-    "INF1012": {
-      "nome": "Modelagem de Dados",
-      "creditos": 2,
-      "pre": "",
-      "co": ""
-    },
-    "INF1034": {
-      "nome": "Práticas de Programação",
-      "creditos": 4,
-      "pre": "",
-      "co": ""
-    },
-    "LET1920": {
-      "nome": "Compreensão e Produção de Texto Técnico",
-      "creditos": 2,
-      "pre": "",
-      "co": ""
-    },
     "CRE1200": {
       "nome": "O Humano e o Fenômeno Religioso",
       "creditos": 4,
       "pre": "",
-      "co": ""
-    },
-    "INF1037": {
-      "nome": "Programação em C",
-      "creditos": 4,
-      "pre": "CTC4002 | INF1025",
-      "co": ""
-    },
-    "INF1039": {
-      "nome": "Projetos: Aplicações Interativas",
-      "creditos": 4,
-      "pre": "CTC4002 | INF1025",
-      "co": "(INF1007 & INF1403) | (INF1037 & INF1403)"
-    },
-    "INF1403": {
-      "nome": "Introdução à Interação Humano-Computador",
-      "creditos": 4,
-      "pre": "",
-      "co": ""
-    },
-    "MAT4161": {
-      "nome": "Cálculo a uma Variável",
-      "creditos": 6,
-      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
-      "co": ""
-    },
-    "MAT4200": {
-      "nome": "Álgebra Linear I",
-      "creditos": 4,
-      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
-      "co": ""
-    },
-    "INF1010": {
-      "nome": "Estruturas de Dados Avançadas",
-      "creditos": 4,
-      "pre": "(INF1006 & NIVEL:PORTUGUÊS:3) | (INF1007 & NIVEL:PORTUGUÊS:3) | (INF1037 & NIVEL:PORTUGUÊS:3) | (INF1318 & NIVEL:PORTUGUÊS:3) | (INF1620 & NIVEL:PORTUGUÊS:3)",
-      "co": ""
-    },
-    "INF1018": {
-      "nome": "Software Básico",
-      "creditos": 4,
-      "pre": "INF1006 | INF1007 | INF1037",
-      "co": ""
-    },
-    "INF1040": {
-      "nome": "Projetos: Programação Modular",
-      "creditos": 4,
-      "pre": "INF1007 | INF1037",
-      "co": "INF1010 & INF1018"
-    },
-    "INF1383": {
-      "nome": "Bancos de Dados",
-      "creditos": 4,
-      "pre": "(INF1006 & INF1012) | (INF1007 & INF1012) | (INF1012 & INF1037) | (INF1012 & INF1515)",
-      "co": ""
-    },
-    "MAT4162": {
-      "nome": "Cálculo a Várias Variáveis I",
-      "creditos": 4,
-      "pre": "(MAT1158 & NIVEL:MATEMÁTICA:3) | (MAT1161 & NIVEL:MATEMÁTICA:3) | (MAT1181 & NIVEL:MATEMÁTICA:3) | (MAT4161 & NIVEL:MATEMÁTICA:3) | (MAT4181 & NIVEL:MATEMÁTICA:3)",
-      "co": ""
-    },
-    "INF1032": {
-      "nome": "Introdução à Ciência dos Dados",
-      "creditos": 4,
-      "pre": "(INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
-      "co": ""
-    },
-    "INF1027": {
-      "nome": "Teste e Medição de Software",
-      "creditos": 4,
-      "pre": "INF1040 | INF1301",
-      "co": ""
-    },
-    "INF1041": {
-      "nome": "Engenharia de Software",
-      "creditos": 4,
-      "pre": "(INF1010 & INF1040 & INF1383) | (INF1010 & INF1301 & INF1383)",
-      "co": "INF1027 & INF1636"
-    },
-    "INF1316": {
-      "nome": "Sistemas Operacionais",
-      "creditos": 4,
-      "pre": "INF1008 | INF1018 | INF1315",
-      "co": ""
-    },
-    "INF1636": {
-      "nome": "Programação Orientada a Objetos",
-      "creditos": 4,
-      "pre": "INF1040 | INF1301 | INF1628",
-      "co": ""
-    },
-    "MAT1320": {
-      "nome": "Introdução à Matemática Discreta",
-      "creditos": 4,
-      "pre": "",
-      "co": ""
-    },
-    "MAT4202": {
-      "nome": "Álgebra Linear II",
-      "creditos": 4,
-      "pre": "MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280",
       "co": ""
     },
     "CRE1241": {
@@ -145,46 +13,274 @@
       "pre": "CRE1112 | CRE1115 | CRE1116 | CRE1117 | CRE1118 | CRE1127 | CRE1212 | CRE1215 | CRE1216 | CRE1217 | CRE1218 | CRE1227 | TEO1230 | TEO1242 | TEO1245 | TEO1246 | TEO1322 | TEO1328",
       "co": ""
     },
-    "INF1022": {
-      "nome": "Analisadores Léxicos e Sintáticos",
-      "creditos": 4,
-      "pre": "(INF1007 & INF1009) | (INF1009 & INF1037)",
-      "co": ""
-    },
-    "INF1029": {
-      "nome": "Introdução à Arquitetura de Computadores",
-      "creditos": 4,
-      "pre": "INF1018",
-      "co": ""
-    },
-    "INF1631": {
-      "nome": "Estruturas Discretas",
-      "creditos": 4,
-      "pre": "(INF1007 | INF1037) & (MAT1310 | MAT1320)",
-      "co": ""
-    },
-    "INF1643": {
-      "nome": "Redes de Comunicação de Dados",
-      "creditos": 4,
-      "pre": "ENG4413 | INF1019 | INF1316",
-      "co": ""
-    },
-    "INF1771": {
-      "nome": "Inteligência Artificial",
-      "creditos": 4,
-      "pre": "(FIL1304 & INF1010) | (FIL1304 & INF1389) | (FIL1304 & INF1620) | (INF1009 & INF1010) | (INF1009 & INF1389) | (INF1009 & INF1620) | (INF1389 & MAT1082)",
-      "co": ""
-    },
     "CRE1275": {
       "nome": "Ética Socioambiental e Direitos Humanos",
       "creditos": 2,
       "pre": "(CRE1141 & 100cr) | (CRE1241 & 100cr)",
       "co": ""
     },
-    "INF1045": {
-      "nome": "Projeto e Construção de Sistemas",
+    "CTC4001": {
+      "nome": "Instrumentação e Medição",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CTC4002": {
+      "nome": "Modelagem e Programação",
       "creditos": 6,
-      "pre": "INF1027 & INF1383 & INF1636",
+      "pre": "",
+      "co": ""
+    },
+    "CTC4003": {
+      "nome": "Desenho Técnico e Geometria Analítica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1310": {
+      "nome": "Comunicação e Trabalho em Equipe",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1320": {
+      "nome": "Criação de Oportunidade",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1330": {
+      "nome": "Mentalidade Empreendedora",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1029": {
+      "nome": "Probabilidade e Estatística",
+      "creditos": 4,
+      "pre": "MAT1112 | MAT1152 | MAT1162 | MAT1172 | MAT1182 | MAT4162 | MAT4182",
+      "co": ""
+    },
+    "ENG1419": {
+      "nome": "Programação de Microcontroladores",
+      "creditos": 4,
+      "pre": "(CTC4002 & ENG1000) | (CTC4002 & ENG1127) | (CTC4002 & ENG4010) | (CTC4002 & INF1009) | (ENG1000 & INF1005) | (ENG1000 & INF1025) | (ENG1127 & INF1025) | (ENG4010 & INF1025) | (INF1005 & INF1009) | (INF1009 & INF1025)",
+      "co": ""
+    },
+    "ENG1456": {
+      "nome": "Inteligência Computacional Aplicada",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1026 | INF1037) & 100cr",
+      "co": ""
+    },
+    "ENG4007": {
+      "nome": "Introdução à Mecânica dos Sólidos",
+      "creditos": 2,
+      "pre": "(FIS1026 & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | ((FIS1033 | FIS1045 | FIS4001) & (MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280))",
+      "co": ""
+    },
+    "ENG4010": {
+      "nome": "Projeto Integrado - Sustentabilidade",
+      "creditos": 4,
+      "pre": "",
+      "co": "(EMP1310 & ENG4025) | (EMP1310 & ENG1025)"
+    },
+    "ENG4011": {
+      "nome": "Fenômenos de Transporte I",
+      "creditos": 2,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182)",
+      "co": ""
+    },
+    "ENG4021": {
+      "nome": "Projeto Integrado - Software",
+      "creditos": 2,
+      "pre": "ENG1000 | ENG1127 | ENG4010",
+      "co": "(EMP1320 & INF1037) | (EMP1320 & INF1026) | (EMP1320 & INF1007)"
+    },
+    "ENG4025": {
+      "nome": "Ciências Ambientais",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4030": {
+      "nome": "Projeto Integrado - Empreendedorismo",
+      "creditos": 3,
+      "pre": "ENG1111 | ENG1125 | ENG4020 | ENG4021",
+      "co": "(EMP1330 & ENG4500) | (EMP1330 & ENG9500) | (EMP1330 & ENG1021 & ENG1023) | (EMP1330 & ENG1023 & ENG9021) | (EMP1330 & ENG1021 & ENG1555) | (EMP1330 & ENG1555 & ENG9021)"
+    },
+    "ENG4033": {
+      "nome": "Projeto de Programação de Microcontroladores",
+      "creditos": 4,
+      "pre": "INF1007 | INF1037",
+      "co": ""
+    },
+    "ENG4040": {
+      "nome": "Projeto Integrado - Ciência de Dados",
+      "creditos": 3,
+      "pre": "BIA1101 | ENG1000 | ENG1127 | ENG4010",
+      "co": "(ENG4501 | ENG1535 | ENG1029) & (ENG4502 | ENG9502)"
+    },
+    "ENG4051": {
+      "nome": "Projeto Internet das Coisas",
+      "creditos": 4,
+      "pre": "ENG1419 | ENG4033",
+      "co": ""
+    },
+    "ENG4061": {
+      "nome": "Projeto Robótica",
+      "creditos": 4,
+      "pre": "ENG1419 | ENG4033",
+      "co": ""
+    },
+    "ENG4134": {
+      "nome": "Projeto de Graduação em Engenharia da Computação I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4135": {
+      "nome": "Projeto de Graduação em Engenharia da Computação II",
+      "creditos": 2,
+      "pre": "ENG4134",
+      "co": ""
+    },
+    "ENG4153": {
+      "nome": "Estágio Supervisionado em Engenharia da Computação",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4402": {
+      "nome": "Engenharia de Dados",
+      "creditos": 2,
+      "pre": "INF1383",
+      "co": ""
+    },
+    "ENG4405": {
+      "nome": "Materiais para Eletrônica e Computação",
+      "creditos": 4,
+      "pre": "FIS1007 | FIS1061 | FIS4003",
+      "co": ""
+    },
+    "ENG4413": {
+      "nome": "Técnicas Digitais",
+      "creditos": 6,
+      "pre": "ENG1420 | ENG4420",
+      "co": ""
+    },
+    "ENG4418": {
+      "nome": "Introdução à Eletrônica Digital",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4419": {
+      "nome": "Eletrônica Digital",
+      "creditos": 4,
+      "pre": "ENG4418 & ENG4420",
+      "co": ""
+    },
+    "ENG4420": {
+      "nome": "Circuitos Elétricos e Eletrônicos I",
+      "creditos": 4,
+      "pre": "MAT1200 | MAT1210 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280",
+      "co": ""
+    },
+    "ENG4421": {
+      "nome": "Circuitos Elétricos e Eletrônicos II",
+      "creditos": 4,
+      "pre": "(ENG1400 & (ENG1420 | ENG4420) & (MAT1154 | MAT4154)) | ((ENG1420 | ENG4420) & MAT4174)",
+      "co": ""
+    },
+    "ENG4431": {
+      "nome": "Coleta e Persistência de Dados",
+      "creditos": 2,
+      "pre": "INF1007 | INF1037",
+      "co": ""
+    },
+    "ENG4448": {
+      "nome": "Computação Digital",
+      "creditos": 4,
+      "pre": "(ENG1413 & ENG1414) | ENG4413 | ENG4419",
+      "co": ""
+    },
+    "ENG4451": {
+      "nome": "Arquitetura de Computadores",
+      "creditos": 4,
+      "pre": "ELE1035 | ELE1720 | ENG1413 | ENG1459 | ENG4413 | ENG4419",
+      "co": ""
+    },
+    "ENG4456": {
+      "nome": "Inteligência Computacional",
+      "creditos": 4,
+      "pre": "(BIA1101 & CTC4002) | ((INF1007 | INF1026 | INF1037) & 100cr)",
+      "co": ""
+    },
+    "ENG4500": {
+      "nome": "Administração e Economia para Engenheiros",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "ENG4501": {
+      "nome": "Probabilidade e Estatística Computacional",
+      "creditos": 4,
+      "pre": "(BIA1004 & MAT4161) | ENG1400 | ((INF1007 | INF1026 | INF1037) & (MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181))",
+      "co": ""
+    },
+    "ENG4502": {
+      "nome": "Introdução à Ciência de Dados",
+      "creditos": 4,
+      "pre": "(BIA1004 & MAT4200) | ((INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280))",
+      "co": ""
+    },
+    "ENG9500": {
+      "nome": "Business/Economics for Engineers",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "FIS4001": {
+      "nome": "Física I",
+      "creditos": 5,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "FIS4002": {
+      "nome": "Física II",
+      "creditos": 5,
+      "pre": "(FIS1033 | FIS1045 | FIS4001) & (MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181)",
+      "co": ""
+    },
+    "FIS4003": {
+      "nome": "Física III",
+      "creditos": 6,
+      "pre": "FIS1041 | FIS1071 | FIS4002",
+      "co": ""
+    },
+    "INF1009": {
+      "nome": "Lógica para Computação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1010": {
+      "nome": "Estruturas de Dados Avançadas",
+      "creditos": 4,
+      "pre": "(INF1006 & NIVEL:PORTUGUÊS:3) | (INF1007 & NIVEL:PORTUGUÊS:3) | (INF1037 & NIVEL:PORTUGUÊS:3) | (INF1318 & NIVEL:PORTUGUÊS:3) | (INF1620 & NIVEL:PORTUGUÊS:3)",
+      "co": ""
+    },
+    "INF1011": {
+      "nome": "Semântica de Linguagens",
+      "creditos": 4,
+      "pre": "(INF1010 & INF1022) | (INF1010 & INF1626) | (INF1620 & INF1626)",
+      "co": ""
+    },
+    "INF1012": {
+      "nome": "Modelagem de Dados",
+      "creditos": 2,
+      "pre": "",
       "co": ""
     },
     "INF1014": {
@@ -193,46 +289,106 @@
       "pre": "",
       "co": ""
     },
-    "INF1416": {
-      "nome": "Segurança da Informação",
-      "creditos": 4,
-      "pre": "(INF1317 & INF1383) | (INF1317 & INF1731) | (INF1383 & INF1640) | (INF1383 & INF1643) | (INF1640 & INF1731) | (INF1643 & INF1731)",
-      "co": ""
-    },
-    "INF1721": {
-      "nome": "Análise de Algoritmos",
-      "creditos": 4,
-      "pre": "(INF1006 & INF1631) | (INF1007 & INF1631) | (INF1010 & INF1308) | (INF1010 & INF1631) | (INF1037 & INF1631) | (INF1308 & INF1389) | (INF1389 & INF1631) | (INF1620 & INF1631)",
-      "co": ""
-    },
-    "INF1920": {
-      "nome": "Estágio Supervisionado",
-      "creditos": 1,
-      "pre": "118cr",
-      "co": ""
-    },
     "INF1015": {
       "nome": "Computabilidade",
       "creditos": 4,
       "pre": "(INF1022 & INF1721) | (INF1626 & INF1721)",
       "co": ""
     },
-    "INF1950": {
-      "nome": "Projeto Final I",
-      "creditos": 2,
-      "pre": "120cr & NIVEL:PORTUGUÊS:3",
+    "INF1016": {
+      "nome": "Especificação e Análise Formal de Sistemas",
+      "creditos": 4,
+      "pre": "(INF1010 | INF1620) & INF1626",
       "co": ""
     },
-    "INF1951": {
-      "nome": "Projeto Final II",
-      "creditos": 2,
-      "pre": "INF1372 | INF1390 | (INF1405 & INF1411) | INF1915 | INF1950",
+    "INF1018": {
+      "nome": "Software Básico",
+      "creditos": 4,
+      "pre": "INF1006 | INF1007 | INF1037",
+      "co": ""
+    },
+    "INF1022": {
+      "nome": "Analisadores Léxicos e Sintáticos",
+      "creditos": 4,
+      "pre": "(INF1007 & INF1009) | (INF1009 & INF1037)",
+      "co": ""
+    },
+    "INF1027": {
+      "nome": "Teste e Medição de Software",
+      "creditos": 4,
+      "pre": "INF1040 | INF1301",
+      "co": ""
+    },
+    "INF1029": {
+      "nome": "Introdução à Arquitetura de Computadores",
+      "creditos": 4,
+      "pre": "INF1018",
+      "co": ""
+    },
+    "INF1032": {
+      "nome": "Introdução à Ciência dos Dados",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "INF1034": {
+      "nome": "Práticas de Programação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1036": {
+      "nome": "Probabilidade Computacional",
+      "creditos": 4,
+      "pre": "(CTC4002 & MAT4161) | (INF1005 & MAT1158) | (INF1005 & MAT1162) | (INF1025 & MAT1158) | (INF1025 & MAT1161) | (INF1025 & MAT1162) | (INF1025 & MAT4161)",
+      "co": ""
+    },
+    "INF1037": {
+      "nome": "Programação em C",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
       "co": ""
     },
     "INF1038": {
       "nome": "Aprendizado Automático",
       "creditos": 4,
       "pre": "(ENG1029 | ENG1410 | ENG4501 | INF1036) & (INF1007 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280) | (ENG4010 & INF1037 & MAT4200)",
+      "co": ""
+    },
+    "INF1039": {
+      "nome": "Projetos: Aplicações Interativas",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": "(INF1007 & INF1403) | (INF1037 & INF1403)"
+    },
+    "INF1040": {
+      "nome": "Projetos: Programação Modular",
+      "creditos": 4,
+      "pre": "INF1007 | INF1037",
+      "co": "INF1010 & INF1018"
+    },
+    "INF1041": {
+      "nome": "Engenharia de Software",
+      "creditos": 4,
+      "pre": "(INF1010 & INF1040 & INF1383) | (INF1010 & INF1301 & INF1383)",
+      "co": "INF1027 & INF1636"
+    },
+    "INF1045": {
+      "nome": "Projeto e Construção de Sistemas",
+      "creditos": 6,
+      "pre": "INF1027 & INF1383 & INF1636",
+      "co": ""
+    },
+    "INF1304": {
+      "nome": "Distribuição e Concorrência",
+      "creditos": 4,
+      "pre": "INF1316",
+      "co": ""
+    },
+    "INF1316": {
+      "nome": "Sistemas Operacionais",
+      "creditos": 4,
+      "pre": "INF1008 | INF1018 | INF1315",
       "co": ""
     },
     "INF1340": {
@@ -247,10 +403,10 @@
       "pre": "INF1383 | INF1731",
       "co": ""
     },
-    "INF1374": {
-      "nome": "Banco de Dados IV",
+    "INF1350": {
+      "nome": "Programação de Sistemas Reativos",
       "creditos": 4,
-      "pre": "INF1383 | INF1731",
+      "pre": "INF1010 | INF1018",
       "co": ""
     },
     "INF1370": {
@@ -259,52 +415,10 @@
       "pre": "INF1019 | INF1316 | INF1627",
       "co": ""
     },
-    "INF1407": {
-      "nome": "Programação para a Web",
+    "INF1374": {
+      "nome": "Banco de Dados IV",
       "creditos": 4,
-      "pre": "INF1026 | INF1337 | INF1636",
-      "co": ""
-    },
-    "ENG1456": {
-      "nome": "Inteligência Computacional Aplicada",
-      "creditos": 4,
-      "pre": "(INF1007 | INF1026 | INF1037) & 100cr",
-      "co": ""
-    },
-    "ENG4456": {
-      "nome": "Inteligência Computacional",
-      "creditos": 4,
-      "pre": "(BIA1101 & CTC4002) | ((INF1007 | INF1026 | INF1037) & 100cr)",
-      "co": ""
-    },
-    "INF1016": {
-      "nome": "Especificação e Análise Formal de Sistemas",
-      "creditos": 4,
-      "pre": "(INF1010 | INF1620) & INF1626",
-      "co": ""
-    },
-    "INF1350": {
-      "nome": "Programação de Sistemas Reativos",
-      "creditos": 4,
-      "pre": "INF1010 | INF1018",
-      "co": ""
-    },
-    "INF1011": {
-      "nome": "Semântica de Linguagens",
-      "creditos": 4,
-      "pre": "(INF1010 & INF1022) | (INF1010 & INF1626) | (INF1620 & INF1626)",
-      "co": ""
-    },
-    "INF1304": {
-      "nome": "Distribuição e Concorrência",
-      "creditos": 4,
-      "pre": "INF1316",
-      "co": ""
-    },
-    "INF1761": {
-      "nome": "Computação Gráfica",
-      "creditos": 4,
-      "pre": "(INF1006 & MAT1200) | (INF1006 & MAT1210) | (INF1007 & MAT1200) | (INF1007 & MAT1210) | (INF1007 & MAT1250) | (INF1007 & MAT1260) | (INF1007 & MAT1280) | (INF1007 & MAT4200) | (INF1007 & MAT4280) | (INF1037 & MAT1200) | (INF1037 & MAT1250) | (INF1037 & MAT1260) | (INF1037 & MAT1280) | (INF1037 & MAT4200) | (INF1037 & MAT4280) | (INF1318 & MAT1200) | (INF1318 & MAT1210) | (INF1620 & MAT1200)",
+      "pre": "INF1383 | INF1731",
       "co": ""
     },
     "INF1377": {
@@ -313,10 +427,16 @@
       "pre": "70cr",
       "co": ""
     },
-    "INF1608": {
-      "nome": "Análise Numérica I",
+    "INF1383": {
+      "nome": "Bancos de Dados",
       "creditos": 4,
-      "pre": "(INF1007 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "pre": "(INF1006 & INF1012) | (INF1007 & INF1012) | (INF1012 & INF1037) | (INF1012 & INF1515)",
+      "co": ""
+    },
+    "INF1403": {
+      "nome": "Introdução à Interação Humano-Computador",
+      "creditos": 4,
+      "pre": "",
       "co": ""
     },
     "INF1406": {
@@ -325,28 +445,118 @@
       "pre": "INF1018 | INF1337 | INF1636",
       "co": ""
     },
-    "ENG1029": {
-      "nome": "Probabilidade e Estatística",
+    "INF1407": {
+      "nome": "Programação para a Web",
       "creditos": 4,
-      "pre": "MAT1112 | MAT1152 | MAT1162 | MAT1172 | MAT1182 | MAT4162 | MAT4182",
+      "pre": "INF1026 | INF1337 | INF1636",
       "co": ""
     },
-    "INF1036": {
-      "nome": "Probabilidade Computacional",
+    "INF1416": {
+      "nome": "Segurança da Informação",
       "creditos": 4,
-      "pre": "(CTC4002 & MAT4161) | (INF1005 & MAT1158) | (INF1005 & MAT1162) | (INF1025 & MAT1158) | (INF1025 & MAT1161) | (INF1025 & MAT1162) | (INF1025 & MAT4161)",
+      "pre": "(INF1317 & INF1383) | (INF1317 & INF1731) | (INF1383 & INF1640) | (INF1383 & INF1643) | (INF1640 & INF1731) | (INF1643 & INF1731)",
       "co": ""
     },
-    "ENG1419": {
-      "nome": "Programação de Microcontroladores",
+    "INF1608": {
+      "nome": "Análise Numérica I",
       "creditos": 4,
-      "pre": "(CTC4002 & ENG1000) | (CTC4002 & ENG1127) | (CTC4002 & ENG4010) | (CTC4002 & INF1009) | (ENG1000 & INF1005) | (ENG1000 & INF1025) | (ENG1127 & INF1025) | (ENG4010 & INF1025) | (INF1005 & INF1009) | (INF1009 & INF1025)",
+      "pre": "(INF1007 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
       "co": ""
     },
-    "ENG4033": {
-      "nome": "Projeto de Programação de Microcontroladores",
+    "INF1631": {
+      "nome": "Estruturas Discretas",
       "creditos": 4,
-      "pre": "INF1007 | INF1037",
+      "pre": "(INF1007 | INF1037) & (MAT1310 | MAT1320)",
+      "co": ""
+    },
+    "INF1636": {
+      "nome": "Programação Orientada a Objetos",
+      "creditos": 4,
+      "pre": "INF1040 | INF1301 | INF1628",
+      "co": ""
+    },
+    "INF1643": {
+      "nome": "Redes de Comunicação de Dados",
+      "creditos": 4,
+      "pre": "ENG4413 | INF1019 | INF1316",
+      "co": ""
+    },
+    "INF1721": {
+      "nome": "Análise de Algoritmos",
+      "creditos": 4,
+      "pre": "(INF1006 & INF1631) | (INF1007 & INF1631) | (INF1010 & INF1308) | (INF1010 & INF1631) | (INF1037 & INF1631) | (INF1308 & INF1389) | (INF1389 & INF1631) | (INF1620 & INF1631)",
+      "co": ""
+    },
+    "INF1761": {
+      "nome": "Computação Gráfica",
+      "creditos": 4,
+      "pre": "(INF1006 & MAT1200) | (INF1006 & MAT1210) | (INF1007 & MAT1200) | (INF1007 & MAT1210) | (INF1007 & MAT1250) | (INF1007 & MAT1260) | (INF1007 & MAT1280) | (INF1007 & MAT4200) | (INF1007 & MAT4280) | (INF1037 & MAT1200) | (INF1037 & MAT1250) | (INF1037 & MAT1260) | (INF1037 & MAT1280) | (INF1037 & MAT4200) | (INF1037 & MAT4280) | (INF1318 & MAT1200) | (INF1318 & MAT1210) | (INF1620 & MAT1200)",
+      "co": ""
+    },
+    "INF1771": {
+      "nome": "Inteligência Artificial",
+      "creditos": 4,
+      "pre": "(FIL1304 & INF1010) | (FIL1304 & INF1389) | (FIL1304 & INF1620) | (INF1009 & INF1010) | (INF1009 & INF1389) | (INF1009 & INF1620) | (INF1389 & MAT1082)",
+      "co": ""
+    },
+    "INF1920": {
+      "nome": "Estágio Supervisionado",
+      "creditos": 1,
+      "pre": "118cr",
+      "co": ""
+    },
+    "INF1950": {
+      "nome": "Projeto Final I",
+      "creditos": 2,
+      "pre": "120cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "INF1951": {
+      "nome": "Projeto Final II",
+      "creditos": 2,
+      "pre": "INF1372 | INF1390 | (INF1405 & INF1411) | INF1915 | INF1950",
+      "co": ""
+    },
+    "LET1920": {
+      "nome": "Compreensão e Produção de Texto Técnico",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1320": {
+      "nome": "Introdução à Matemática Discreta",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT4161": {
+      "nome": "Cálculo a uma Variável",
+      "creditos": 6,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "MAT4162": {
+      "nome": "Cálculo a Várias Variáveis I",
+      "creditos": 4,
+      "pre": "(MAT1158 & NIVEL:MATEMÁTICA:3) | (MAT1161 & NIVEL:MATEMÁTICA:3) | (MAT1181 & NIVEL:MATEMÁTICA:3) | (MAT4161 & NIVEL:MATEMÁTICA:3) | (MAT4181 & NIVEL:MATEMÁTICA:3)",
+      "co": ""
+    },
+    "MAT4174": {
+      "nome": "Equações Diferenciais, Sinais e Sistemas",
+      "creditos": 6,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT1341 | MAT4161 | MAT4181) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "MAT4200": {
+      "nome": "Álgebra Linear I",
+      "creditos": 4,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "MAT4202": {
+      "nome": "Álgebra Linear II",
+      "creditos": 4,
+      "pre": "MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280",
       "co": ""
     }
   }

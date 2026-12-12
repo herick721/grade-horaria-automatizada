@@ -5,7 +5,8 @@
 .view-switch button[aria-pressed='true'] { background: #fff; color: var(--accent); box-shadow: 0 1px 4px #142f3b14; }
 
 .progress-fields .period-field { margin-bottom: 10px; }
-.progress-fields .period-field select { max-width: 190px; text-align: right; }
+.progress-fields .period-field select { max-width: 225px; text-align: right; }
+.progress-fields .period-field > span { flex-shrink: 0; margin-right: 8px; }
 .progress-fields { padding-bottom: 11px; border-bottom: 1px solid var(--line); }
 .progress-summary { display: grid; gap: 9px; }
 .progress-summary p { font-size: 12px; color: var(--muted); }
@@ -35,6 +36,10 @@
 .extra-credits input { width: 100px; border: 1px solid #dce5e9; border-radius: 7px; padding: 7px 9px; color: var(--ink); }
 .check-row { display: flex; gap: 8px; align-items: start; margin-top: 12px; font-size: 11px; color: #6e8490; }
 .check-row input { accent-color: var(--accent); margin-top: 2px; }
+.other-form { display: flex; gap: 6px; margin-top: 10px; }
+.other-form input { flex: 1; border: 1px solid #dce5e9; border-radius: 7px; padding: 8px 9px; font-size: 11px; color: var(--ink); }
+.other-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.other-chips .icon-button { width: 16px; height: 16px; color: inherit; }
 .sau-notice { color: #3f7e6f; background: #eef8f4; border-radius: 7px; padding: 8px 10px; }
 
 .progress-filters { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
