@@ -52,13 +52,17 @@ Aba para saber o que você já pode cursar (endereço direto: `#progresso`).
 - Um clique envia as liberadas escolhidas (e seus co-requisitos) ao gerador, que já monta as grades com a oferta selecionada.
 - Opcional: colar o texto da página "Falta Cursar" do SAU para marcar automaticamente o que já foi cumprido.
 
-Currículos e requisitos ficam em `data/progress/` (`curriculos.json` e `requisitos.json`), copiados das [páginas de cursos](https://www.puc-rio.br/ensinopesq/ccg/cursos.html) e das [ementas](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1040) da PUC-Rio. Para conferir ou atualizar os requisitos direto das ementas (precisa de acesso a puc-rio.br):
+Cursos incluídos (todos do CTC, currículo atual de cada um): Ciência da Computação, Engenharias Ambiental, Civil, de Computação, de Controle e Automação, de Materiais e Nanotecnologia, de Produção (ênfases FAR, SPR e POA), Elétrica (ênfases ESC e SEE), Mecânica e Química, Física, Inteligência Artificial, Matemática, Matemática Aplicada e Computacional, Química e Sistemas de Informação.
+
+Currículos e requisitos ficam em `data/progress/` (`curriculos.json` e `requisitos.json`), copiados das [páginas de cursos](https://www.puc-rio.br/ensinopesq/ccg/cursos.html) e das [ementas](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1040) da PUC-Rio. Para conferir ou atualizar requisitos e listas dos grupos de optativas direto das ementas (precisa de acesso a puc-rio.br; atrás de proxy, use `NODE_USE_ENV_PROXY=1`):
 
 ```bash
 node scripts/update-requisitos.mjs           # mostra diferenças
 node scripts/update-requisitos.mjs --write   # grava
 npm test                                     # valida expressões, créditos e grupos
 ```
+
+Disciplinas que só aparecem em grupos de optativas usam o nome da ementa, que às vezes vem abreviado e sem acento (ex.: "Otimizacao").
 
 ## Dados e interpretação
 

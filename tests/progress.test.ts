@@ -101,10 +101,47 @@ test('o que falta prefere disciplinas do currículo entre alternativas de mesmo 
 })
 
 test('script de atualização lê as seções de requisitos da ementa', async () => {
-  const { htmlToText, parseEmenta } = await import('../scripts/update-requisitos.mjs')
-  const html = '<h1>INF1040 | PROJ PROG MODULAR</h1><p>4 cr&eacute;ditos</p><h3>Pr&eacute;-requisitos</h3><div><a>INF1007</a> (PROGRAMACAO II)</div><div>ou</div><div><a>INF1037</a> (PROGRAMACAO EM C)</div><h3>Co-requisitos</h3><div><a>INF1010</a> (ESTRUTURAS DE DADOS AVANCADAS) e <a>INF1018</a> (SOFTWARE BASICO)</div><h3>Ementa</h3><p>Texto</p>'
-  assert.deepEqual(parseEmenta(htmlToText(html)), { pre: 'INF1007 | INF1037', co: 'INF1010 & INF1018', credits: 4 })
-  const levels = 'INF1010 | ESTRUTURAS DE DADOS\n4 créditos\nPré-requisitos\nINF1006 e PORTUGUÊS (nivel 3)\nou\nINF1037 e PORTUGUÊS (nivel 3)\nCo-requisitos\nNenhum co-requisito encontrado para INF1010\nEmenta'
-  assert.deepEqual(parseEmenta(levels), { pre: '(NIVEL:PORTUGUÊS:3 & INF1006) | (NIVEL:PORTUGUÊS:3 & INF1037)', co: '', credits: 4 })
+  const { decodeBody, htmlToText, parseEmenta } = await import('../scripts/update-requisitos.mjs')
+  // Estrutura das páginas reais (ementa.aspx?cd=INF1040), resumida.
+  const link = (code: string) => `<a href='ementa.aspx?cd=${code}' title='${code} - NOME'>${code}</a>`
+  const html = `<div id="cod_ttl_discp"><span id="hCodigo">INF1040</span> | <span id="hTitulo">PROJ PROG MODULAR</span></div><div id="hCreditos">4 créditos</div>
+    <fieldset id="ementa"><legend>Ementa</legend><span>Módulos.</span></fieldset>
+    <fieldset id="prerequisito"><legend>Pré-requisitos</legend><span class="links">${link('INF1007')}</span><p>ou </p><span class="links">${link('INF1037')}</span></fieldset>
+    <fieldset id="corequisito"><legend>Co-requisitos</legend><span class="links">${link('INF1010')}<span> e </span>${link('INF1018')}</span></fieldset>
+    <p id="pUltimaAtualizacao">Última atualização da ementa: 07/06/2023</p>`
+  assert.deepEqual(parseEmenta(htmlToText(html)), { name: 'PROJ PROG MODULAR', pre: 'INF1007 | INF1037', co: 'INF1010 & INF1018', credits: 4 })
+  // As páginas vêm em ISO-8859-1.
+  assert.equal(decodeBody(Buffer.from('PORTUGUÊS (nivel 3)', 'latin1'), 'text/html; charset=iso-8859-1'), 'PORTUGUÊS (nivel 3)')
+  // "PORTUGUÊS P/ESTRANG." conta como o mesmo nivelamento; o que é comum fica em evidência.
+  const levels = 'INF1010 | ESTRUTURAS DE DADOS\n4 créditos\nPré-requisitos\nINF1006 e PORTUGUÊS P/ESTRANG. (nivel 3)\nou\nINF1006 e PORTUGUÊS (nivel 3)\nou\nINF1037 e PORTUGUÊS (nivel 3)\nCo-requisitos\nNenhum co-requisito encontrado para INF1010\nEmenta'
+  assert.deepEqual(parseEmenta(levels), { name: 'ESTRUTURAS DE DADOS', pre: '(INF1006 | INF1037) & NIVEL:PORTUGUÊS:3', co: '', credits: 4 })
   assert.equal(parseEmenta('INF1950\n2 créditos\nPré-requisitos\n120 créditos e PORTUGUÊS (nivel 3)\nCo-requisitos\nNenhum').pre, '120cr & NIVEL:PORTUGUÊS:3')
+  assert.deepEqual(parseEmenta('QUI4713 | QUÍMICA AMBIENTAL APLICADA\n2 créditos\nDisciplina sem ementa cadastrada.'), { name: 'QUÍMICA AMBIENTAL APLICADA', pre: '', co: '', credits: 2, noSyllabus: true })
+})
+
+test('script de atualização: grupos de optativas, nomes e expressões compactas', async () => {
+  const { parseEmenta, sectionToExpression, titleCase } = await import('../scripts/update-requisitos.mjs')
+  assert.deepEqual(parseEmenta('ENG0459 | OPTATIVAS DE ECONOMIA DE ENERGIA\nGrupo de Disciplinas\nENG4433 ECONOMIA DA ENERGIA ELÉTRICA\nELE2506 ECONOMIA DA ENERGIA ELETRICA'), { name: 'OPTATIVAS DE ECONOMIA DE ENERGIA', members: ['ELE2506', 'ENG4433'] })
+  // Todas as combinações viram "(A | B) & (C | D)"; a expressão compacta tem as mesmas alternativas.
+  const combos = ['MAT1158', 'MAT4161'].flatMap((calc) => ['MAT1260', 'MAT4200'].map((algebra) => `${calc} e ${algebra}`)).join(' ou ')
+  assert.equal(sectionToExpression(combos), '(MAT1158 | MAT4161) & (MAT1260 | MAT4200)')
+  assert.equal(sectionToExpression('ENG1404 e ENG1421 e FIS1051 ou ENG1404 e ENG1421 e FIS4003 ou ENG4421 e FIS1051 ou ENG4421 e FIS4003'), '((ENG1404 & ENG1421) | ENG4421) & (FIS1051 | FIS4003)')
+  assert.equal(sectionToExpression('CRE1141 e 100 créditos ou CRE1241 e 100 créditos ou CRE1141 e CRE1241 e 100 créditos'), '(CRE1141 | CRE1241) & 100cr', 'alternativa redundante some')
+  for (const text of ['INF1010 e INF1022 ou INF1010 e INF1626 ou INF1620 e INF1626', 'ENG1407 e ENG1421 ou ENG1407 e ENG4421 ou ENG1421 e ENG1718 ou ENG4710 e ENG4718']) {
+    const options = (expression: string) => parseRequirement(expression).map((option) => option.map((item) => ('code' in item ? item.code : '')).sort().join('&')).sort()
+    assert.deepEqual(options(sectionToExpression(text)), options(text.replaceAll(' ou ', ' | ').replaceAll(' e ', ' & ')))
+  }
+  assert.equal(titleCase('PROJ GRAD ENG CONTR E AUTOM II'), 'Proj Grad Eng Contr e Autom II')
+  assert.equal(titleCase('TÓP AVANÇADO DE MATEMÁTICA A'), 'Tóp Avançado de Matemática A')
+})
+
+test('dados: cursos do CTC importados com currículos e grupos de optativas', () => {
+  const ids = data.programs.flatMap((program) => program.curricula.map((curriculum) => curriculum.id))
+  for (const id of ['ee-2023-see', 'eca-2023', 'eamb-2023', 'eciv-2023', 'emn-2023', 'emec-2023', 'ep-2023-far', 'ep-2023-spr', 'ep-2023-poa', 'eq-2023', 'fis-2023', 'mat-2023', 'mac-2025', 'qui-2023', 'ia-2025']) assert.ok(ids.includes(id), id)
+  assert.ok(data.programs.every((program) => program.center === 'CTC'))
+  assert.deepEqual(data.groups.ENG0470.members, ['ENG1417', 'ENG1418', 'ENG1719', 'ENG4417', 'ENG4719'])
+  const automacao = data.programs.find((program) => program.id === 'eng-automacao')!.curricula[0]
+  const s = state(['ENG4420', 'MAT4174'])
+  assert.equal(evaluateCourse(data, 'ENG4421', s, completedCredits(automacao, s)).status, 'available')
+  assert.equal(evaluateCourse(data, 'ENG4421', state(['ENG4420']), 0).status, 'blocked')
 })

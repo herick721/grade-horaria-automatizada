@@ -23,15 +23,93 @@
     },
     "EXT0100": {
       "nome": "Optativas de Extensão",
-      "membros": []
+      "membros": [
+        "ACN1038",
+        "ARQ1501",
+        "ARQ1502",
+        "ARQ1503",
+        "ARQ1504",
+        "ARQ1505",
+        "DSG1013",
+        "DSG1014",
+        "DSG1015",
+        "DSG1016",
+        "DSG1017",
+        "DSG1018",
+        "DSG1019",
+        "EDU1828",
+        "EDU1829",
+        "EDU1830",
+        "EDU1831",
+        "EXT1100",
+        "EXT1200",
+        "EXT1300",
+        "EXT1307",
+        "EXT1308",
+        "EXT1400",
+        "EXT1401",
+        "EXT1402",
+        "EXT1403",
+        "EXT1404",
+        "EXT1405",
+        "EXT1406",
+        "EXT1407",
+        "EXT1408",
+        "EXT1410",
+        "EXT1414",
+        "EXT1415",
+        "EXT1416",
+        "GEO1931",
+        "GEO1933",
+        "GEO1934",
+        "LET1333",
+        "QUI1958"
+      ]
     },
     "JUR0205": {
       "nome": "Optativas de Direito para CTC",
-      "membros": []
+      "membros": [
+        "JUR1016",
+        "JUR1022",
+        "JUR1111",
+        "JUR1240",
+        "JUR1250",
+        "JUR1251",
+        "JUR1653",
+        "JUR1809",
+        "JUR1855"
+      ]
     },
     "FIL0300": {
       "nome": "Optativa de Filosofia CB-CTC",
-      "membros": []
+      "membros": [
+        "FIL1000",
+        "FIL1002",
+        "FIL1005",
+        "FIL1006",
+        "FIL1200",
+        "FIL1210",
+        "FIL1211",
+        "FIL1212",
+        "FIL1251",
+        "FIL1252",
+        "FIL1253",
+        "FIL1254",
+        "FIL1255",
+        "FIL1256",
+        "FIL1304",
+        "FIL1310",
+        "FIL1315",
+        "FIL1318",
+        "FIL1400",
+        "FIL1500",
+        "FIL1800",
+        "FIL1801",
+        "FIL1802",
+        "FIL1803",
+        "FIL1813",
+        "FIL1814"
+      ]
     },
     "ACP0900": {
       "nome": "Atividades Complementares",
@@ -135,7 +213,34 @@
     },
     "CRE0700": {
       "nome": "Optativas de Cristianismo",
-      "membros": []
+      "membros": [
+        "CRE1112",
+        "CRE1113",
+        "CRE1115",
+        "CRE1116",
+        "CRE1117",
+        "CRE1118",
+        "CRE1127",
+        "CRE1134",
+        "CRE1136",
+        "CRE1146",
+        "CRE1167",
+        "CRE1212",
+        "CRE1215",
+        "CRE1216",
+        "CRE1217",
+        "CRE1218",
+        "CRE1227",
+        "TEO1230",
+        "TEO1242",
+        "TEO1243",
+        "TEO1245",
+        "TEO1246",
+        "TEO1255",
+        "TEO1322",
+        "TEO1328",
+        "TEO1802"
+      ]
     },
     "CRE1172/CRE1175": {
       "nome": "Ética Profissional ou Ética Socioambiental e Direitos Humanos",
@@ -146,35 +251,999 @@
     },
     "ENG0470": {
       "nome": "Optativas de Controle de Sistemas para Engenharia Elétrica",
-      "membros": []
+      "membros": [
+        "ENG1417",
+        "ENG1418",
+        "ENG1719",
+        "ENG4417",
+        "ENG4719"
+      ]
     },
     "ENG0423": {
       "nome": "Optativas de Controle Discreto",
-      "membros": []
+      "membros": [
+        "ENG1471",
+        "ENG4471"
+      ]
     },
     "ENG0445": {
       "nome": "Optativas de Otimização",
-      "membros": []
+      "membros": [
+        "ELE2742",
+        "ENG1467"
+      ]
     },
     "ENG0466": {
       "nome": "Optativas de Métodos de Ciência de Dados para Previsão",
-      "membros": []
+      "membros": [
+        "ELE2345",
+        "ELE2395",
+        "ELE2711",
+        "ELE2721",
+        "ELE2742",
+        "ENG1465",
+        "ENG1468",
+        "ENG1469",
+        "ENG1470",
+        "ENG4502",
+        "ENG4506",
+        "ENG4509",
+        "ENG4512"
+      ]
     },
     "ENG0446": {
       "nome": "Optativas de Inteligência Artificial",
-      "membros": []
+      "membros": [
+        "ELE2346",
+        "ELE2364",
+        "ELE2389",
+        "ENG1456",
+        "ENG4456",
+        "INF1038",
+        "INF1771"
+      ]
     },
     "ENG0461": {
       "nome": "Optativas de Processamento de Sinais",
-      "membros": []
+      "membros": [
+        "ELE2340",
+        "ENG1443"
+      ]
     },
     "ENG0462": {
       "nome": "Optativas de Computação Quântica",
-      "membros": []
+      "membros": [
+        "CTC4400",
+        "ELE2638"
+      ]
     },
     "ENG0463": {
       "nome": "Optativas de Instrumentação Eletrônica",
+      "membros": [
+        "ENG4424",
+        "MQI2103"
+      ]
+    },
+    "ENG0448": {
+      "nome": "Optativas de Distribuição",
+      "membros": [
+        "ELE2501",
+        "ENG4435"
+      ]
+    },
+    "ENG0456": {
+      "nome": "Optativas de Análise de Redes Elétricas",
+      "membros": [
+        "ELE2504",
+        "ENG1437",
+        "ENG4434"
+      ]
+    },
+    "ENG0458": {
+      "nome": "Optativas de Redes Elétricas Inteligentes",
+      "membros": [
+        "ELE2552",
+        "ENG4440"
+      ]
+    },
+    "ENG0459": {
+      "nome": "Optativas de Economia de Energia",
+      "membros": [
+        "ELE2506",
+        "ENG4433"
+      ]
+    },
+    "ENG0460": {
+      "nome": "Optativas de Materiais",
+      "membros": [
+        "ENG1015",
+        "ENG1125",
+        "ENG1405",
+        "ENG4015",
+        "ENG4020",
+        "ENG4405"
+      ]
+    },
+    "ENG0450": {
+      "nome": "Optativas de Controle e Automação",
+      "membros": [
+        "ELE2340",
+        "ELE2346",
+        "ELE2363",
+        "ELE2364",
+        "ELE2389",
+        "ELE2395",
+        "ELE2399",
+        "ELE2531",
+        "ELE2616",
+        "ENG1446",
+        "ENG1448",
+        "ENG1704",
+        "ENG1710",
+        "ENG4446",
+        "ENG4448",
+        "ENG4496",
+        "ENG4704",
+        "ENG4710",
+        "INF1010",
+        "INF1018",
+        "INF1771",
+        "MEC2401",
+        "MEC2402",
+        "MEC2403"
+      ]
+    },
+    "INF0307": {
+      "nome": "Optativas de Programação",
+      "membros": [
+        "INF1006",
+        "INF1007",
+        "INF1026",
+        "INF1037"
+      ]
+    },
+    "ELU0900": {
+      "nome": "Eletivas Fora do Departamento",
       "membros": []
+    },
+    "ENG0567": {
+      "nome": "Optativas de Ciências Humanas e Sociais",
+      "membros": [
+        "ADM1979",
+        "BIA1002",
+        "CTN1408",
+        "CTN1409",
+        "ECO1220",
+        "FIL1901",
+        "HIS1641",
+        "JUR1099",
+        "LET1801",
+        "LET1802",
+        "LET1920",
+        "PSI1067",
+        "PSI1068",
+        "PSI1101",
+        "PSI1240",
+        "PSI1241",
+        "PSI1245",
+        "SOC1214",
+        "SOC1286",
+        "SOC1326",
+        "SOC1430"
+      ]
+    },
+    "ENG0339": {
+      "nome": "Optativas de Engenharia de Materiais e Nanotecnologia: Materiais",
+      "membros": [
+        "ELE2620",
+        "ENG1016",
+        "ENG4391",
+        "ENG4392",
+        "ENG4393",
+        "ENG4394",
+        "ENG4395",
+        "EQM2214",
+        "EQM2215",
+        "EQM2216",
+        "EQM2217",
+        "EQM2218"
+      ]
+    },
+    "ENG0341": {
+      "nome": "Optativas de Engenharia de Materiais e Nanotecnologia: Caracterização e Propriedades",
+      "membros": [
+        "ENG4370",
+        "ENG4371",
+        "ENG4372",
+        "ENG4373",
+        "ENG4374",
+        "ENG4375",
+        "ENG4376",
+        "ENG4377",
+        "ENG4378",
+        "ENG4379",
+        "ENG4380",
+        "ENG4381",
+        "EQM2202",
+        "EQM2203",
+        "EQM2204",
+        "EQM2207",
+        "EQM2208",
+        "EQM2209",
+        "EQM2212",
+        "EQM2221",
+        "EQM2222",
+        "EQM2234",
+        "EQM2235"
+      ]
+    },
+    "ENG0700": {
+      "nome": "Optativas de Engenharia Mecânica",
+      "membros": [
+        "EMP1108",
+        "MEC2120",
+        "MEC2335",
+        "MEC2341",
+        "MEC2349",
+        "MEC2350",
+        "MEC2380",
+        "MEC2381",
+        "MEC2382",
+        "MEC2384",
+        "MEC2385",
+        "MEC2387",
+        "MEC2403",
+        "MQI2401"
+      ]
+    },
+    "ENG0561": {
+      "nome": "Optativas de Administração e Economia para Engenheiros",
+      "membros": [
+        "ENG1021",
+        "ENG1555",
+        "ENG4500",
+        "ENG9021",
+        "ENG9500"
+      ]
+    },
+    "ENG0562": {
+      "nome": "Optativas de Introdução à Ciência de Dados",
+      "membros": [
+        "ENG4502",
+        "ENG9502"
+      ]
+    },
+    "ENG0563": {
+      "nome": "Optativas de Modelagem dos Fenômenos",
+      "membros": [
+        "FIS1051",
+        "FIS1052",
+        "FIS1059",
+        "FIS1061",
+        "FIS1062",
+        "FIS1069",
+        "FIS1201",
+        "FIS1602",
+        "FIS4003",
+        "MAT1163",
+        "MAT1202",
+        "MAT1231",
+        "MAT1605",
+        "MAT1606",
+        "MAT4163",
+        "MAT4202",
+        "QUI1740",
+        "QUI1741",
+        "QUI1828",
+        "QUI1971",
+        "QUI4740"
+      ]
+    },
+    "ENG0564": {
+      "nome": "Optativas de Pesquisa Operacional I",
+      "membros": [
+        "ENG1537",
+        "ENG4503",
+        "ENG9503"
+      ]
+    },
+    "ENG0565": {
+      "nome": "Optativas de Planejamento e Controle da Produção",
+      "membros": [
+        "ENG1506",
+        "ENG4505",
+        "ENG9505"
+      ]
+    },
+    "ENG0566": {
+      "nome": "Optativas de Métodos Estatísticos",
+      "membros": [
+        "ENG1536",
+        "ENG4506",
+        "ENG4536",
+        "ENG4537",
+        "ENG9506"
+      ]
+    },
+    "ENG0568": {
+      "nome": "Optativas de Distribuição Física",
+      "membros": [
+        "ENG1545",
+        "ENG4508",
+        "ENG9508",
+        "ENG9545"
+      ]
+    },
+    "ENG0569": {
+      "nome": "Optativas de Heurísticas",
+      "membros": [
+        "ENG4509",
+        "IND2602"
+      ]
+    },
+    "ENG0570": {
+      "nome": "Optativas de Simulação",
+      "membros": [
+        "ENG1554",
+        "ENG4510",
+        "ENG9510",
+        "IND2600",
+        "IND2628"
+      ]
+    },
+    "ENG0571": {
+      "nome": "Optativas de Teoria Econômica",
+      "membros": [
+        "ENG4511",
+        "ENG9511"
+      ]
+    },
+    "ENG0572": {
+      "nome": "Optativas de Análise de Decisão e Risco",
+      "membros": [
+        "ENG1542",
+        "ENG4512",
+        "ENG4524",
+        "ENG9512",
+        "ENG9542",
+        "IND2601"
+      ]
+    },
+    "ENG0573": {
+      "nome": "Optativas de Finanças e Análise de Investimentos",
+      "membros": [
+        "ENG1512",
+        "ENG1547",
+        "ENG4513",
+        "ENG9513"
+      ]
+    },
+    "ENG0574": {
+      "nome": "Optativas de Estratégia da Produção",
+      "membros": [
+        "ENG1551",
+        "ENG4515",
+        "ENG9515",
+        "ENG9551"
+      ]
+    },
+    "ENG0575": {
+      "nome": "Optativas de Ênfase",
+      "membros": [
+        "ADM1657",
+        "ECO1219",
+        "ECO1245",
+        "ECO1705",
+        "ELE2506",
+        "ELE2714",
+        "ELE2721",
+        "ELE2742",
+        "ENG1456",
+        "ENG1465",
+        "ENG1466",
+        "ENG1467",
+        "ENG1468",
+        "ENG1470",
+        "ENG1559",
+        "ENG1560",
+        "ENG1562",
+        "ENG1564",
+        "ENG1567",
+        "ENG1568",
+        "ENG1571",
+        "ENG1572",
+        "ENG1580",
+        "ENG4456",
+        "ENG4465",
+        "ENG4466",
+        "ENG4467",
+        "ENG4468",
+        "ENG4470",
+        "ENG4525",
+        "ENG4526",
+        "ENG4527",
+        "ENG4528",
+        "ENG4529",
+        "ENG4530",
+        "ENG4531",
+        "ENG4532",
+        "ENG4533",
+        "ENG4535",
+        "ENG4539",
+        "ENG4540",
+        "ENG4541",
+        "ENG4580",
+        "ENG4581",
+        "ENG4582",
+        "ENG4583",
+        "ENG4584",
+        "ENG4585",
+        "ENG4586",
+        "ENG4587",
+        "ENG4588",
+        "ENG4589",
+        "ENG4590",
+        "ENG4591",
+        "ENG9534",
+        "ENG9910",
+        "IND1036",
+        "IND2272",
+        "IND2443",
+        "IND2467",
+        "IND2605",
+        "IND2609",
+        "IND2610",
+        "IND2615",
+        "IND2616",
+        "IND2617",
+        "IND2620",
+        "IND2621",
+        "IND2622",
+        "IND2624",
+        "IND2625",
+        "IND2627",
+        "INF1010",
+        "INF1771"
+      ]
+    },
+    "ENG0580": {
+      "nome": "Optativas da Ênfase em Finanças e Análise de Risco (FAR)",
+      "membros": [
+        "ECO1219",
+        "ECO1245",
+        "ELE2506",
+        "ELE2714",
+        "ENG1559",
+        "ENG1560",
+        "ENG1562",
+        "ENG4525",
+        "ENG4526",
+        "ENG4527",
+        "ENG4528",
+        "ENG4529",
+        "ENG4580",
+        "ENG4581",
+        "ENG4582",
+        "ENG4583",
+        "ENG9910",
+        "IND2272"
+      ]
+    },
+    "ENG0576": {
+      "nome": "Optativas de Metodologia Científica",
+      "membros": [
+        "ENG1558",
+        "ENG4516",
+        "IND2619"
+      ]
+    },
+    "ENG0577": {
+      "nome": "Optativas de Gestão de Processos de Negócio",
+      "membros": [
+        "ENG4517",
+        "ENG9517"
+      ]
+    },
+    "ENG0578": {
+      "nome": "Optativas de Logística Empresarial",
+      "membros": [
+        "ENG1507",
+        "ENG1552",
+        "ENG1553",
+        "ENG4518",
+        "ENG9001",
+        "ENG9518",
+        "IND2611",
+        "IND2630"
+      ]
+    },
+    "ENG0579": {
+      "nome": "Optativas de Marketing",
+      "membros": [
+        "ADM1451",
+        "ADM1457",
+        "ENG1517",
+        "ENG1544",
+        "ENG4522"
+      ]
+    },
+    "ENG0581": {
+      "nome": "Optativas da Ênfase em Sistemas Produtivos (SPR)",
+      "membros": [
+        "ADM1657",
+        "ENG1564",
+        "ENG1567",
+        "ENG1568",
+        "ENG1572",
+        "ENG4530",
+        "ENG4531",
+        "ENG4532",
+        "ENG4533",
+        "ENG4541",
+        "ENG4584",
+        "ENG4585",
+        "ENG4586",
+        "ENG4587",
+        "ENG9534",
+        "IND2609",
+        "IND2610",
+        "IND2615",
+        "IND2620",
+        "IND2622",
+        "IND2624",
+        "IND2625"
+      ]
+    },
+    "ENG0582": {
+      "nome": "Optativas da Ênfase em Pesquisa Operacional & Analytics (POA)",
+      "membros": [
+        "ECO1705",
+        "ELE2721",
+        "ELE2742",
+        "ENG1465",
+        "ENG1466",
+        "ENG1467",
+        "ENG1468",
+        "ENG1470",
+        "ENG4456",
+        "ENG4470",
+        "ENG4539",
+        "ENG4540",
+        "ENG4588",
+        "ENG4589",
+        "ENG4590",
+        "ENG4591",
+        "IND2443",
+        "IND2605",
+        "IND2616",
+        "IND2617",
+        "IND2621",
+        "IND2627",
+        "INF1010",
+        "INF1771"
+      ]
+    },
+    "FIS0400": {
+      "nome": "Optativas do Profissional da Física",
+      "membros": [
+        "FIS4006",
+        "FIS4402",
+        "FIS4507",
+        "FIS4801",
+        "FIS4802",
+        "FIS4803",
+        "FIS4804",
+        "FIS4805"
+      ]
+    },
+    "FIS0900": {
+      "nome": "Optativas de Física e Sociedade",
+      "membros": [
+        "FIS4901",
+        "FIS4902",
+        "FIS4903"
+      ]
+    },
+    "CTC0412": {
+      "nome": "Optativas do CTC para Matemática",
+      "membros": [
+        "CTC4400",
+        "FIS1051",
+        "FIS4003"
+      ]
+    },
+    "MAT0416": {
+      "nome": "Optativas de Equações Diferenciais",
+      "membros": [
+        "MAT1154",
+        "MAT4154",
+        "MAT4164",
+        "MAT4174"
+      ]
+    },
+    "MAT0421": {
+      "nome": "Optativas de Matemática A",
+      "membros": [
+        "MAT4055",
+        "MAT4202",
+        "MAT4231",
+        "MAT4232"
+      ]
+    },
+    "MAT0422": {
+      "nome": "Optativas de Matemática B",
+      "membros": [
+        "MAT4056",
+        "MAT4225"
+      ]
+    },
+    "MAT0423": {
+      "nome": "Optativas de Matemática C",
+      "membros": [
+        "MAT4057",
+        "MAT4303",
+        "MAT4702"
+      ]
+    },
+    "MAT0424": {
+      "nome": "Optativas de Matemática D",
+      "membros": [
+        "MAT4058",
+        "MAT4330",
+        "MAT4406",
+        "MAT4640",
+        "MAT4901"
+      ]
+    },
+    "MAT0420": {
+      "nome": "Optativas de Álgebra Linear para Matemática Aplicada",
+      "membros": [
+        "MAT4231",
+        "MAT4232"
+      ]
+    },
+    "CTC0421": {
+      "nome": "Optativas de Inteligência Computacional",
+      "membros": [
+        "ENG1456",
+        "ENG4456",
+        "INF1038",
+        "INF1771"
+      ]
+    },
+    "CTC0422": {
+      "nome": "Optativas de Introdução à Ciência de Dados",
+      "membros": [
+        "ENG4502",
+        "INF1032"
+      ]
+    },
+    "CTC0423": {
+      "nome": "Optativas de Probabilidade e Estatística Computacional",
+      "membros": [
+        "ENG1029",
+        "ENG1536",
+        "ENG4501",
+        "INF1036"
+      ]
+    },
+    "CTC0424": {
+      "nome": "Optativas do CTC para Matemática Aplicada",
+      "membros": [
+        "ENG4402",
+        "INF1010",
+        "INF1041",
+        "INF1383",
+        "INF1721",
+        "MAT1612",
+        "MAT4303",
+        "MAT4406",
+        "MAT4640",
+        "MAT4702",
+        "MAT4901"
+      ]
+    },
+    "QUI0202": {
+      "nome": "Optativas de Extensão em Química",
+      "membros": [
+        "QUI1958",
+        "QUI1959"
+      ]
+    },
+    "QUI0600": {
+      "nome": "Optativas de Mineralogia",
+      "membros": [
+        "ENG1301",
+        "ENG1311",
+        "ENG1800",
+        "ENG1813",
+        "ENG4800",
+        "ENG4804",
+        "ENG4813"
+      ]
+    },
+    "QUI0200": {
+      "nome": "Optativas de Química",
+      "membros": [
+        "CIV1725",
+        "CIV1727",
+        "CIV1740",
+        "CTC1002",
+        "EMP1107",
+        "ENG1000",
+        "ENG1015",
+        "ENG1016",
+        "ENG1028",
+        "ENG1030",
+        "ENG1031",
+        "ENG1032",
+        "ENG1104",
+        "ENG1127",
+        "ENG1311",
+        "ENG1331",
+        "ENG1332",
+        "ENG1351",
+        "ENG1352",
+        "ENG1354",
+        "ENG1533",
+        "ENG1722",
+        "ENG1727",
+        "ENG1800",
+        "ENG1803",
+        "ENG1813",
+        "ENG1814",
+        "ENG1815",
+        "ENG1906",
+        "ENG1907",
+        "ENG1908",
+        "ENG1909",
+        "ENG1921",
+        "ENG1922",
+        "ENG1933",
+        "ENG1960",
+        "ENG1961",
+        "ENG1962",
+        "ENG1963",
+        "ENG1972",
+        "ENG1973",
+        "ENG4010",
+        "FIS1061",
+        "FIS1062",
+        "FIS1221",
+        "FIS1400",
+        "FIS1405",
+        "FIS1602",
+        "GEO1100",
+        "GEO1600",
+        "GEO1708",
+        "INF1007",
+        "INF1037",
+        "LET1801",
+        "LET1802",
+        "MEC1801",
+        "MET1851",
+        "MET1852",
+        "MET1855",
+        "MET2838",
+        "MET2839",
+        "MET2840",
+        "MQI2001",
+        "MQI2002",
+        "MQI2003",
+        "MQI2101",
+        "QUI1767",
+        "QUI1798",
+        "QUI1799",
+        "QUI1828",
+        "QUI1963",
+        "QUI1965",
+        "QUI1966",
+        "QUI1967",
+        "QUI1968",
+        "QUI1969",
+        "QUI1970",
+        "QUI2220",
+        "QUI2221",
+        "QUI2222",
+        "QUI2431",
+        "QUI2615",
+        "QUI2621",
+        "QUI2622",
+        "QUI2624",
+        "QUI2635",
+        "QUI2641",
+        "QUI2643",
+        "QUI2647",
+        "QUI2650",
+        "QUI2651",
+        "QUI2685",
+        "QUI2721",
+        "QUI2722",
+        "QUI2724",
+        "QUI2725",
+        "QUI2726",
+        "QUI2950"
+      ]
+    },
+    "QUI0700": {
+      "nome": "Optativas de Química Avançada",
+      "membros": [
+        "QUI2220",
+        "QUI2221",
+        "QUI2223",
+        "QUI2224",
+        "QUI2226",
+        "QUI2227",
+        "QUI2320",
+        "QUI2322",
+        "QUI2323",
+        "QUI2324",
+        "QUI2412",
+        "QUI2431",
+        "QUI2432",
+        "QUI2433",
+        "QUI2434",
+        "QUI2523",
+        "QUI2527",
+        "QUI2528",
+        "QUI2529",
+        "QUI2530",
+        "QUI2531",
+        "QUI2533",
+        "QUI2535",
+        "QUI2612",
+        "QUI2616",
+        "QUI2618",
+        "QUI2619",
+        "QUI2621",
+        "QUI2632",
+        "QUI2633",
+        "QUI2634",
+        "QUI2635",
+        "QUI2636",
+        "QUI2637",
+        "QUI2640",
+        "QUI2641",
+        "QUI2643",
+        "QUI2647",
+        "QUI2667",
+        "QUI2668",
+        "QUI2672",
+        "QUI2685",
+        "QUI2689",
+        "QUI2694",
+        "QUI2695",
+        "QUI2708",
+        "QUI2741",
+        "QUI2950"
+      ]
+    },
+    "QUI0400": {
+      "nome": "Optativas de Economia, Administração e Empreendedorismo",
+      "membros": [
+        "EMP1011",
+        "EMP1103",
+        "EMP1116",
+        "EMP1117",
+        "EMP1118",
+        "EMP1119",
+        "EMP1200",
+        "EMP1310",
+        "EMP1320",
+        "EMP1330",
+        "EMP1500",
+        "EMP1503",
+        "EMP1504"
+      ]
+    },
+    "BIA0100": {
+      "nome": "Optativas de Pesquisa Operacional",
+      "membros": [
+        "ENG4467",
+        "ENG4503",
+        "ENG9503"
+      ]
+    },
+    "BIA0102": {
+      "nome": "Optativas de Estatística Avançada",
+      "membros": [
+        "ENG1469",
+        "ENG4506",
+        "ENG4536",
+        "ENG4537",
+        "ENG9506"
+      ]
+    },
+    "BIA0103": {
+      "nome": "Optativas de Identificação e Criação de Soluções",
+      "membros": [
+        "ADM1915",
+        "EMP1320"
+      ]
+    },
+    "BIA0105": {
+      "nome": "Optativas de Liderança",
+      "membros": [
+        "ADM1644",
+        "ADM1916",
+        "ADM1935",
+        "ADM1944",
+        "EMP1018"
+      ]
+    },
+    "BIA0107": {
+      "nome": "Optativas de Gestão Estratégica",
+      "membros": [
+        "ADM1000",
+        "ADM1045",
+        "ADM1330",
+        "ADM1457",
+        "ADM1496",
+        "ADM1644",
+        "ADM1647",
+        "ADM1935",
+        "EMP1009"
+      ]
+    },
+    "BIA0104": {
+      "nome": "Optativas de Estudos Interdisciplinares em IA",
+      "membros": [
+        "CTN1417",
+        "CTN1422",
+        "DSG1862",
+        "DSG1863",
+        "DSG1941",
+        "DSG1951",
+        "DSG1957",
+        "DSG1967",
+        "FIL1702",
+        "JUR1251",
+        "JUR1809",
+        "JUR1855",
+        "NEC1605",
+        "PSI1063",
+        "PSI1064",
+        "PSI1067",
+        "PSI1068",
+        "SOC1501",
+        "SOC1502"
+      ]
+    },
+    "BIA0106": {
+      "nome": "Optativas de Estudos Avançados em IA",
+      "membros": [
+        "ELE2363",
+        "ELE2364",
+        "ELE2395",
+        "ENG4509",
+        "ENG4514",
+        "ENG4529",
+        "ENG4539",
+        "ENG4540",
+        "ENG4541",
+        "ENG4714",
+        "ENG9910",
+        "IND2443",
+        "IND2602",
+        "IND2605",
+        "IND2616",
+        "IND2626",
+        "IND2627",
+        "INF1015",
+        "INF1041",
+        "INF1316",
+        "INF1406",
+        "INF1640",
+        "INF2070",
+        "MAT1320",
+        "MAT2229",
+        "MAT2330",
+        "MAT4174",
+        "MAT4231",
+        "MAT4232",
+        "MAT4330",
+        "QUI2538"
+      ]
     }
   },
   "cursos": [
@@ -434,6 +1503,718 @@
                 [
                   "EXT0100",
                   8
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-ambiental",
+      "nome": "Engenharia Ambiental",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_ambiental.html",
+      "curriculos": [
+        {
+          "id": "eamb-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "QUI4740",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "QUI4907",
+                  3
+                ],
+                [
+                  "BIO1302",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "QUI4908",
+                  3
+                ],
+                [
+                  "GEO1100",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4920",
+                  4
+                ],
+                [
+                  "QUI4797",
+                  3
+                ],
+                [
+                  "ENG4727",
+                  3
+                ],
+                [
+                  "ENG4261",
+                  4
+                ],
+                [
+                  "ENG4241",
+                  4
+                ],
+                [
+                  "ENG4281",
+                  4
+                ],
+                [
+                  "QUI4788",
+                  3
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4921",
+                  4
+                ],
+                [
+                  "ENG4284",
+                  4
+                ],
+                [
+                  "CIV1324",
+                  3
+                ],
+                [
+                  "ENG4242",
+                  4
+                ],
+                [
+                  "ENG4282",
+                  4
+                ],
+                [
+                  "ENG4028",
+                  3
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4922",
+                  3
+                ],
+                [
+                  "ENG4911",
+                  2
+                ],
+                [
+                  "ENG4351",
+                  2
+                ],
+                [
+                  "ENG4243",
+                  2
+                ],
+                [
+                  "ENG4901",
+                  4
+                ],
+                [
+                  "ENG4354",
+                  4
+                ],
+                [
+                  "ENG4910",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4923",
+                  3
+                ],
+                [
+                  "ENG4912",
+                  2
+                ],
+                [
+                  "ENG4906",
+                  2
+                ],
+                [
+                  "ENG4900",
+                  4
+                ],
+                [
+                  "ENG4913",
+                  2
+                ],
+                [
+                  "ENG4914",
+                  2
+                ],
+                [
+                  "JUR1111",
+                  2
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "ELL0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4924",
+                  3
+                ],
+                [
+                  "ENG4130",
+                  2
+                ],
+                [
+                  "ENG4904",
+                  2
+                ],
+                [
+                  "ENG4915",
+                  2
+                ],
+                [
+                  "ENG4722",
+                  3
+                ],
+                [
+                  "ENG4150",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  7
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4131",
+                  2
+                ],
+                [
+                  "ENG4905",
+                  4
+                ],
+                [
+                  "ENG4519",
+                  2
+                ],
+                [
+                  "ELU0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-civil",
+      "nome": "Engenharia Civil",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_civil.html",
+      "curriculos": [
+        {
+          "id": "eciv-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "ENG4201",
+                  2
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "QUI4740",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "ENG4202",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4250",
+                  3
+                ],
+                [
+                  "ENG4221",
+                  4
+                ],
+                [
+                  "ENG4241",
+                  4
+                ],
+                [
+                  "ENG4281",
+                  4
+                ],
+                [
+                  "ENG4203",
+                  4
+                ],
+                [
+                  "ENG4204",
+                  4
+                ],
+                [
+                  "ENG4018",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4260",
+                  3
+                ],
+                [
+                  "ENG4261",
+                  4
+                ],
+                [
+                  "ENG4282",
+                  4
+                ],
+                [
+                  "ENG4222",
+                  4
+                ],
+                [
+                  "ENG4242",
+                  4
+                ],
+                [
+                  "ENG4205",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4270",
+                  3
+                ],
+                [
+                  "ENG4262",
+                  4
+                ],
+                [
+                  "ENG4244",
+                  4
+                ],
+                [
+                  "ENG4223",
+                  4
+                ],
+                [
+                  "ENG4243",
+                  2
+                ],
+                [
+                  "ENG4283",
+                  4
+                ],
+                [
+                  "ENG4206",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4280",
+                  3
+                ],
+                [
+                  "ENG4207",
+                  4
+                ],
+                [
+                  "ENG4224",
+                  4
+                ],
+                [
+                  "ENG4263",
+                  4
+                ],
+                [
+                  "ENG4245",
+                  4
+                ],
+                [
+                  "ENG4284",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4132",
+                  2
+                ],
+                [
+                  "ENG4208",
+                  4
+                ],
+                [
+                  "ENG4151",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  6
+                ],
+                [
+                  "JUR0205",
+                  2
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4133",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  4
+                ],
+                [
+                  "ELU0900",
+                  4
+                ],
+                [
+                  "ENG0567",
+                  4
                 ]
               ]
             },
@@ -797,39 +2578,47 @@
       ]
     },
     {
-      "id": "sistemas-informacao",
-      "nome": "Sistemas de Informação",
+      "id": "eng-automacao",
+      "nome": "Engenharia de Controle e Automação",
       "centro": "CTC",
-      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/sistemas_informacao.html",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_automacao.html",
       "curriculos": [
         {
-          "id": "si-2017",
-          "nome": "Currículo 2017",
-          "creditosTotais": 212,
-          "nota": "A página do curso informa 212 créditos, mas as disciplinas listadas somam 208.",
+          "id": "eca-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "nota": "A página do curso informa 250 créditos, mas as disciplinas listadas somam 238.",
           "periodos": [
             {
               "periodo": 1,
               "itens": [
                 [
-                  "INF1025",
+                  "ENG4010",
                   4
                 ],
                 [
-                  "INF1008",
+                  "EMP1310",
                   2
                 ],
                 [
-                  "INF1009",
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
                   4
                 ],
                 [
-                  "INF1403",
-                  4
-                ],
-                [
-                  "MAT1161",
+                  "CTC4002",
                   6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
                 ]
               ]
             },
@@ -837,28 +2626,36 @@
               "periodo": 2,
               "itens": [
                 [
-                  "ADM1010",
+                  "ENG4021",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "INF1037",
                   4
                 ],
                 [
-                  "CRE1100",
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4200",
                   4
                 ],
                 [
-                  "INF1007",
-                  4
+                  "ENG4004",
+                  2
                 ],
                 [
-                  "INF1020",
-                  4
-                ],
-                [
-                  "MAT1162",
-                  4
-                ],
-                [
-                  "MAT1260",
-                  4
+                  "INF1012",
+                  2
                 ]
               ]
             },
@@ -866,27 +2663,31 @@
               "periodo": 3,
               "itens": [
                 [
-                  "ADM1019",
+                  "ENG4033",
                   4
                 ],
                 [
-                  "CRE0700",
-                  4
-                ],
-                [
-                  "ENG1029",
-                  4
-                ],
-                [
-                  "INF1010",
-                  4
-                ],
-                [
-                  "INF1012",
+                  "ENG0425",
                   2
                 ],
                 [
-                  "INF1018",
+                  "ENG4420",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "ENG4700",
                   4
                 ]
               ]
@@ -895,24 +2696,32 @@
               "periodo": 4,
               "itens": [
                 [
-                  "ADM1006",
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
                   4
                 ],
                 [
-                  "INF1301",
+                  "ENG4501",
                   4
                 ],
                 [
-                  "INF1383",
+                  "MAT4163",
                   4
                 ],
                 [
-                  "INF1626",
+                  "MAT4174",
+                  6
+                ],
+                [
+                  "ENG4703",
                   4
                 ],
                 [
-                  "INF1631",
-                  4
+                  "ENG4011",
+                  2
                 ]
               ]
             },
@@ -920,27 +2729,27 @@
               "periodo": 5,
               "itens": [
                 [
-                  "CRE1141",
-                  2
-                ],
-                [
-                  "INF1023",
+                  "ENG4051",
                   4
                 ],
                 [
-                  "INF1377",
+                  "ENG0434",
                   4
                 ],
                 [
-                  "INF1408",
+                  "ENG4421",
                   4
                 ],
                 [
-                  "INF1636",
+                  "ENG4731",
                   4
                 ],
                 [
-                  "INF1721",
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4705",
                   4
                 ]
               ]
@@ -949,28 +2758,32 @@
               "periodo": 6,
               "itens": [
                 [
-                  "CRE1172/CRE1175",
-                  2
-                ],
-                [
-                  "FIL0300",
+                  "ENG4061",
                   4
                 ],
                 [
-                  "INF1013",
+                  "ENG4732",
                   4
                 ],
                 [
-                  "INF1317",
+                  "ENG0460",
                   4
                 ],
                 [
-                  "INF1407",
+                  "INF1383",
                   4
                 ],
                 [
-                  "JUR1809",
-                  2
+                  "ENG4415",
+                  4
+                ],
+                [
+                  "ENG4718",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
                 ]
               ]
             },
@@ -978,23 +2791,35 @@
               "periodo": 7,
               "itens": [
                 [
-                  "INF1014",
-                  1
+                  "ENG4030",
+                  3
                 ],
                 [
-                  "INF1021",
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG0558",
                   4
                 ],
                 [
-                  "INF1410",
+                  "ENG4719",
                   4
                 ],
                 [
-                  "INF1413",
+                  "ENG4422",
                   4
                 ],
                 [
-                  "INF1950",
+                  "ENG4782",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE1241",
                   2
                 ]
               ]
@@ -1003,19 +2828,427 @@
               "periodo": 8,
               "itens": [
                 [
-                  "INF1414",
+                  "ENG4136",
+                  2
+                ],
+                [
+                  "ENG0463",
+                  3
+                ],
+                [
+                  "ENG4444",
                   4
                 ],
                 [
-                  "INF1416",
+                  "ENG4784",
                   4
                 ],
                 [
-                  "INF1920",
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4137",
+                  2
+                ],
+                [
+                  "ENG4471",
+                  4
+                ],
+                [
+                  "ENG0446",
+                  3
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4154",
                   1
                 ],
                 [
-                  "INF1951",
+                  "INF1640",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ENG0450",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  7
+                ],
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-materiais",
+      "nome": "Engenharia de Materiais e Nanotecnologia",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_nanotecnologia.html",
+      "curriculos": [
+        {
+          "id": "emn-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "QUI4740",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "QUI1703",
+                  3
+                ],
+                [
+                  "ENG4330",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "QUI4788",
+                  3
+                ],
+                [
+                  "QUI1712",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4305",
+                  2
+                ],
+                [
+                  "ENG4361",
+                  3
+                ],
+                [
+                  "ENG4331",
+                  4
+                ],
+                [
+                  "ENG4028",
+                  3
+                ],
+                [
+                  "FIS4505",
+                  4
+                ],
+                [
+                  "FIS4400",
+                  4
+                ],
+                [
+                  "ENG4007",
+                  2
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4306",
+                  2
+                ],
+                [
+                  "ENG4362",
+                  3
+                ],
+                [
+                  "ENG4332",
+                  4
+                ],
+                [
+                  "ENG4333",
+                  4
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "FIS4221",
+                  4
+                ],
+                [
+                  "QUI4750",
+                  3
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4307",
+                  2
+                ],
+                [
+                  "ENG4318",
+                  3
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "ENG4800",
+                  4
+                ],
+                [
+                  "QUI4755",
+                  3
+                ],
+                [
+                  "FIS4407",
+                  4
+                ],
+                [
+                  "FIS4451",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4138",
+                  2
+                ],
+                [
+                  "ENG0339",
+                  6
+                ],
+                [
+                  "ENG4314",
+                  3
+                ],
+                [
+                  "ENG4313",
+                  4
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4139",
+                  2
+                ],
+                [
+                  "ENG0341",
+                  6
+                ],
+                [
+                  "ENG4334",
+                  3
+                ],
+                [
+                  "QUI4769",
+                  3
+                ],
+                [
+                  "QUI1768",
+                  3
+                ],
+                [
+                  "ELL0900",
+                  3
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4163",
+                  1
+                ],
+                [
+                  "ENG0341",
+                  3
+                ],
+                [
+                  "ENG0339",
+                  3
+                ],
+                [
+                  "ENG4342",
+                  2
+                ],
+                [
+                  "EXT0100",
+                  5
+                ],
+                [
+                  "ELU0900",
                   2
                 ]
               ]
@@ -1026,14 +3259,1028 @@
                 [
                   "ACP0900",
                   10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-producao",
+      "nome": "Engenharia de Produção",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_producao.html",
+      "curriculos": [
+        {
+          "id": "ep-2023-far",
+          "nome": "Currículo 2023 · Finanças e Análise de Risco",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "ENG4021",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "ENG0561",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG0562",
+                  4
+                ],
+                [
+                  "MAT4164",
+                  6
+                ],
+                [
+                  "ENG0563",
+                  4
+                ],
+                [
+                  "ENG0564",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4504",
+                  4
+                ],
+                [
+                  "ENG4550",
+                  2
+                ],
+                [
+                  "ENG0565",
+                  4
+                ],
+                [
+                  "ENG0566",
+                  4
+                ],
+                [
+                  "ENG4507",
+                  3
+                ],
+                [
+                  "ENG0567",
+                  4
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG0568",
+                  3
+                ],
+                [
+                  "ENG4560",
+                  2
+                ],
+                [
+                  "ENG0569",
+                  3
+                ],
+                [
+                  "ENG0570",
+                  2
+                ],
+                [
+                  "ENG0571",
+                  6
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG0572",
+                  4
+                ],
+                [
+                  "ENG4570",
+                  2
+                ],
+                [
+                  "ENG0573",
+                  4
+                ],
+                [
+                  "ENG4514",
+                  3
+                ],
+                [
+                  "ENG0574",
+                  2
+                ],
+                [
+                  "ENG0575",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "ENG0567",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4140",
+                  2
+                ],
+                [
+                  "ENG0580",
+                  9
+                ],
+                [
+                  "ENG0576",
+                  2
+                ],
+                [
+                  "ENG0577",
+                  3
+                ],
+                [
+                  "ENG0578",
+                  3
+                ],
+                [
+                  "ENG4519",
+                  2
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4141",
+                  4
+                ],
+                [
+                  "ENG0575",
+                  6
+                ],
+                [
+                  "ENG4520",
+                  4
+                ],
+                [
+                  "ENG4521",
+                  3
+                ],
+                [
+                  "ENG0579",
+                  2
+                ],
+                [
+                  "ENG4523",
+                  3
+                ],
+                [
+                  "EXT0100",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG0580",
+                  3
+                ],
+                [
+                  "ENG4160",
+                  1
                 ],
                 [
                   "ELL0900",
-                  22
+                  14
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ep-2023-spr",
+          "nome": "Currículo 2023 · Sistemas Produtivos",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "EMP1310",
+                  2
                 ],
                 [
-                  "ELO0900",
-                  22
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "ENG4021",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "ENG0561",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG0562",
+                  4
+                ],
+                [
+                  "MAT4164",
+                  6
+                ],
+                [
+                  "ENG0563",
+                  4
+                ],
+                [
+                  "ENG0564",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4504",
+                  4
+                ],
+                [
+                  "ENG4550",
+                  2
+                ],
+                [
+                  "ENG0565",
+                  4
+                ],
+                [
+                  "ENG0566",
+                  4
+                ],
+                [
+                  "ENG4507",
+                  3
+                ],
+                [
+                  "ENG0567",
+                  4
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG0568",
+                  3
+                ],
+                [
+                  "ENG4560",
+                  2
+                ],
+                [
+                  "ENG0569",
+                  3
+                ],
+                [
+                  "ENG0570",
+                  2
+                ],
+                [
+                  "ENG0571",
+                  6
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG0572",
+                  4
+                ],
+                [
+                  "ENG4570",
+                  2
+                ],
+                [
+                  "ENG0573",
+                  4
+                ],
+                [
+                  "ENG4514",
+                  3
+                ],
+                [
+                  "ENG0574",
+                  2
+                ],
+                [
+                  "ENG0575",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "ENG0567",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4140",
+                  2
+                ],
+                [
+                  "ENG0581",
+                  9
+                ],
+                [
+                  "ENG0576",
+                  2
+                ],
+                [
+                  "ENG0577",
+                  3
+                ],
+                [
+                  "ENG0578",
+                  3
+                ],
+                [
+                  "ENG4519",
+                  2
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4141",
+                  4
+                ],
+                [
+                  "ENG0575",
+                  6
+                ],
+                [
+                  "ENG4520",
+                  4
+                ],
+                [
+                  "ENG4521",
+                  3
+                ],
+                [
+                  "ENG0579",
+                  2
+                ],
+                [
+                  "ENG4523",
+                  3
+                ],
+                [
+                  "EXT0100",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG0581",
+                  3
+                ],
+                [
+                  "ENG4160",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  14
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ep-2023-poa",
+          "nome": "Currículo 2023 · Pesquisa Operacional & Analytics",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "ENG4021",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "ENG0561",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG0562",
+                  4
+                ],
+                [
+                  "MAT4164",
+                  6
+                ],
+                [
+                  "ENG0563",
+                  4
+                ],
+                [
+                  "ENG0564",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4504",
+                  4
+                ],
+                [
+                  "ENG4550",
+                  2
+                ],
+                [
+                  "ENG0565",
+                  4
+                ],
+                [
+                  "ENG0566",
+                  4
+                ],
+                [
+                  "ENG4507",
+                  3
+                ],
+                [
+                  "ENG0567",
+                  4
+                ],
+                [
+                  "ENG4011",
+                  2
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG0568",
+                  3
+                ],
+                [
+                  "ENG4560",
+                  2
+                ],
+                [
+                  "ENG0569",
+                  3
+                ],
+                [
+                  "ENG0570",
+                  2
+                ],
+                [
+                  "ENG0571",
+                  6
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG0572",
+                  4
+                ],
+                [
+                  "ENG4570",
+                  2
+                ],
+                [
+                  "ENG0573",
+                  4
+                ],
+                [
+                  "ENG4514",
+                  3
+                ],
+                [
+                  "ENG0574",
+                  2
+                ],
+                [
+                  "ENG0575",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "ENG0567",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4140",
+                  2
+                ],
+                [
+                  "ENG0582",
+                  9
+                ],
+                [
+                  "ENG0576",
+                  2
+                ],
+                [
+                  "ENG0577",
+                  3
+                ],
+                [
+                  "ENG0578",
+                  3
+                ],
+                [
+                  "ENG4519",
+                  2
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4141",
+                  4
+                ],
+                [
+                  "ENG0575",
+                  6
+                ],
+                [
+                  "ENG4520",
+                  4
+                ],
+                [
+                  "ENG4521",
+                  3
+                ],
+                [
+                  "ENG0579",
+                  2
+                ],
+                [
+                  "ENG4523",
+                  3
+                ],
+                [
+                  "EXT0100",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG0582",
+                  3
+                ],
+                [
+                  "ENG4160",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  14
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
                 ]
               ]
             }
@@ -1368,6 +4615,2423 @@
                 [
                   "ENG0463",
                   3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ee-2023-see",
+          "nome": "Currículo 2023 · Sistemas Elétricos e Mercados de Energia",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4021",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "INF1037",
+                  4
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "INF1012",
+                  2
+                ],
+                [
+                  "INF1009",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4033",
+                  4
+                ],
+                [
+                  "ENG0425",
+                  2
+                ],
+                [
+                  "ENG4420",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "INF1383",
+                  4
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4163",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "MAT4174",
+                  6
+                ],
+                [
+                  "ENG4011",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4051",
+                  4
+                ],
+                [
+                  "ENG0434",
+                  4
+                ],
+                [
+                  "ENG4421",
+                  4
+                ],
+                [
+                  "ENG4407",
+                  4
+                ],
+                [
+                  "ENG4422",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4061",
+                  4
+                ],
+                [
+                  "ENG4415",
+                  4
+                ],
+                [
+                  "ENG0470",
+                  4
+                ],
+                [
+                  "ENG4444",
+                  4
+                ],
+                [
+                  "ENG4405",
+                  4
+                ],
+                [
+                  "ENG4411",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ],
+                [
+                  "JUR0205",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "ENG0423",
+                  4
+                ],
+                [
+                  "ENG4412",
+                  2
+                ],
+                [
+                  "ENG0445",
+                  3
+                ],
+                [
+                  "ENG0466",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4142",
+                  2
+                ],
+                [
+                  "ENG4452",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "ENG0446",
+                  3
+                ],
+                [
+                  "ENG0466",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4143",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4155",
+                  1
+                ],
+                [
+                  "ELL0900",
+                  19
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ],
+                [
+                  "ENG0448",
+                  3
+                ],
+                [
+                  "ENG0456",
+                  3
+                ],
+                [
+                  "ENG4425",
+                  4
+                ],
+                [
+                  "ENG0458",
+                  3
+                ],
+                [
+                  "ENG0459",
+                  3
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-mecanica",
+      "nome": "Engenharia Mecânica",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_mecanica.html",
+      "curriculos": [
+        {
+          "id": "emec-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "ENG4004",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4725",
+                  4
+                ],
+                [
+                  "ENG4700",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "QUI4740",
+                  4
+                ],
+                [
+                  "ENG4702",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4163",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4701",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4016",
+                  4
+                ],
+                [
+                  "ENG4031",
+                  4
+                ],
+                [
+                  "ENG4703",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "ENG4704",
+                  4
+                ],
+                [
+                  "ENG4705",
+                  4
+                ],
+                [
+                  "ENG4714",
+                  4
+                ],
+                [
+                  "ENG4032",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4718",
+                  4
+                ],
+                [
+                  "ENG4716",
+                  4
+                ],
+                [
+                  "ENG4709",
+                  4
+                ],
+                [
+                  "ENG4710",
+                  4
+                ],
+                [
+                  "ENG4027",
+                  4
+                ],
+                [
+                  "ENG4782",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4721",
+                  3
+                ],
+                [
+                  "ENG4719",
+                  4
+                ],
+                [
+                  "ENG4715",
+                  4
+                ],
+                [
+                  "ENG4707",
+                  3
+                ],
+                [
+                  "ENG4713",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4720",
+                  3
+                ],
+                [
+                  "ENG4144",
+                  2
+                ],
+                [
+                  "ENG4712",
+                  4
+                ],
+                [
+                  "ENG4717",
+                  4
+                ],
+                [
+                  "ENG4724",
+                  3
+                ],
+                [
+                  "ENG4158",
+                  1
+                ],
+                [
+                  "JUR0205",
+                  2
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4145",
+                  2
+                ],
+                [
+                  "ENG0700",
+                  12
+                ],
+                [
+                  "ELU0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eng-quimica",
+      "nome": "Engenharia Química",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/eng_quimica.html",
+      "curriculos": [
+        {
+          "id": "eq-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 250,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "ENG4010",
+                  4
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "ENG4025",
+                  2
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CTC4003",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ENG4020",
+                  2
+                ],
+                [
+                  "EMP1320",
+                  2
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "QUI4740",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ENG4030",
+                  3
+                ],
+                [
+                  "EMP1330",
+                  2
+                ],
+                [
+                  "ENG4500",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "QUI1703",
+                  3
+                ],
+                [
+                  "ENG4804",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4502",
+                  4
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "ENG4800",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "QUI4750",
+                  3
+                ],
+                [
+                  "QUI4788",
+                  3
+                ],
+                [
+                  "QUI1712",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "ENG4830",
+                  4
+                ],
+                [
+                  "ENG4028",
+                  3
+                ],
+                [
+                  "ENG4031",
+                  4
+                ],
+                [
+                  "QUI4755",
+                  3
+                ],
+                [
+                  "QUI4787",
+                  3
+                ],
+                [
+                  "QUI4751",
+                  2
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4007",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "ENG4860",
+                  2
+                ],
+                [
+                  "ENG4803",
+                  2
+                ],
+                [
+                  "ENG4813",
+                  4
+                ],
+                [
+                  "ENG4032",
+                  4
+                ],
+                [
+                  "QUI1721",
+                  3
+                ],
+                [
+                  "QUI1768",
+                  3
+                ],
+                [
+                  "QUI4769",
+                  3
+                ],
+                [
+                  "ENG4018",
+                  3
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "ENG4870",
+                  2
+                ],
+                [
+                  "ENG4809",
+                  4
+                ],
+                [
+                  "ENG4814",
+                  4
+                ],
+                [
+                  "ENG4805",
+                  3
+                ],
+                [
+                  "ENG4806",
+                  4
+                ],
+                [
+                  "QUI1723",
+                  3
+                ],
+                [
+                  "QUI4716",
+                  3
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "ENG4880",
+                  2
+                ],
+                [
+                  "ENG4807",
+                  3
+                ],
+                [
+                  "ENG4714",
+                  4
+                ],
+                [
+                  "ENG4817",
+                  3
+                ],
+                [
+                  "QUI4713",
+                  2
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 9,
+              "itens": [
+                [
+                  "ENG4890",
+                  2
+                ],
+                [
+                  "ENG4808",
+                  3
+                ],
+                [
+                  "ENG4818",
+                  3
+                ],
+                [
+                  "ENG4819",
+                  3
+                ],
+                [
+                  "ENG4146",
+                  2
+                ],
+                [
+                  "ENG4161",
+                  1
+                ],
+                [
+                  "JUR0205",
+                  2
+                ],
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 10,
+              "itens": [
+                [
+                  "ENG4816",
+                  4
+                ],
+                [
+                  "ENG4147",
+                  2
+                ],
+                [
+                  "ELL0900",
+                  9
+                ],
+                [
+                  "EXT0100",
+                  5
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fisica",
+      "nome": "Física",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/fisica.html",
+      "curriculos": [
+        {
+          "id": "fis-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 179,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "FIS4011",
+                  2
+                ],
+                [
+                  "FIS4012",
+                  2
+                ],
+                [
+                  "INF0307",
+                  4
+                ],
+                [
+                  "MAT4200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "MAT4163",
+                  4
+                ],
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "FIS4013",
+                  2
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "FIS4201",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "MAT4154",
+                  4
+                ],
+                [
+                  "FIS4004",
+                  4
+                ],
+                [
+                  "FIS4005",
+                  2
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "FIS4211",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "FIS4301",
+                  4
+                ],
+                [
+                  "FIS4505",
+                  4
+                ],
+                [
+                  "FIS4400",
+                  4
+                ],
+                [
+                  "FIS4451",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "FIS4302",
+                  4
+                ],
+                [
+                  "FIS4506",
+                  4
+                ],
+                [
+                  "FIS4221",
+                  4
+                ],
+                [
+                  "FIS4452",
+                  4
+                ],
+                [
+                  "FIS0400",
+                  4
+                ],
+                [
+                  "FIS0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "FIS4407",
+                  4
+                ],
+                [
+                  "FIS4222",
+                  4
+                ],
+                [
+                  "FIS4602",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "FIS0400",
+                  4
+                ],
+                [
+                  "FIS0900",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "FIS4406",
+                  4
+                ],
+                [
+                  "FIS0400",
+                  4
+                ],
+                [
+                  "FIS0900",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  9
+                ],
+                [
+                  "ELL0900",
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "nome": "Inteligência Artificial",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/inteligencia-artificial",
+      "curriculos": [
+        {
+          "id": "ia-2025",
+          "nome": "Currículo 2025",
+          "creditosTotais": 206,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "BIA1001",
+                  2
+                ],
+                [
+                  "BIA1002",
+                  2
+                ],
+                [
+                  "BIA1003",
+                  4
+                ],
+                [
+                  "BIA1101",
+                  3
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "EMP1310",
+                  2
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "BIA1004",
+                  4
+                ],
+                [
+                  "BIA1102",
+                  3
+                ],
+                [
+                  "BIA1201",
+                  1
+                ],
+                [
+                  "ENG4456",
+                  4
+                ],
+                [
+                  "FIL1901",
+                  4
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "MAT4200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "BIA1005",
+                  4
+                ],
+                [
+                  "BIA1006",
+                  2
+                ],
+                [
+                  "ENG4040",
+                  3
+                ],
+                [
+                  "ENG4501",
+                  4
+                ],
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "MAT4202",
+                  4
+                ],
+                [
+                  "ENG0562",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "BIA1007",
+                  4
+                ],
+                [
+                  "BIA1008",
+                  2
+                ],
+                [
+                  "BIA1104",
+                  3
+                ],
+                [
+                  "BIA1202",
+                  1
+                ],
+                [
+                  "BIA0100",
+                  4
+                ],
+                [
+                  "BIA0102",
+                  4
+                ],
+                [
+                  "BIA0103",
+                  2
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "JUR1099",
+                  2
+                ],
+                [
+                  "BIA1009",
+                  4
+                ],
+                [
+                  "BIA1010",
+                  4
+                ],
+                [
+                  "BIA1011",
+                  4
+                ],
+                [
+                  "BIA1105",
+                  3
+                ],
+                [
+                  "BIA0105",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "BIA1012",
+                  4
+                ],
+                [
+                  "BIA1013",
+                  4
+                ],
+                [
+                  "BIA1014",
+                  4
+                ],
+                [
+                  "BIA1106",
+                  3
+                ],
+                [
+                  "BIA1203",
+                  1
+                ],
+                [
+                  "CRE1241",
+                  2
+                ],
+                [
+                  "ENG0577",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "BIA1107",
+                  4
+                ],
+                [
+                  "ENG4460",
+                  4
+                ],
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "BIA0107",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "BIA1108",
+                  10
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ],
+                [
+                  "ELL0900",
+                  14
+                ],
+                [
+                  "BIA0104",
+                  8
+                ],
+                [
+                  "BIA0106",
+                  12
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematica",
+      "nome": "Matemática",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/matematica.html",
+      "curriculos": [
+        {
+          "id": "mat-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 138,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT1605",
+                  4
+                ],
+                [
+                  "CRE0712",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "MAT4163",
+                  4
+                ],
+                [
+                  "MAT1223",
+                  4
+                ],
+                [
+                  "MAT1606",
+                  4
+                ],
+                [
+                  "CTC0412",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "MAT0416",
+                  4
+                ],
+                [
+                  "MAT1612",
+                  4
+                ],
+                [
+                  "MAT4403",
+                  4
+                ],
+                [
+                  "MAT1502",
+                  4
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "MAT1224",
+                  4
+                ],
+                [
+                  "MAT1414",
+                  4
+                ],
+                [
+                  "MAT1811",
+                  4
+                ],
+                [
+                  "MAT4404",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "MAT1907",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  8
+                ],
+                [
+                  "MAT0421",
+                  4
+                ],
+                [
+                  "MAT0422",
+                  4
+                ],
+                [
+                  "MAT0423",
+                  4
+                ],
+                [
+                  "MAT0424",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  12
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matematica-aplicada",
+      "nome": "Matemática Aplicada e Computacional (Ciência de Dados)",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/matematica-aplicada/",
+      "curriculos": [
+        {
+          "id": "mac-2025",
+          "nome": "Currículo 2025",
+          "creditosTotais": 140,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "CRE1200",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "MAT1605",
+                  4
+                ],
+                [
+                  "MAT1223",
+                  4
+                ],
+                [
+                  "INF1037",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "CRE0712",
+                  4
+                ],
+                [
+                  "MAT4163",
+                  4
+                ],
+                [
+                  "MAT0420",
+                  4
+                ],
+                [
+                  "MAT1606",
+                  4
+                ],
+                [
+                  "CTC0412",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "MAT0416",
+                  4
+                ],
+                [
+                  "MAT4403",
+                  4
+                ],
+                [
+                  "MAT1502",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "MAT1224",
+                  4
+                ],
+                [
+                  "MAT1414",
+                  4
+                ],
+                [
+                  "MAT1811",
+                  4
+                ],
+                [
+                  "MAT4404",
+                  4
+                ],
+                [
+                  "MAT4330",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "CRE1241",
+                  2
+                ],
+                [
+                  "MAT1907",
+                  4
+                ],
+                [
+                  "CTC0421",
+                  4
+                ],
+                [
+                  "CTC0422",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "CRE1275",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  8
+                ],
+                [
+                  "CTC0423",
+                  4
+                ],
+                [
+                  "CTC0424",
+                  4
+                ],
+                [
+                  "ELL0900",
+                  6
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quimica",
+      "nome": "Química",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/quimica.html",
+      "curriculos": [
+        {
+          "id": "qui-2023",
+          "nome": "Currículo 2023",
+          "creditosTotais": 209,
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "CTC4001",
+                  4
+                ],
+                [
+                  "CTC4002",
+                  6
+                ],
+                [
+                  "FIS4001",
+                  5
+                ],
+                [
+                  "MAT4161",
+                  6
+                ],
+                [
+                  "QUI4740",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "MAT4162",
+                  4
+                ],
+                [
+                  "FIS4002",
+                  5
+                ],
+                [
+                  "QUI4750",
+                  3
+                ],
+                [
+                  "CRE1200",
+                  4
+                ],
+                [
+                  "QUI1721",
+                  3
+                ],
+                [
+                  "QUI1722",
+                  3
+                ],
+                [
+                  "QUI1703",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "MAT4200",
+                  4
+                ],
+                [
+                  "QUI4705",
+                  4
+                ],
+                [
+                  "QUI1712",
+                  3
+                ],
+                [
+                  "QUI1723",
+                  3
+                ],
+                [
+                  "QUI4724",
+                  3
+                ],
+                [
+                  "QUI4751",
+                  2
+                ],
+                [
+                  "QUI4755",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "CRE0712",
+                  4
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "QUI4706",
+                  3
+                ],
+                [
+                  "QUI4788",
+                  3
+                ],
+                [
+                  "ENG4015",
+                  2
+                ],
+                [
+                  "QUI4753",
+                  4
+                ],
+                [
+                  "MAT4154",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "FIS4003",
+                  6
+                ],
+                [
+                  "ENG4028",
+                  3
+                ],
+                [
+                  "QUI1735",
+                  4
+                ],
+                [
+                  "QUI1736",
+                  3
+                ],
+                [
+                  "QUI4745",
+                  2
+                ],
+                [
+                  "CRE1241",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "QUI1768",
+                  3
+                ],
+                [
+                  "QUI4769",
+                  3
+                ],
+                [
+                  "QUI4787",
+                  3
+                ],
+                [
+                  "QUI4715",
+                  2
+                ],
+                [
+                  "QUI1963",
+                  3
+                ],
+                [
+                  "QUI4789",
+                  4
+                ],
+                [
+                  "QUI4797",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "CRE1275",
+                  2
+                ],
+                [
+                  "QUI1964",
+                  4
+                ],
+                [
+                  "QUI1737",
+                  4
+                ],
+                [
+                  "QUI4962",
+                  4
+                ],
+                [
+                  "QUI1742",
+                  3
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "QUI4767",
+                  3
+                ],
+                [
+                  "QUI1845",
+                  2
+                ],
+                [
+                  "QUI4743",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ],
+                [
+                  "ELL0900",
+                  6
+                ],
+                [
+                  "QUI0202",
+                  10
+                ],
+                [
+                  "QUI0600",
+                  3
+                ],
+                [
+                  "QUI0200",
+                  7
+                ],
+                [
+                  "QUI0700",
+                  8
+                ],
+                [
+                  "QUI0400",
+                  4
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sistemas-informacao",
+      "nome": "Sistemas de Informação",
+      "centro": "CTC",
+      "fonte": "https://www.puc-rio.br/ensinopesq/ccg/sistemas_informacao.html",
+      "curriculos": [
+        {
+          "id": "si-2017",
+          "nome": "Currículo 2017",
+          "creditosTotais": 212,
+          "nota": "A página do curso informa 212 créditos, mas as disciplinas listadas somam 208.",
+          "periodos": [
+            {
+              "periodo": 1,
+              "itens": [
+                [
+                  "INF1025",
+                  4
+                ],
+                [
+                  "INF1008",
+                  2
+                ],
+                [
+                  "INF1009",
+                  4
+                ],
+                [
+                  "INF1403",
+                  4
+                ],
+                [
+                  "MAT1161",
+                  6
+                ]
+              ]
+            },
+            {
+              "periodo": 2,
+              "itens": [
+                [
+                  "ADM1010",
+                  4
+                ],
+                [
+                  "CRE1100",
+                  4
+                ],
+                [
+                  "INF1007",
+                  4
+                ],
+                [
+                  "INF1020",
+                  4
+                ],
+                [
+                  "MAT1162",
+                  4
+                ],
+                [
+                  "MAT1260",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 3,
+              "itens": [
+                [
+                  "ADM1019",
+                  4
+                ],
+                [
+                  "CRE0700",
+                  4
+                ],
+                [
+                  "ENG1029",
+                  4
+                ],
+                [
+                  "INF1010",
+                  4
+                ],
+                [
+                  "INF1012",
+                  2
+                ],
+                [
+                  "INF1018",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 4,
+              "itens": [
+                [
+                  "ADM1006",
+                  4
+                ],
+                [
+                  "INF1301",
+                  4
+                ],
+                [
+                  "INF1383",
+                  4
+                ],
+                [
+                  "INF1626",
+                  4
+                ],
+                [
+                  "INF1631",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 5,
+              "itens": [
+                [
+                  "CRE1141",
+                  2
+                ],
+                [
+                  "INF1023",
+                  4
+                ],
+                [
+                  "INF1377",
+                  4
+                ],
+                [
+                  "INF1408",
+                  4
+                ],
+                [
+                  "INF1636",
+                  4
+                ],
+                [
+                  "INF1721",
+                  4
+                ]
+              ]
+            },
+            {
+              "periodo": 6,
+              "itens": [
+                [
+                  "CRE1172/CRE1175",
+                  2
+                ],
+                [
+                  "FIL0300",
+                  4
+                ],
+                [
+                  "INF1013",
+                  4
+                ],
+                [
+                  "INF1317",
+                  4
+                ],
+                [
+                  "INF1407",
+                  4
+                ],
+                [
+                  "JUR1809",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 7,
+              "itens": [
+                [
+                  "INF1014",
+                  1
+                ],
+                [
+                  "INF1021",
+                  4
+                ],
+                [
+                  "INF1410",
+                  4
+                ],
+                [
+                  "INF1413",
+                  4
+                ],
+                [
+                  "INF1950",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 8,
+              "itens": [
+                [
+                  "INF1414",
+                  4
+                ],
+                [
+                  "INF1416",
+                  4
+                ],
+                [
+                  "INF1920",
+                  1
+                ],
+                [
+                  "INF1951",
+                  2
+                ]
+              ]
+            },
+            {
+              "periodo": 0,
+              "itens": [
+                [
+                  "ACP0900",
+                  10
+                ],
+                [
+                  "ELL0900",
+                  22
+                ],
+                [
+                  "ELO0900",
+                  22
                 ]
               ]
             }
