@@ -223,8 +223,26 @@
       "pre": "ENG4134",
       "co": ""
     },
+    "ENG4142": {
+      "nome": "Projeto de Graduação em Engenharia Elétrica I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4143": {
+      "nome": "Projeto de Graduação em Engenharia Elétrica II",
+      "creditos": 2,
+      "pre": "ENG4142",
+      "co": ""
+    },
     "ENG4153": {
       "nome": "Estágio Supervisionado em Engenharia da Computação",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4155": {
+      "nome": "Estágio Supervisionado em Engenharia Elétrica",
       "creditos": 1,
       "pre": "160cr",
       "co": ""
@@ -241,10 +259,34 @@
       "pre": "FIS1007 | FIS1061 | FIS4003",
       "co": ""
     },
+    "ENG4407": {
+      "nome": "Eletromagnetismo I",
+      "creditos": 4,
+      "pre": "(ENG1400 | MAT4174) & (FIS1051 | FIS4003) & (MAT1163 | MAT4163)",
+      "co": ""
+    },
+    "ENG4411": {
+      "nome": "Princípios de Comunicações",
+      "creditos": 4,
+      "pre": "ENG1410 | MAT4174",
+      "co": ""
+    },
+    "ENG4412": {
+      "nome": "Instalações Elétricas",
+      "creditos": 2,
+      "pre": "(CTC4003 | ENG1003) & (ENG1421 | ENG4421)",
+      "co": ""
+    },
     "ENG4413": {
       "nome": "Técnicas Digitais",
       "creditos": 6,
       "pre": "ENG1420 | ENG4420",
+      "co": ""
+    },
+    "ENG4415": {
+      "nome": "Conversão Eletromecânica de Energia",
+      "creditos": 4,
+      "pre": "((ENG1404 & ENG1421) | ENG4421) & (FIS1051 | FIS4003)",
       "co": ""
     },
     "ENG4418": {
@@ -271,10 +313,22 @@
       "pre": "(ENG1400 & (ENG1420 | ENG4420) & (MAT1154 | MAT4154)) | ((ENG1420 | ENG4420) & MAT4174)",
       "co": ""
     },
+    "ENG4422": {
+      "nome": "Introdução a Sistemas de Energia Elétrica",
+      "creditos": 4,
+      "pre": "ENG1420 | ENG4420",
+      "co": ""
+    },
     "ENG4431": {
       "nome": "Coleta e Persistência de Dados",
       "creditos": 2,
       "pre": "INF1007 | INF1037",
+      "co": ""
+    },
+    "ENG4444": {
+      "nome": "Eletrônica Analógica I",
+      "creditos": 4,
+      "pre": "(ENG1404 & ENG1421) | ENG4421",
       "co": ""
     },
     "ENG4448": {
@@ -287,6 +341,12 @@
       "nome": "Arquitetura de Computadores",
       "creditos": 4,
       "pre": "ELE1035 | ELE1720 | ENG1413 | ENG1459 | ENG4413 | ENG4419",
+      "co": ""
+    },
+    "ENG4452": {
+      "nome": "Eletrônica de Potência e Energias Renováveis",
+      "creditos": 4,
+      "pre": "ENG1421 | ENG4421",
       "co": ""
     },
     "ENG4456": {
@@ -725,6 +785,12 @@
       "nome": "Cálculo a Várias Variáveis I",
       "creditos": 4,
       "pre": "(MAT1158 & NIVEL:MATEMÁTICA:3) | (MAT1161 & NIVEL:MATEMÁTICA:3) | (MAT1181 & NIVEL:MATEMÁTICA:3) | (MAT4161 & NIVEL:MATEMÁTICA:3) | (MAT4181 & NIVEL:MATEMÁTICA:3)",
+      "co": ""
+    },
+    "MAT4163": {
+      "nome": "Cálculo a Várias Variáveis II",
+      "creditos": 4,
+      "pre": "(MAT1162 | MAT1182 | MAT1342 | MAT4162 | MAT4182) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280)",
       "co": ""
     },
     "MAT4174": {
