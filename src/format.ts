@@ -1,4 +1,4 @@
-import type { Section } from './types.ts'
+import type { Grade, Section } from './types.ts'
 
 export const DAYS = ['Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado']
 export const SHORT_DAYS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sáb']
@@ -10,4 +10,9 @@ export function duration(minutes: number): string {
 }
 export function sectionTimes(section: Section): string {
   return section.slots.map((slot) => `${SHORT_DAYS[slot.day]} ${time(slot.start)}–${time(slot.end)}`).join(' · ')
+}
+
+/** Dias da semana com aula em uma grade (0 = segunda … 5 = sábado). */
+export function gradeDays(grade: Grade): Set<number> {
+  return new Set(grade.sections.flatMap((section) => section.slots.map((slot) => slot.day)))
 }
