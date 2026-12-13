@@ -1,0 +1,5525 @@
+{
+  "_formato": "Pré e co-requisitos copiados das ementas da PUC-Rio (ementa.aspx?cd=CODIGO). Sintaxe: '|' = ou, '&' = e, parênteses agrupam. Átomos: código da disciplina (INF1010), '120cr' (créditos mínimos), 'NIVEL:PORTUGUÊS:3' (nivelamento/nível). Vazio = sem requisito. Co-requisito: cursar junto ou já ter cursado.",
+  "disciplinas": {
+    "ACN1038": {
+      "nome": "Curadoria e Prod em Art e Cult",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1000": {
+      "nome": "Como Funciona Um Negocio",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1006": {
+      "nome": "Introdução à Análise Administrativa",
+      "creditos": 4,
+      "pre": "ADM1005 | ADM1010 | ADM1951 | ENG1021",
+      "co": ""
+    },
+    "ADM1010": {
+      "nome": "Análise Empresarial",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1019": {
+      "nome": "Introdução a Finanças",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1045": {
+      "nome": "Analytics para Negócios I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1330": {
+      "nome": "Gestão Financeira",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1451": {
+      "nome": "Principios de Marketing",
+      "creditos": 4,
+      "pre": "ADM1951 | ENG1021",
+      "co": ""
+    },
+    "ADM1457": {
+      "nome": "Gestao de Marketing I",
+      "creditos": 4,
+      "pre": "ADM1000 | ADM1951 | 40cr",
+      "co": ""
+    },
+    "ADM1496": {
+      "nome": "Marketing para Empreendedores",
+      "creditos": 4,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ADM1644": {
+      "nome": "Gestao de Pessoas",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ADM1647": {
+      "nome": "Estrategia de Empresas",
+      "creditos": 4,
+      "pre": "60cr",
+      "co": ""
+    },
+    "ADM1657": {
+      "nome": "Neg Sust e Gest Socio Estrateg",
+      "creditos": 4,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ADM1915": {
+      "nome": "Design Thinking na Gestao Emp",
+      "creditos": 4,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ADM1916": {
+      "nome": "Fundamentos da Lideranca",
+      "creditos": 4,
+      "pre": "ADM1640 | 90cr",
+      "co": ""
+    },
+    "ADM1935": {
+      "nome": "People Analytics Tom Dec G.P",
+      "creditos": 4,
+      "pre": "60cr",
+      "co": ""
+    },
+    "ADM1944": {
+      "nome": "Competências e Papeis Gestor",
+      "creditos": 2,
+      "pre": "60cr",
+      "co": ""
+    },
+    "ADM1979": {
+      "nome": "Resp Social/Govern Corporativa",
+      "creditos": 2,
+      "pre": "60cr",
+      "co": ""
+    },
+    "ARQ1501": {
+      "nome": "Extensão em Proj Ambientais",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ARQ1502": {
+      "nome": "Gráfica Digital em Urbanismo",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ARQ1503": {
+      "nome": "Canteiro Experimental",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ARQ1504": {
+      "nome": "Favlab",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ARQ1505": {
+      "nome": "Ass Interdisc em Hab Social",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1001": {
+      "nome": "Gestão de Projetos e Risco",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1002": {
+      "nome": "Inteligência Artificial e Sociedade",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1003": {
+      "nome": "Engenharia de Conhecimento e Lógica",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1004": {
+      "nome": "Estrutura de Dados em Python",
+      "creditos": 4,
+      "pre": "CTC4002",
+      "co": ""
+    },
+    "BIA1005": {
+      "nome": "Introdução Prática à Inteligência Artificial",
+      "creditos": 4,
+      "pre": "BIA1004",
+      "co": ""
+    },
+    "BIA1006": {
+      "nome": "Introdução à Inteligência Artificial Centrada no Humano",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1007": {
+      "nome": "Machine Learning e Redes Neurais",
+      "creditos": 4,
+      "pre": "ENG4456 & MAT4162",
+      "co": ""
+    },
+    "BIA1008": {
+      "nome": "Sistemas de Bancos de Dados",
+      "creditos": 2,
+      "pre": "CTC4002",
+      "co": ""
+    },
+    "BIA1009": {
+      "nome": "Deep Learning",
+      "creditos": 4,
+      "pre": "BIA1007",
+      "co": ""
+    },
+    "BIA1010": {
+      "nome": "Processamento de Linguagem Natural",
+      "creditos": 4,
+      "pre": "BIA1007",
+      "co": ""
+    },
+    "BIA1011": {
+      "nome": "Algoritmos",
+      "creditos": 4,
+      "pre": "BIA1004",
+      "co": ""
+    },
+    "BIA1012": {
+      "nome": "Modelos de IA Generativa",
+      "creditos": 4,
+      "pre": "BIA1009 & BIA1010",
+      "co": ""
+    },
+    "BIA1013": {
+      "nome": "Agentes Autônomos e Sistemas Multi-agente",
+      "creditos": 4,
+      "pre": "ENG4501 & MAT4162",
+      "co": ""
+    },
+    "BIA1014": {
+      "nome": "Decisão Sequencial e Aprendizado",
+      "creditos": 4,
+      "pre": "ENG4501 & MAT4162 & MAT4202",
+      "co": ""
+    },
+    "BIA1101": {
+      "nome": "Projeto Integrado de Introdução à Inteligência Artificial",
+      "creditos": 3,
+      "pre": "",
+      "co": "BIA1001 & BIA1002"
+    },
+    "BIA1102": {
+      "nome": "Projeto Integrado de Sistemas Inteligentes",
+      "creditos": 3,
+      "pre": "BIA1101",
+      "co": "BIA1201 & ENG4456"
+    },
+    "BIA1104": {
+      "nome": "Projeto Integrado de Machine Learning e Redes Neurais",
+      "creditos": 3,
+      "pre": "BIA1102",
+      "co": "BIA1007 & BIA1202"
+    },
+    "BIA1105": {
+      "nome": "Projeto Integrado de Deep Learning",
+      "creditos": 3,
+      "pre": "ENG4040 & NIVEL:PORTUGUÊS:3",
+      "co": "BIA1009"
+    },
+    "BIA1106": {
+      "nome": "Projeto Integrado de Inteligência Artificial Generativa",
+      "creditos": 3,
+      "pre": "BIA1104",
+      "co": "BIA1012 & BIA1203"
+    },
+    "BIA1107": {
+      "nome": "Projeto Integrado de Robótica Inteligente e Agentes",
+      "creditos": 4,
+      "pre": "BIA1105",
+      "co": "ENG4460"
+    },
+    "BIA1108": {
+      "nome": "Capstone em Inteligência Artificial Aplicada",
+      "creditos": 10,
+      "pre": "BIA1012",
+      "co": ""
+    },
+    "BIA1201": {
+      "nome": "Orientação e Construção de Trajetória I",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "BIA1202": {
+      "nome": "Orientação e construção de trajetória II",
+      "creditos": 1,
+      "pre": "BIA1201",
+      "co": ""
+    },
+    "BIA1203": {
+      "nome": "Orientação e Construção de Trajetória III",
+      "creditos": 1,
+      "pre": "BIA1202",
+      "co": ""
+    },
+    "BIO1302": {
+      "nome": "Fundamentos de Ecologia",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "CIV1324": {
+      "nome": "Instalações Prediais e Urbanas",
+      "creditos": 3,
+      "pre": "FIS1005 | FIS1012 | (FIS1041 & FIS1042) | (FIS1071 & FIS1072) | FIS4002",
+      "co": ""
+    },
+    "CIV1725": {
+      "nome": "Analise de Risco Ambiental",
+      "creditos": 3,
+      "pre": "ELE1829 | IND1113 | IND1114",
+      "co": ""
+    },
+    "CIV1727": {
+      "nome": "Biologia p Eng Ambiental",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "CIV1740": {
+      "nome": "Geologia do Petroleo",
+      "creditos": 4,
+      "pre": "CIV1500",
+      "co": ""
+    },
+    "CRE1100": {
+      "nome": "O Humano e o Fenômeno Religioso",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CRE1112": {
+      "nome": "O Crist e as Grandes Religioes",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1113": {
+      "nome": "Cristianismo e Ateismo",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1115": {
+      "nome": "Cristianismo e Judaismo",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1116": {
+      "nome": "Biblia e Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1117": {
+      "nome": "Crist e Dial com o Mundo Moder",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1118": {
+      "nome": "Cristianismo e Probl Sociais",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1127": {
+      "nome": "O Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1134": {
+      "nome": "Historia e Revelacao",
+      "creditos": 2,
+      "pre": "CRE1100",
+      "co": ""
+    },
+    "CRE1136": {
+      "nome": "Sociologia da Religiao",
+      "creditos": 2,
+      "pre": "CRE1100 | CRE1141",
+      "co": ""
+    },
+    "CRE1141": {
+      "nome": "Ética Cristã",
+      "creditos": 2,
+      "pre": "CRE1112 | CRE1115 | CRE1116 | CRE1117 | CRE1118 | CRE1127 | TEO1230 | TEO1242 | TEO1245 | TEO1246 | TEO1322 | TEO1328",
+      "co": ""
+    },
+    "CRE1146": {
+      "nome": "Pensamento Social Cristao I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "CRE1167": {
+      "nome": "Etica Profissional(p/Eco-Adm)",
+      "creditos": 2,
+      "pre": "CRE1141 & 120cr",
+      "co": ""
+    },
+    "CRE1172": {
+      "nome": "Ética Profissional",
+      "creditos": 2,
+      "pre": "CRE1141 & 80cr",
+      "co": ""
+    },
+    "CRE1175": {
+      "nome": "Ética Socioambiental e Direitos Humanos",
+      "creditos": 2,
+      "pre": "CRE1141 & 100cr",
+      "co": ""
+    },
+    "CRE1200": {
+      "nome": "O Humano e o Fenômeno Religioso",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CRE1212": {
+      "nome": "O Cristianismo e as Grandes Religiões",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1215": {
+      "nome": "Cristianismo e Judaísmo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1216": {
+      "nome": "Bíblia e Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1217": {
+      "nome": "Cristianismo e Diálogo com o Mundo Moderno",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1218": {
+      "nome": "Cristianismo e Problemas Sociais",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1227": {
+      "nome": "O Cristianismo",
+      "creditos": 4,
+      "pre": "CRE1100 | CRE1200",
+      "co": ""
+    },
+    "CRE1241": {
+      "nome": "Ética Cristã",
+      "creditos": 2,
+      "pre": "CRE1112 | CRE1115 | CRE1116 | CRE1117 | CRE1118 | CRE1127 | CRE1212 | CRE1215 | CRE1216 | CRE1217 | CRE1218 | CRE1227 | TEO1230 | TEO1242 | TEO1245 | TEO1246 | TEO1322 | TEO1328",
+      "co": ""
+    },
+    "CRE1275": {
+      "nome": "Ética Socioambiental e Direitos Humanos",
+      "creditos": 2,
+      "pre": "(CRE1141 | CRE1241) & 100cr",
+      "co": ""
+    },
+    "CTC1002": {
+      "nome": "Introd a Engenharia I/Cb/CTC",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "CTC4001": {
+      "nome": "Instrumentação e Medição",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CTC4002": {
+      "nome": "Modelagem e Programação",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "CTC4003": {
+      "nome": "Desenho Técnico e Geometria Analítica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "CTC4400": {
+      "nome": "Computação Quântica",
+      "creditos": 4,
+      "pre": "ENG1400 | MAT1202 | MAT1223 | MAT4174 | MAT4202",
+      "co": ""
+    },
+    "CTN1408": {
+      "nome": "Comunicacao e Tecnologia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CTN1409": {
+      "nome": "Etica e Tecnologia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CTN1417": {
+      "nome": "Com e Inteligência Artificial",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "CTN1422": {
+      "nome": "Tec Digitais, Gênero e Raça",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1013": {
+      "nome": "Dexpo Design Extensão/Política",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1014": {
+      "nome": "Piues Design",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1015": {
+      "nome": "Design Objetos de Aprendizagem",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1016": {
+      "nome": "Proj Gráfico Publica Criativas",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1017": {
+      "nome": "Aeiou: Art Edu Inclu e Ori Uni",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1018": {
+      "nome": "Design For Peace: Dsg Eco Paz",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1019": {
+      "nome": "Design Emocional",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1862": {
+      "nome": "Praticas Experimentais II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1863": {
+      "nome": "Praticas Experimentais III",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1941": {
+      "nome": "Interfaces-Obj. Inteligentes",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1951": {
+      "nome": "Design Especulativo: Cenarios",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1957": {
+      "nome": "Design e Inteligen Artificial",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "DSG1967": {
+      "nome": "Ed/Pos-Prod Imag em Movimento",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ECO1219": {
+      "nome": "Economia Monetaria",
+      "creditos": 4,
+      "pre": "ECO1202 | ECO1217 | ECO1244",
+      "co": ""
+    },
+    "ECO1220": {
+      "nome": "Formacao Economica do Brasil",
+      "creditos": 4,
+      "pre": "NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ECO1245": {
+      "nome": "Econ. Monetária",
+      "creditos": 4,
+      "pre": "ECO1217 | ECO1244",
+      "co": ""
+    },
+    "ECO1705": {
+      "nome": "Econometria II",
+      "creditos": 4,
+      "pre": "ECO1704 | ECO1804",
+      "co": ""
+    },
+    "EDU1828": {
+      "nome": "Apoio Noap",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EDU1829": {
+      "nome": "Apoio Ped. Eja e Ep",
+      "creditos": 4,
+      "pre": "48cr",
+      "co": ""
+    },
+    "EDU1830": {
+      "nome": "Ofic Pedag Dir Hum e Multic",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EDU1831": {
+      "nome": "Educ Diferentes Espaços II",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2340": {
+      "nome": "Processam Digital de Sinais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2345": {
+      "nome": "Data Science",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2346": {
+      "nome": "Deep Learning",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2363": {
+      "nome": "Sist Ope Robos Inteligentes",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2364": {
+      "nome": "Aprendizado por Reforco",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2389": {
+      "nome": "Redes Neurais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2395": {
+      "nome": "Computacao Evolucionaria",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2399": {
+      "nome": "Logica Fuzzy",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2501": {
+      "nome": "Sist Distr Energia Eletrica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2504": {
+      "nome": "Analise de Redes Eletricas",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2506": {
+      "nome": "Economia da Energia Eletrica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2531": {
+      "nome": "Confiab Sistemas de Potencia",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2552": {
+      "nome": "Topicos Esp de Potencia III",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2616": {
+      "nome": "Process Analogico de Sinais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2620": {
+      "nome": "Mater e Estrut Optoeletronica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2638": {
+      "nome": "Informacao Quantica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2711": {
+      "nome": "Metod Estatist Multivariaveis",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2714": {
+      "nome": "Analise de Series Financeiras",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2721": {
+      "nome": "Modelos Estrut Series Tempor",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ELE2742": {
+      "nome": "Programacao Linear",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1009": {
+      "nome": "Financa para Empreendedores",
+      "creditos": 4,
+      "pre": "48cr",
+      "co": ""
+    },
+    "EMP1011": {
+      "nome": "Planej Empreendimentos Sociais",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1018": {
+      "nome": "Lideranca e Empreendedorismo",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1103": {
+      "nome": "Empreendedorismo/Desenv Local",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1107": {
+      "nome": "Top Esp em Empreendedorismo",
+      "creditos": 2,
+      "pre": "48cr",
+      "co": ""
+    },
+    "EMP1108": {
+      "nome": "Empreend Sust e Econegocios",
+      "creditos": 2,
+      "pre": "48cr",
+      "co": ""
+    },
+    "EMP1116": {
+      "nome": "Top Especiais Empreendedorismo",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1117": {
+      "nome": "Top Especiais Empreendedorismo",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1118": {
+      "nome": "Top Especiais Empreendedorismo",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1119": {
+      "nome": "Top Especiais Empreendedorismo",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1200": {
+      "nome": "Empreendedorismo",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1310": {
+      "nome": "Comunicação e Trabalho em Equipe",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1320": {
+      "nome": "Criação de Oportunidade",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1330": {
+      "nome": "Mentalidade Empreendedora",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1500": {
+      "nome": "Trajetoria Empreendedora",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1503": {
+      "nome": "Empreendedorismo Etico",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EMP1504": {
+      "nome": "Empreendedorismo Internacional",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1000": {
+      "nome": "Introducao a Engenharia",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1015": {
+      "nome": "Cienc/Tecnologia dos Materiais",
+      "creditos": 2,
+      "pre": "(ENG1000 & (((FIS1026 | FIS1033) & (QUI1720 | QUI1740 | QUI1741 | QUI1972)) | (FIS1043 & (QUI1720 | QUI1740 | QUI1741)) | (FIS1045 & (QUI1740 | QUI1741)))) | (FIS1026 & ((QUI1703 & (QUI1720 | QUI1741 | QUI1972)) | (ENG1127 & (QUI1741 | QUI1971)) | QUI1721)) | (FIS1033 & ((QUI1703 & (QUI1720 | QUI1740)) | (ENG1127 & QUI1740) | QUI1721)) | (FIS1045 & ((ENG1127 & QUI1740) | QUI1721)) | (FIS1043 & QUI1721)",
+      "co": ""
+    },
+    "ENG1016": {
+      "nome": "Materiais de Engenharia",
+      "creditos": 4,
+      "pre": "((ENG1015 | ENG1125 | ENG4015) & (QUI1740 | QUI1741 | QUI1972 | QUI4740)) | MET1831",
+      "co": ""
+    },
+    "ENG1021": {
+      "nome": "Administracao p/Engenheiros",
+      "creditos": 2,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ENG1028": {
+      "nome": "Termodinamica I",
+      "creditos": 4,
+      "pre": "(MAT1154 & ((ENG1015 & (((FIS1041 | FIS1071) & (MAT1152 | MAT1153 | MAT1162 | MAT1172 | MAT1173 | MAT1182 | MAT4162 | MAT4182)) | (FIS1005 & (MAT1152 | MAT1153 | MAT1172 | MAT1173)) | (FIS4002 & (MAT1162 | MAT1182 | MAT4162 | MAT4182)))) | ((ENG1125 | ENG4015) & (FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182)))) | (MAT4154 & (ENG1015 | ENG1125 | ENG4015) & (FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182))",
+      "co": ""
+    },
+    "ENG1029": {
+      "nome": "Probabilidade e Estatística",
+      "creditos": 4,
+      "pre": "MAT1112 | MAT1152 | MAT1162 | MAT1172 | MAT1182 | MAT4162 | MAT4182",
+      "co": ""
+    },
+    "ENG1030": {
+      "nome": "Transferencia de Massa",
+      "creditos": 4,
+      "pre": "((MAT1154 | MAT1174) & (FIS1005 | FIS1041 | FIS1071)) | QUI1802",
+      "co": ""
+    },
+    "ENG1031": {
+      "nome": "Mecanica dos Fluidos I",
+      "creditos": 5,
+      "pre": "ENG1028 | ENG1701 | QUI1788 | QUI4788",
+      "co": ""
+    },
+    "ENG1032": {
+      "nome": "Transmissao de Calor",
+      "creditos": 4,
+      "pre": "ENG1031 & MAT1154",
+      "co": ""
+    },
+    "ENG1104": {
+      "nome": "Estudo Orientado",
+      "creditos": 4,
+      "pre": "75cr",
+      "co": ""
+    },
+    "ENG1125": {
+      "nome": "Topicos Especiais",
+      "creditos": 4,
+      "pre": "QUI1740 | QUI1741 | QUI1971",
+      "co": ""
+    },
+    "ENG1127": {
+      "nome": "Topicos Especiais",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1301": {
+      "nome": "Intr Carac,Proc/Obt Materiais",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "ENG1311": {
+      "nome": "Recursos Nat e Proces Mineral",
+      "creditos": 4,
+      "pre": "(ENG1015 | ENG1125 | ENG4015) & (QUI1720 | QUI1740 | QUI1741 | QUI1972)",
+      "co": ""
+    },
+    "ENG1331": {
+      "nome": "Estrutura dos Materiais",
+      "creditos": 4,
+      "pre": "(FIS1061 & ((MAT1163 & (ENG1015 | ENG1125 | ENG4015 | MET1831)) | (MAT4163 & (ENG1015 | ENG1125 | ENG4015)))) | (FIS4003 & (ENG1015 | ENG1125 | ENG4015) & (MAT1163 | MAT4163))",
+      "co": ""
+    },
+    "ENG1332": {
+      "nome": "Transform Fases dos Materiais",
+      "creditos": 4,
+      "pre": "ENG1028 | MEC1301 | MET1802 | QUI1802",
+      "co": ""
+    },
+    "ENG1351": {
+      "nome": "Fontes/Contr Poluic Industrial",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1352": {
+      "nome": "Trat de Efluentes Industriais",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1354": {
+      "nome": "Fontes de Energia",
+      "creditos": 2,
+      "pre": "(ENG1018 & 90cr & (QUI1720 | QUI1740 | QUI1741 | QUI1972)) | (ENG4018 & (QUI1741 | QUI4740))",
+      "co": ""
+    },
+    "ENG1405": {
+      "nome": "Materiais Eletricos",
+      "creditos": 4,
+      "pre": "FIS1007 | FIS1061 | FIS4003",
+      "co": ""
+    },
+    "ENG1417": {
+      "nome": "Controle e Servomecanismos",
+      "creditos": 6,
+      "pre": "MAT1202 & (ELE1111 | ENG1400)",
+      "co": "ENG1418"
+    },
+    "ENG1418": {
+      "nome": "Lab Controles/Servomecanismos",
+      "creditos": 2,
+      "pre": "MAT1202 & (ELE1111 | ENG1400)",
+      "co": "ENG1417"
+    },
+    "ENG1419": {
+      "nome": "Programação de Microcontroladores",
+      "creditos": 4,
+      "pre": "((CTC4002 | INF1025) & (ENG1000 | ENG1127 | ENG4010 | INF1009)) | (INF1005 & (ENG1000 | INF1009))",
+      "co": ""
+    },
+    "ENG1437": {
+      "nome": "Anal Sist Energia Eletrica I",
+      "creditos": 4,
+      "pre": "ENG1415 | ENG1422 | ENG4422",
+      "co": ""
+    },
+    "ENG1443": {
+      "nome": "Processamento Digital Sinais",
+      "creditos": 4,
+      "pre": "ELE1030 | ENG1400 | MAT4174",
+      "co": ""
+    },
+    "ENG1446": {
+      "nome": "Projetos Eletronica Analogica",
+      "creditos": 4,
+      "pre": "ELE1328 | (ENG1444 & ENG1445)",
+      "co": ""
+    },
+    "ENG1448": {
+      "nome": "Computacao Digital",
+      "creditos": 5,
+      "pre": "ELE1035 | ELE1720 | (ENG1413 & ENG1414) | ENG1459",
+      "co": ""
+    },
+    "ENG1456": {
+      "nome": "Inteligência Computacional Aplicada",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1026 | INF1037) & 100cr",
+      "co": ""
+    },
+    "ENG1465": {
+      "nome": "Proc Estocasticos Markovianos",
+      "creditos": 4,
+      "pre": "ECO1441 | ECO1721 | ELE1829 | ELE1830 | ENG1029 | ENG1410 | ENG1465 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1466": {
+      "nome": "Teoria Inferencia Estatistica",
+      "creditos": 4,
+      "pre": "ECO1721 | ELE1829 | ELE1830 | ENG1410 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1036 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1467": {
+      "nome": "Otimizacao",
+      "creditos": 4,
+      "pre": "MAT1152 | MAT1162 | MAT1172 | MAT1182 | MAT4162 | MAT4182",
+      "co": ""
+    },
+    "ENG1468": {
+      "nome": "Programacao Linear Inteira",
+      "creditos": 4,
+      "pre": "ELE1803 | ENG1467 | ENG4467",
+      "co": ""
+    },
+    "ENG1469": {
+      "nome": "Analise de Series Temporais",
+      "creditos": 4,
+      "pre": "ECO1721 | ELE1829 | ELE1830 | ENG1029 | ENG1410 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1470": {
+      "nome": "Modelos de Regressao",
+      "creditos": 4,
+      "pre": "ECO1721 | ELE1829 | ELE1830 | ENG1029 | ENG1410 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1471": {
+      "nome": "Controle Discreto",
+      "creditos": 4,
+      "pre": "(ENG1417 & (ENG1400 | ENG1418)) | ELE1814 | ENG1719 | ENG4719 | MEC1168",
+      "co": ""
+    },
+    "ENG1506": {
+      "nome": "Planejamento/Controle Producao",
+      "creditos": 4,
+      "pre": "ELE1829 | ELE1830 | ENG1410 | ENG1500 | ENG1535 | ENG4501 | IND1114 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1507": {
+      "nome": "Transporte e Logistica",
+      "creditos": 3,
+      "pre": "ELE1829 | ELE1830 | ENG1029 | ENG1410 | ENG1500 | ENG4501 | IND1114 | (INF1026 & 180cr) | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG1512": {
+      "nome": "Economia da Engenharia",
+      "creditos": 3,
+      "pre": "MAT1154 & 90cr",
+      "co": ""
+    },
+    "ENG1517": {
+      "nome": "Marketing",
+      "creditos": 3,
+      "pre": "ENG1506 | IND1417",
+      "co": ""
+    },
+    "ENG1533": {
+      "nome": "Analise Finan em Eng Petroleo",
+      "creditos": 3,
+      "pre": "ECO1103 | ENG1023 | IND1200 | IND1201 | MEC1801",
+      "co": ""
+    },
+    "ENG1536": {
+      "nome": "Inferencia Estatistica",
+      "creditos": 6,
+      "pre": "ENG1535 | ENG4501 | IND1114",
+      "co": ""
+    },
+    "ENG1537": {
+      "nome": "Pesquisa Operacional I",
+      "creditos": 4,
+      "pre": "(MAT1200 | MAT1250 | MAT1260) & 70cr",
+      "co": ""
+    },
+    "ENG1542": {
+      "nome": "Analise de Decisao e Risco",
+      "creditos": 4,
+      "pre": "ENG1466 | ENG1501 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG1544": {
+      "nome": "Introducao ao Marketing",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG1545": {
+      "nome": "Distribuicao Fisica",
+      "creditos": 3,
+      "pre": "(ENG1502 | ENG1537 | ENG4503 | ENG9503) & (MAT1310 | MAT1320 | MAT4164)",
+      "co": ""
+    },
+    "ENG1547": {
+      "nome": "Economia da Engenharia",
+      "creditos": 3,
+      "pre": "ENG1505 | ENG1539 | ENG9539 | MAT1154 | MAT4154 | MAT4164",
+      "co": ""
+    },
+    "ENG1551": {
+      "nome": "Estrategia da Producao",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG1552": {
+      "nome": "Logistica Empresarial",
+      "creditos": 3,
+      "pre": "(ENG1551 | ENG4515 | ENG9515 | ENG9551) & 120cr",
+      "co": ""
+    },
+    "ENG1553": {
+      "nome": "Log Empr com Visita de Campo",
+      "creditos": 4,
+      "pre": "(ENG1551 | ENG9551) & 120cr",
+      "co": ""
+    },
+    "ENG1554": {
+      "nome": "Simulacao",
+      "creditos": 2,
+      "pre": "ENG1501 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG1555": {
+      "nome": "Organizacao de Empresas",
+      "creditos": 2,
+      "pre": "(ENG1021 | ENG9021) & 120cr",
+      "co": ""
+    },
+    "ENG1558": {
+      "nome": "Intr Metodologia Cientifica",
+      "creditos": 2,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG1559": {
+      "nome": "Engenharia Financeira I",
+      "creditos": 3,
+      "pre": "ECO1119 | ENG1023 | ENG1512 | ENG1547",
+      "co": ""
+    },
+    "ENG1560": {
+      "nome": "Engenharia Financeira II",
+      "creditos": 3,
+      "pre": "ECO1119 | ENG1023 | ENG1512 | ENG1547",
+      "co": ""
+    },
+    "ENG1562": {
+      "nome": "Contabilidade Gerencial II",
+      "creditos": 3,
+      "pre": "ENG1513 | ENG1548",
+      "co": ""
+    },
+    "ENG1564": {
+      "nome": "Gestao de Operacoes em Saude",
+      "creditos": 3,
+      "pre": "((ENG1514 | ENG1551) & (ENG1502 | ENG1537 | ENG4503)) | (ENG9551 & (ENG1537 | ENG4503))",
+      "co": ""
+    },
+    "ENG1567": {
+      "nome": "Estrategia Gestao Compras",
+      "creditos": 3,
+      "pre": "(ENG1514 | ENG1551 | ENG9551) & 120cr",
+      "co": ""
+    },
+    "ENG1568": {
+      "nome": "Sist Informacao Gerenciais II",
+      "creditos": 3,
+      "pre": "ENG1518 | ENG1556",
+      "co": ""
+    },
+    "ENG1571": {
+      "nome": "Gestao da Inovacao",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1572": {
+      "nome": "Logist Operacoes Humanitarias",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1580": {
+      "nome": "Top Esp em Eng de Producao",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1704": {
+      "nome": "Mecanica dos Solidos II",
+      "creditos": 4,
+      "pre": "ENG1703",
+      "co": ""
+    },
+    "ENG1710": {
+      "nome": "Vibracoes Mecanicas",
+      "creditos": 4,
+      "pre": "ENG1705 & MAT1202",
+      "co": ""
+    },
+    "ENG1719": {
+      "nome": "Controle de Sistemas",
+      "creditos": 4,
+      "pre": "ENG1710 & ENG1718",
+      "co": ""
+    },
+    "ENG1722": {
+      "nome": "Controle Poluicao Atmosferica",
+      "creditos": 3,
+      "pre": "ENG1011 | ENG1028 | ENG1030 | ENG1031 | ENG1032 | ENG1701 | ENG1822 | ENG4011 | MEC1301 | MEC1315 | MEC1320 | QUI1103 | QUI1817 | QUI1818",
+      "co": ""
+    },
+    "ENG1727": {
+      "nome": "Biologia p/Eng Ambiental",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG1800": {
+      "nome": "Introd aos Processos Quimicos",
+      "creditos": 4,
+      "pre": "((FIS1041 | FIS1071) & (((QUI1720 | QUI1740 | QUI1741) & (MAT1116 | MAT1152 | MAT1162 | MAT1172 | MAT1182)) | (QUI1972 & (MAT1162 | MAT1182)))) | (FIS1005 & (MAT1152 | MAT1162 | MAT1172 | MAT1182) & (QUI1720 | QUI1740 | QUI1741))",
+      "co": ""
+    },
+    "ENG1803": {
+      "nome": "Termodinamica II",
+      "creditos": 2,
+      "pre": "ENG1028 | QUI1788 | QUI1802",
+      "co": ""
+    },
+    "ENG1813": {
+      "nome": "Operacoes Unitarias A",
+      "creditos": 4,
+      "pre": "(ENG1031 & (ENG1800 | QUI1800)) | (ENG1800 & MEC1315) | QUI1803",
+      "co": ""
+    },
+    "ENG1814": {
+      "nome": "Operacoes Unitarias B",
+      "creditos": 4,
+      "pre": "ENG1800 & ENG1803",
+      "co": ""
+    },
+    "ENG1815": {
+      "nome": "Operacoes Unitarias C",
+      "creditos": 2,
+      "pre": "ENG1028 & ENG1822",
+      "co": ""
+    },
+    "ENG1906": {
+      "nome": "Analise de Risco Ambiental",
+      "creditos": 3,
+      "pre": "ENG1029 | QUI1103",
+      "co": ""
+    },
+    "ENG1907": {
+      "nome": "Quimica Analit p/Eng Ambiental",
+      "creditos": 4,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1908": {
+      "nome": "Quimica Organ p/Eng Ambiental",
+      "creditos": 2,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1909": {
+      "nome": "Lab Quim Organ p/Eng Ambiental",
+      "creditos": 4,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1921": {
+      "nome": "Geologia do Petroleo",
+      "creditos": 4,
+      "pre": "CIV1500 | ENG1201",
+      "co": ""
+    },
+    "ENG1922": {
+      "nome": "Quimica do Petroleo",
+      "creditos": 4,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972",
+      "co": ""
+    },
+    "ENG1933": {
+      "nome": "Analise de Risco Ambiental",
+      "creditos": 3,
+      "pre": "120cr",
+      "co": ""
+    },
+    "ENG1960": {
+      "nome": "Introducao a Nanotecnologia",
+      "creditos": 4,
+      "pre": "FIS1051",
+      "co": ""
+    },
+    "ENG1961": {
+      "nome": "Caracterizacao Nanomateriais",
+      "creditos": 4,
+      "pre": "ENG1331",
+      "co": ""
+    },
+    "ENG1962": {
+      "nome": "Lab Caract de Nanomateriais",
+      "creditos": 3,
+      "pre": "ENG1029 & ENG1331 & ((ENG1018 & ENG1019) | (ENG1403 & ENG1404))",
+      "co": ""
+    },
+    "ENG1963": {
+      "nome": "Sintese de Nanomateriais",
+      "creditos": 5,
+      "pre": "ENG1332",
+      "co": ""
+    },
+    "ENG1972": {
+      "nome": "Impac Sociais Nonotecnologia",
+      "creditos": 2,
+      "pre": "ENG1960",
+      "co": ""
+    },
+    "ENG1973": {
+      "nome": "Impac Ambient Nanotecnologia",
+      "creditos": 2,
+      "pre": "ENG1960",
+      "co": ""
+    },
+    "ENG4004": {
+      "nome": "Desenho Mecânico",
+      "creditos": 2,
+      "pre": "CTC4003 | ENG1003 | MEC1400",
+      "co": ""
+    },
+    "ENG4007": {
+      "nome": "Introdução à Mecânica dos Sólidos",
+      "creditos": 2,
+      "pre": "(FIS1026 & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | ((FIS1033 | FIS1045 | FIS4001) & (MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280))",
+      "co": ""
+    },
+    "ENG4010": {
+      "nome": "Projeto Integrado - Sustentabilidade",
+      "creditos": 4,
+      "pre": "",
+      "co": "EMP1310 & (ENG1025 | ENG4025)"
+    },
+    "ENG4011": {
+      "nome": "Fenômenos de Transporte I",
+      "creditos": 2,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182)",
+      "co": ""
+    },
+    "ENG4015": {
+      "nome": "Introdução à Especificação e Seleção de Materiais",
+      "creditos": 2,
+      "pre": "(QUI1709 & (FIS1027 | FIS1029 | FIS1034 | FIS1039 | FIS1044 | FIS4011)) | CTC4001 | (FIS1027 & QUI1701)",
+      "co": ""
+    },
+    "ENG4016": {
+      "nome": "Materiais de Engenharia",
+      "creditos": 4,
+      "pre": "(ENG1015 | ENG1125 | ENG4015) & (QUI1740 | QUI1741 | QUI1972 | QUI4740)",
+      "co": ""
+    },
+    "ENG4018": {
+      "nome": "Eletrotécnica",
+      "creditos": 3,
+      "pre": "MAT1162 | MAT1182 | MAT4162 | MAT4182",
+      "co": ""
+    },
+    "ENG4020": {
+      "nome": "Projeto Integrado - Materiais",
+      "creditos": 2,
+      "pre": "ENG1000 | ENG1127 | ENG4010",
+      "co": "EMP1320 & (ENG1015 | ENG4015)"
+    },
+    "ENG4021": {
+      "nome": "Projeto Integrado - Software",
+      "creditos": 2,
+      "pre": "ENG1000 | ENG1127 | ENG4010",
+      "co": "EMP1320 & (INF1007 | INF1026 | INF1037)"
+    },
+    "ENG4025": {
+      "nome": "Ciências Ambientais",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4027": {
+      "nome": "Instrumentação Eletrônica para Eng Mecânica",
+      "creditos": 4,
+      "pre": "(ENG1018 | ENG4018) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "ENG4028": {
+      "nome": "Termodinâmica",
+      "creditos": 3,
+      "pre": "(MAT1154 | MAT4154 | MAT4164 | MAT4174) & (QUI1788 | QUI4788)",
+      "co": ""
+    },
+    "ENG4030": {
+      "nome": "Projeto Integrado - Empreendedorismo",
+      "creditos": 3,
+      "pre": "ENG1111 | ENG1125 | ENG4020 | ENG4021",
+      "co": "EMP1330 & (((ENG1021 | ENG9021) & (ENG1023 | ENG1555)) | ENG4500 | ENG9500)"
+    },
+    "ENG4031": {
+      "nome": "Mecânica dos Fluidos I",
+      "creditos": 4,
+      "pre": "ENG1701 | ENG4701 | QUI1788 | QUI4788",
+      "co": ""
+    },
+    "ENG4032": {
+      "nome": "Transmissão de Calor",
+      "creditos": 4,
+      "pre": "(ENG1031 | ENG4031) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "ENG4033": {
+      "nome": "Projeto de Programação de Microcontroladores",
+      "creditos": 4,
+      "pre": "INF1007 | INF1037",
+      "co": ""
+    },
+    "ENG4040": {
+      "nome": "Projeto Integrado - Ciência de Dados",
+      "creditos": 3,
+      "pre": "BIA1101 | ENG1000 | ENG1127 | ENG4010",
+      "co": "(ENG1029 | ENG1535 | ENG4501) & (ENG4502 | ENG9502)"
+    },
+    "ENG4051": {
+      "nome": "Projeto Internet das Coisas",
+      "creditos": 4,
+      "pre": "ENG1419 | ENG4033",
+      "co": ""
+    },
+    "ENG4061": {
+      "nome": "Projeto Robótica",
+      "creditos": 4,
+      "pre": "ENG1419 | ENG4033",
+      "co": ""
+    },
+    "ENG4130": {
+      "nome": "Projeto de Graduação em Engenharia Ambiental I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4131": {
+      "nome": "Projeto de Graduação em Engenharia Ambiental II",
+      "creditos": 2,
+      "pre": "ENG4130",
+      "co": ""
+    },
+    "ENG4132": {
+      "nome": "Projeto de Graduação em Engenharia Civil I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4133": {
+      "nome": "Projeto de Graduação em Engenharia Civil II",
+      "creditos": 4,
+      "pre": "ENG4132",
+      "co": ""
+    },
+    "ENG4134": {
+      "nome": "Projeto de Graduação em Engenharia da Computação I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4135": {
+      "nome": "Projeto de Graduação em Engenharia da Computação II",
+      "creditos": 2,
+      "pre": "ENG4134",
+      "co": ""
+    },
+    "ENG4136": {
+      "nome": "Projeto de Graduação em Engenharia de Controle e Automação I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4137": {
+      "nome": "Projeto de Graduação em Engenharia de Controle e Automação II",
+      "creditos": 2,
+      "pre": "ENG4136",
+      "co": ""
+    },
+    "ENG4138": {
+      "nome": "Projeto de Graduação em Engenharia de Materiais e Nanotecnologia I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4139": {
+      "nome": "Projeto de Graduação em Engenharia de Materiais e Nanotecnologia II",
+      "creditos": 2,
+      "pre": "ENG4138",
+      "co": ""
+    },
+    "ENG4140": {
+      "nome": "Projeto de Graduação em Engenharia de Produção I",
+      "creditos": 2,
+      "pre": "140cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4141": {
+      "nome": "Projeto de Graduação em Engenharia de Produção II",
+      "creditos": 4,
+      "pre": "ENG4140",
+      "co": "ENG1558 | ENG4516 | IND2619"
+    },
+    "ENG4142": {
+      "nome": "Projeto de Graduação em Engenharia Elétrica I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4143": {
+      "nome": "Projeto de Graduação em Engenharia Elétrica II",
+      "creditos": 2,
+      "pre": "ENG4142",
+      "co": ""
+    },
+    "ENG4144": {
+      "nome": "Projeto de Graduação em Engenharia Mecânica I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4145": {
+      "nome": "Projeto de Graduação em Engenharia Mecânica II",
+      "creditos": 2,
+      "pre": "ENG4144",
+      "co": ""
+    },
+    "ENG4146": {
+      "nome": "Projeto de Graduação em Engenharia Química I",
+      "creditos": 2,
+      "pre": "160cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "ENG4147": {
+      "nome": "Projeto de Graduação em Engenharia Química II",
+      "creditos": 2,
+      "pre": "ENG4146",
+      "co": ""
+    },
+    "ENG4150": {
+      "nome": "Estágio Supervisionado em Engenharia Ambiental",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4151": {
+      "nome": "Estágio Supervisionado em Engenharia Civil",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4153": {
+      "nome": "Estágio Supervisionado em Engenharia da Computação",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4154": {
+      "nome": "Estágio Supervisionado em Engenharia de Controle e Automação",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4155": {
+      "nome": "Estágio Supervisionado em Engenharia Elétrica",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4158": {
+      "nome": "Estágio Supervisionado em Engenharia Mecânica",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4160": {
+      "nome": "Estágio Supervisionado em Engenharia de Produção",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4161": {
+      "nome": "Estágio Supervisionado em Engenharia Química",
+      "creditos": 1,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG4163": {
+      "nome": "Estágio Supervisionado em Engenharia de Materiais e Nanotecnologia",
+      "creditos": 1,
+      "pre": "ENG4330 & 165cr",
+      "co": ""
+    },
+    "ENG4201": {
+      "nome": "Modelagem Paramétrica",
+      "creditos": 2,
+      "pre": "CTC4003 | ENG1003",
+      "co": ""
+    },
+    "ENG4202": {
+      "nome": "Mecânica para Engenharia Civil I",
+      "creditos": 4,
+      "pre": "(FIS1026 | FIS1033 | FIS1045 | FIS4001) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "ENG4203": {
+      "nome": "Arquitetura",
+      "creditos": 4,
+      "pre": "ENG1004 | ENG4201",
+      "co": ""
+    },
+    "ENG4204": {
+      "nome": "Mecânica para Engenharia Civil II",
+      "creditos": 4,
+      "pre": "ENG1200 | ENG1233 | ENG4202",
+      "co": ""
+    },
+    "ENG4205": {
+      "nome": "Técnicas de Construção",
+      "creditos": 4,
+      "pre": "((ENG1021 & ENG1023) | ENG4500) & (ENG1213 | ENG4221) & (ENG1229 | ENG4203)",
+      "co": ""
+    },
+    "ENG4206": {
+      "nome": "Sistemas de Instalações",
+      "creditos": 4,
+      "pre": "((ENG1018 & ENG1019) | ENG4018) & (ENG1207 | ENG1235 | ENG4281)",
+      "co": ""
+    },
+    "ENG4207": {
+      "nome": "Modelagem da Informação da Construção",
+      "creditos": 4,
+      "pre": "(ENG4222 & (ENG1223 | ENG4205) & (ENG1225 | ENG4206) & (ENG1229 | ENG4203)) | (ENG1204 & ENG1223 & ENG1225 & ENG1229)",
+      "co": ""
+    },
+    "ENG4208": {
+      "nome": "Obras de Infraestrutura Civil",
+      "creditos": 4,
+      "pre": "(ENG4283 & (ENG1227 | ENG4244) & (ENG1228 | ENG4245)) | (ENG4201 & 60cr)",
+      "co": ""
+    },
+    "ENG4221": {
+      "nome": "Materiais de Construção",
+      "creditos": 4,
+      "pre": "(ENG1015 | ENG1125 | ENG4015) & (QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740)",
+      "co": ""
+    },
+    "ENG4222": {
+      "nome": "Análise e Modelagem de Estruturas",
+      "creditos": 4,
+      "pre": "",
+      "co": "ENG4204"
+    },
+    "ENG4223": {
+      "nome": "Estrutura de Edificações I",
+      "creditos": 4,
+      "pre": "ENG1204 | ENG4222",
+      "co": ""
+    },
+    "ENG4224": {
+      "nome": "Estrutura de Edificações II",
+      "creditos": 4,
+      "pre": "ENG1204 | (ENG1205 & ENG1213) | ENG4223",
+      "co": ""
+    },
+    "ENG4241": {
+      "nome": "Geologia",
+      "creditos": 4,
+      "pre": "60cr",
+      "co": ""
+    },
+    "ENG4242": {
+      "nome": "Mecânica dos Solos I",
+      "creditos": 4,
+      "pre": "(ENG1201 & ((ENG1202 & (ENG1007 | ENG1200 | ENG1233 | ENG4007 | ENG4202) & (ENG1011 | ENG4011)) | (ENG1007 & ENG1030))) | (ENG4241 & (ENG1007 | ENG1200 | ENG1233 | ENG4007 | ENG4202) & (ENG1011 | ENG4011))",
+      "co": ""
+    },
+    "ENG4243": {
+      "nome": "Mecânica dos Solos II",
+      "creditos": 2,
+      "pre": "ENG1209 | ENG4242",
+      "co": ""
+    },
+    "ENG4244": {
+      "nome": "Obras Geotécnicas",
+      "creditos": 4,
+      "pre": "ENG1209 | ENG4242",
+      "co": ""
+    },
+    "ENG4245": {
+      "nome": "Fundações",
+      "creditos": 4,
+      "pre": "ENG1209 | ENG4242",
+      "co": ""
+    },
+    "ENG4250": {
+      "nome": "Projeto V - Desenvolvimento de Materiais de Engenharia Civil",
+      "creditos": 3,
+      "pre": "",
+      "co": "((ENG1201 & ENG1202) | ENG4241) & (ENG1213 | ENG4221)"
+    },
+    "ENG4260": {
+      "nome": "Projeto VI - Aproveitamento de Recursos Hídricos",
+      "creditos": 3,
+      "pre": "",
+      "co": "(ENG1208 | ENG4261) & (ENG1216 | ENG4282)"
+    },
+    "ENG4261": {
+      "nome": "Geomática",
+      "creditos": 4,
+      "pre": "CTC4003 | ENG1003",
+      "co": ""
+    },
+    "ENG4262": {
+      "nome": "Estradas",
+      "creditos": 4,
+      "pre": "(ENG1208 | ENG1234 | ENG4261) & (ENG1209 | ENG4242)",
+      "co": ""
+    },
+    "ENG4263": {
+      "nome": "Sistemas de Transportes",
+      "creditos": 4,
+      "pre": "ENG1029 | ENG4501",
+      "co": ""
+    },
+    "ENG4270": {
+      "nome": "Projeto VII - Infraestrutura de Transporte",
+      "creditos": 3,
+      "pre": "",
+      "co": "ENG4262 & (ENG1227 | ENG4244)"
+    },
+    "ENG4280": {
+      "nome": "Projeto VIII - Projeto de Edificações",
+      "creditos": 3,
+      "pre": "",
+      "co": "ENG4207 & ENG4224"
+    },
+    "ENG4281": {
+      "nome": "Hidráulica",
+      "creditos": 4,
+      "pre": "ENG1011 | ENG4011",
+      "co": ""
+    },
+    "ENG4282": {
+      "nome": "Hidrologia Aplicada",
+      "creditos": 4,
+      "pre": "CIV1300 | ENG1207 | ENG1208 | ENG1234 | ENG1235 | ENG4261 | ENG4281",
+      "co": ""
+    },
+    "ENG4283": {
+      "nome": "Aproveitamento e Manejo de Águas",
+      "creditos": 4,
+      "pre": "ENG1216 | ENG4282",
+      "co": ""
+    },
+    "ENG4284": {
+      "nome": "Saneamento e Meio Ambiente",
+      "creditos": 4,
+      "pre": "ENG1207 | ENG1235 | ENG4281",
+      "co": ""
+    },
+    "ENG4305": {
+      "nome": "Projeto Integrado V - Materiais Compósitos",
+      "creditos": 2,
+      "pre": "ENG4330",
+      "co": "ENG4331 & ENG4361"
+    },
+    "ENG4306": {
+      "nome": "Projeto Integrado VI - Materiais Metálicos e Cerâmicos",
+      "creditos": 2,
+      "pre": "ENG4305",
+      "co": "ENG4362 & (ENG4332 | ENG4392)"
+    },
+    "ENG4307": {
+      "nome": "Projeto Integrado VII - Síntese de Nanomateriais",
+      "creditos": 2,
+      "pre": "ENG4306",
+      "co": "ENG4318"
+    },
+    "ENG4313": {
+      "nome": "Extração e Síntese de Minerais e Materiais",
+      "creditos": 4,
+      "pre": "(ENG1028 | ENG4028) & (ENG1800 | ENG4800)",
+      "co": ""
+    },
+    "ENG4314": {
+      "nome": "Eletroquímica e Corrosão",
+      "creditos": 3,
+      "pre": "ENG1028 | ENG1701 | ENG4028 | ENG4701",
+      "co": ""
+    },
+    "ENG4318": {
+      "nome": "Síntese de Nanomateriais",
+      "creditos": 3,
+      "pre": "ENG1332 | ENG4332 | FIS1221",
+      "co": ""
+    },
+    "ENG4330": {
+      "nome": "Fundamentos de Engenharia de Materiais",
+      "creditos": 3,
+      "pre": "ENG1015 | ENG1125 | ENG4015",
+      "co": ""
+    },
+    "ENG4331": {
+      "nome": "Estrutura dos Materiais e Cristalografia Aplicada",
+      "creditos": 4,
+      "pre": "(ENG1015 & FIS1061 & (MAT1163 | MAT4163)) | (ENG4015 & FIS4003 & MAT4163) | ENG4330",
+      "co": ""
+    },
+    "ENG4332": {
+      "nome": "Transformações de Fase",
+      "creditos": 4,
+      "pre": "((ENG1016 | ENG1331 | ENG4331) & (ENG1028 | ENG1701 | ENG4028 | ENG4701)) | (ENG4016 & (ENG1028 | ENG1701 | ENG4701))",
+      "co": ""
+    },
+    "ENG4333": {
+      "nome": "Comportamento Mecânico dos Materiais",
+      "creditos": 4,
+      "pre": "(ENG4330 & (MAT1162 | MAT1182 | MAT4162 | MAT4182) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | ((ENG1331 | ENG4331) & (MAT1200 | MAT1250 | MAT1260 | MAT4200)) | (ENG4007 & ENG4015 & MAT4202 & (INF1026 | INF1037))",
+      "co": ""
+    },
+    "ENG4334": {
+      "nome": "Modelagem Atômica de Materiais",
+      "creditos": 3,
+      "pre": "ENG4330 & (FIS1221 | FIS4221) & (MAT1202 | MAT4202)",
+      "co": ""
+    },
+    "ENG4342": {
+      "nome": "Especificação e Seleção de Materiais",
+      "creditos": 2,
+      "pre": "(ENG1015 | ENG1016 | ENG4016 | ENG4330) & 160cr",
+      "co": ""
+    },
+    "ENG4351": {
+      "nome": "Controle de Poluição Industrial",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG4354": {
+      "nome": "Fontes de Energia",
+      "creditos": 4,
+      "pre": "(FIS1051 | FIS4003) & (QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740)",
+      "co": ""
+    },
+    "ENG4361": {
+      "nome": "Caracterização por Métodos Térmicos e Espectroscópicos",
+      "creditos": 3,
+      "pre": "(ENG4331 & ((ENG4501 & (ENG1028 | ENG4018 | ENG4420)) | (ENG1028 & INF1026))) | ENG4330",
+      "co": ""
+    },
+    "ENG4362": {
+      "nome": "Caract de Materiais e Nanomateriais por Imagem",
+      "creditos": 3,
+      "pre": "ENG1331 | ENG1962 | ENG4331 | ENG4361",
+      "co": ""
+    },
+    "ENG4370": {
+      "nome": "Nanocatálise",
+      "creditos": 3,
+      "pre": "ENG1028 | ENG4028",
+      "co": ""
+    },
+    "ENG4371": {
+      "nome": "Transf de Fases e Diagramas",
+      "creditos": 3,
+      "pre": "(ENG1332 | ENG4332) & 167cr",
+      "co": ""
+    },
+    "ENG4372": {
+      "nome": "Teoria de Defeitos em Sólidos",
+      "creditos": 3,
+      "pre": "(ENG1333 | ENG4333) & 167cr",
+      "co": ""
+    },
+    "ENG4373": {
+      "nome": "Difusão",
+      "creditos": 3,
+      "pre": "(ENG1332 | ENG4332) & 167cr",
+      "co": ""
+    },
+    "ENG4374": {
+      "nome": "Cristal e Difração de Raios-X",
+      "creditos": 3,
+      "pre": "(ENG1331 | ENG4331) & 167cr",
+      "co": ""
+    },
+    "ENG4375": {
+      "nome": "Cristalografia Aplicada",
+      "creditos": 3,
+      "pre": "(ENG1331 | ENG4331) & 167cr",
+      "co": ""
+    },
+    "ENG4376": {
+      "nome": "Processamento de Imagem",
+      "creditos": 3,
+      "pre": "(ENG1961 | ENG4362) & 167cr",
+      "co": ""
+    },
+    "ENG4377": {
+      "nome": "Propriedades Físicas Materiais",
+      "creditos": 3,
+      "pre": "ENG1331 | ENG4331",
+      "co": ""
+    },
+    "ENG4378": {
+      "nome": "Fratura Materiais Estruturais",
+      "creditos": 3,
+      "pre": "(ENG1333 | ENG4333) & 167cr",
+      "co": ""
+    },
+    "ENG4379": {
+      "nome": "Integridade Estrutural",
+      "creditos": 3,
+      "pre": "(ENG1333 | ENG4333) & 167cr",
+      "co": ""
+    },
+    "ENG4380": {
+      "nome": "Physical Properties Materials",
+      "creditos": 3,
+      "pre": "ENG1331 | ENG4331",
+      "co": ""
+    },
+    "ENG4381": {
+      "nome": "Phase Transform And Diagrams",
+      "creditos": 3,
+      "pre": "(ENG1332 | ENG4332) & 167cr",
+      "co": ""
+    },
+    "ENG4391": {
+      "nome": "Materiais Metálicos",
+      "creditos": 3,
+      "pre": "(ENG1331 | ENG4331) & 167cr",
+      "co": ""
+    },
+    "ENG4392": {
+      "nome": "Materiais Cerâmicos",
+      "creditos": 3,
+      "pre": "(ENG1331 | ENG4331) & 167cr",
+      "co": ""
+    },
+    "ENG4393": {
+      "nome": "Materiais Poliméricos",
+      "creditos": 3,
+      "pre": "(ENG1331 | ENG4331) & 167cr",
+      "co": ""
+    },
+    "ENG4394": {
+      "nome": "Materiais Compósitos",
+      "creditos": 3,
+      "pre": "ENG4330 & ((120cr & (QUI1788 | QUI4788)) | 167cr)",
+      "co": ""
+    },
+    "ENG4395": {
+      "nome": "Introdução Biomateriais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4402": {
+      "nome": "Engenharia de Dados",
+      "creditos": 2,
+      "pre": "INF1383",
+      "co": ""
+    },
+    "ENG4405": {
+      "nome": "Materiais para Eletrônica e Computação",
+      "creditos": 4,
+      "pre": "FIS1007 | FIS1061 | FIS4003",
+      "co": ""
+    },
+    "ENG4407": {
+      "nome": "Eletromagnetismo I",
+      "creditos": 4,
+      "pre": "(ENG1400 | MAT4174) & (FIS1051 | FIS4003) & (MAT1163 | MAT4163)",
+      "co": ""
+    },
+    "ENG4411": {
+      "nome": "Princípios de Comunicações",
+      "creditos": 4,
+      "pre": "ENG1410 | MAT4174",
+      "co": ""
+    },
+    "ENG4412": {
+      "nome": "Instalações Elétricas",
+      "creditos": 2,
+      "pre": "(CTC4003 | ENG1003) & (ENG1421 | ENG4421)",
+      "co": ""
+    },
+    "ENG4413": {
+      "nome": "Técnicas Digitais",
+      "creditos": 6,
+      "pre": "ENG1420 | ENG4420",
+      "co": ""
+    },
+    "ENG4415": {
+      "nome": "Conversão Eletromecânica de Energia",
+      "creditos": 4,
+      "pre": "((ENG1404 & ENG1421) | ENG4421) & (FIS1051 | FIS4003)",
+      "co": ""
+    },
+    "ENG4417": {
+      "nome": "Controles e Servomecanismos",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4418": {
+      "nome": "Introdução à Eletrônica Digital",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4419": {
+      "nome": "Eletrônica Digital",
+      "creditos": 4,
+      "pre": "ENG4418 & ENG4420",
+      "co": ""
+    },
+    "ENG4420": {
+      "nome": "Circuitos Elétricos e Eletrônicos I",
+      "creditos": 4,
+      "pre": "MAT1200 | MAT1210 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280",
+      "co": ""
+    },
+    "ENG4421": {
+      "nome": "Circuitos Elétricos e Eletrônicos II",
+      "creditos": 4,
+      "pre": "(ENG1400 & (ENG1420 | ENG4420) & (MAT1154 | MAT4154)) | (MAT4174 & (ENG1420 | ENG4420))",
+      "co": ""
+    },
+    "ENG4422": {
+      "nome": "Introdução a Sistemas de Energia Elétrica",
+      "creditos": 4,
+      "pre": "ENG1420 | ENG4420",
+      "co": ""
+    },
+    "ENG4424": {
+      "nome": "Instrumentação Eletrônica",
+      "creditos": 4,
+      "pre": "(ENG1400 & ((ENG4413 & (MAT1154 | MAT4154)) | (ENG1413 & ENG1414 & MAT1154))) | (ENG1413 & ENG1414 & (MAT4154 | MAT4174)) | (ENG4413 & MAT4174)",
+      "co": ""
+    },
+    "ENG4425": {
+      "nome": "Geração e Transmissão",
+      "creditos": 4,
+      "pre": "ELE1500 | ENG1401 | ENG1422 | ENG4422",
+      "co": ""
+    },
+    "ENG4431": {
+      "nome": "Coleta e Persistência de Dados",
+      "creditos": 2,
+      "pre": "INF1007 | INF1037",
+      "co": ""
+    },
+    "ENG4433": {
+      "nome": "Economia da Energia Elétrica",
+      "creditos": 4,
+      "pre": "ENG1467 | ENG4467",
+      "co": ""
+    },
+    "ENG4434": {
+      "nome": "Análise de Redes Elétricas",
+      "creditos": 4,
+      "pre": "ENG4415",
+      "co": ""
+    },
+    "ENG4435": {
+      "nome": "Sist Dist de Energia Elétrica",
+      "creditos": 4,
+      "pre": "ENG1437 | ENG4434",
+      "co": ""
+    },
+    "ENG4440": {
+      "nome": "Redes Elétricas Inteligentes",
+      "creditos": 4,
+      "pre": "ENG1415 | ENG1422 | ENG1432 | ENG4415 | ENG4422 | ENG4432",
+      "co": ""
+    },
+    "ENG4444": {
+      "nome": "Eletrônica Analógica I",
+      "creditos": 4,
+      "pre": "(ENG1404 & ENG1421) | ENG4421",
+      "co": ""
+    },
+    "ENG4446": {
+      "nome": "Eletrônica Analógica II",
+      "creditos": 4,
+      "pre": "(ENG1444 & ENG1445) | ENG4444",
+      "co": ""
+    },
+    "ENG4448": {
+      "nome": "Computação Digital",
+      "creditos": 4,
+      "pre": "(ENG1413 & ENG1414) | ENG4413 | ENG4419",
+      "co": ""
+    },
+    "ENG4451": {
+      "nome": "Arquitetura de Computadores",
+      "creditos": 4,
+      "pre": "ELE1035 | ELE1720 | ENG1413 | ENG1459 | ENG4413 | ENG4419",
+      "co": ""
+    },
+    "ENG4452": {
+      "nome": "Eletrônica de Potência e Energias Renováveis",
+      "creditos": 4,
+      "pre": "ENG1421 | ENG4421",
+      "co": ""
+    },
+    "ENG4456": {
+      "nome": "Inteligência Computacional",
+      "creditos": 4,
+      "pre": "(100cr & (INF1007 | INF1026 | INF1037)) | (BIA1101 & CTC4002)",
+      "co": ""
+    },
+    "ENG4460": {
+      "nome": "Controle Inteligente de Sistemas Robóticos",
+      "creditos": 4,
+      "pre": "ENG4456 & ENG4501",
+      "co": ""
+    },
+    "ENG4465": {
+      "nome": "Processos Estocáticos Markov",
+      "creditos": 4,
+      "pre": "ECO1721 | ELE1829 | ELE1830 | ENG1410 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG4466": {
+      "nome": "Teoria Inferência Estatística",
+      "creditos": 4,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "ENG4467": {
+      "nome": "Otimização",
+      "creditos": 4,
+      "pre": "MAT1162 | MAT1182 | MAT4162 | MAT4182",
+      "co": ""
+    },
+    "ENG4468": {
+      "nome": "Programação Linear Inteira",
+      "creditos": 4,
+      "pre": "ELE1803 | ENG1467 | ENG4467",
+      "co": ""
+    },
+    "ENG4470": {
+      "nome": "Modelos de Regressão",
+      "creditos": 4,
+      "pre": "ECO1721 | ELE1829 | ELE1830 | ENG1029 | ENG1410 | ENG1500 | ENG1501 | ENG4501 | IND1114 | INF1355 | MAT1410 | MAT1413",
+      "co": ""
+    },
+    "ENG4471": {
+      "nome": "Controle Discreto",
+      "creditos": 4,
+      "pre": "ENG1417 | ENG1719 | ENG4417 | ENG4719",
+      "co": ""
+    },
+    "ENG4496": {
+      "nome": "Eletrônica de Alta Frequência",
+      "creditos": 4,
+      "pre": "(ENG1405 | ENG4405) & (ENG1407 | ENG4407) & (ENG1421 | ENG4421)",
+      "co": ""
+    },
+    "ENG4500": {
+      "nome": "Administração e Economia para Engenheiros",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "ENG4501": {
+      "nome": "Probabilidade e Estatística Computacional",
+      "creditos": 4,
+      "pre": "((INF1007 | INF1026 | INF1037) & (MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181)) | (BIA1004 & MAT4161) | ENG1400",
+      "co": ""
+    },
+    "ENG4502": {
+      "nome": "Introdução à Ciência de Dados",
+      "creditos": 4,
+      "pre": "((INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (BIA1004 & MAT4200)",
+      "co": ""
+    },
+    "ENG4503": {
+      "nome": "Pesquisa Operacional I",
+      "creditos": 4,
+      "pre": "BIA1004 | INF1007 | INF1026 | INF1037",
+      "co": ""
+    },
+    "ENG4504": {
+      "nome": "Pesquisa Operacional II",
+      "creditos": 4,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG4505": {
+      "nome": "Planej e Contr da Produção",
+      "creditos": 4,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG4506": {
+      "nome": "Métodos Estatísticos",
+      "creditos": 4,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "ENG4507": {
+      "nome": "Contabilidade Gerencial",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4508": {
+      "nome": "Distribuição Física",
+      "creditos": 3,
+      "pre": "((MAT1154 | MAT4154) & (ENG1537 | ENG4503 | ENG9503) & (MAT1310 | MAT1320)) | (MAT4164 & (ENG1537 | ENG4503 | ENG9503))",
+      "co": ""
+    },
+    "ENG4509": {
+      "nome": "Heurísticas para Otim Comb",
+      "creditos": 3,
+      "pre": "BIA1004 | INF1007 | INF1026 | INF1037",
+      "co": ""
+    },
+    "ENG4510": {
+      "nome": "Simulação",
+      "creditos": 2,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG4511": {
+      "nome": "Teoria Econômica",
+      "creditos": 6,
+      "pre": "((MAT1154 | MAT4154) & (MAT1310 | MAT1320)) | MAT4164",
+      "co": ""
+    },
+    "ENG4512": {
+      "nome": "Análise de Decisão e Risco",
+      "creditos": 4,
+      "pre": "(ENG1537 | ENG4503 | ENG9503) & (ENG1538 | ENG4504)",
+      "co": ""
+    },
+    "ENG4513": {
+      "nome": "Finanças e Anál de Invest",
+      "creditos": 4,
+      "pre": "ENG1548 | ENG4507",
+      "co": ""
+    },
+    "ENG4514": {
+      "nome": "Sistemas de Informação Gerenciais",
+      "creditos": 3,
+      "pre": "BIA1004 | INF1007 | INF1026 | INF1037",
+      "co": ""
+    },
+    "ENG4515": {
+      "nome": "Estratégia da Produção",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4516": {
+      "nome": "Intr à Metodologia Científica",
+      "creditos": 2,
+      "pre": "140cr",
+      "co": ""
+    },
+    "ENG4517": {
+      "nome": "Gestão de Proc de Negócio",
+      "creditos": 3,
+      "pre": "ENG1556 | ENG4514 | 100cr",
+      "co": ""
+    },
+    "ENG4518": {
+      "nome": "Logística Empresarial",
+      "creditos": 3,
+      "pre": "ENG1551 | ENG4515 | ENG9515 | ENG9551",
+      "co": ""
+    },
+    "ENG4519": {
+      "nome": "Higiene e Segurança do Trabalho",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4520": {
+      "nome": "Engenharia de Métodos e Layout",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4521": {
+      "nome": "Controle e Gestão da Qualidade",
+      "creditos": 3,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG4522": {
+      "nome": "Introdução ao Marketing",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4523": {
+      "nome": "Ergonomia e Projeto do Produto",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4524": {
+      "nome": "Estudo Orientado em Adr",
+      "creditos": 1,
+      "pre": "(ENG1537 | ENG4503 | ENG9503) & (ENG1538 | ENG4504)",
+      "co": ""
+    },
+    "ENG4525": {
+      "nome": "Comércio Internacional",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4526": {
+      "nome": "Engenharia Financeira I",
+      "creditos": 3,
+      "pre": "ECO1119 | ENG1023 | ENG1547 | ENG4500 | ENG4513 | ENG9500 | ENG9513",
+      "co": ""
+    },
+    "ENG4527": {
+      "nome": "Engenharia Financeira II",
+      "creditos": 3,
+      "pre": "ECO1119 | ENG1023 | ENG1547 | ENG4500 | ENG4513 | ENG9500 | ENG9513",
+      "co": ""
+    },
+    "ENG4528": {
+      "nome": "Contabilidade Gerencial II",
+      "creditos": 3,
+      "pre": "ENG1548 | ENG4507",
+      "co": ""
+    },
+    "ENG4529": {
+      "nome": "Teoria dos Jogos",
+      "creditos": 3,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ENG4530": {
+      "nome": "Gestão de Operações em Saúde",
+      "creditos": 3,
+      "pre": "(ENG1537 | ENG4503 | ENG9503) & (ENG4502 | ENG9502)",
+      "co": ""
+    },
+    "ENG4531": {
+      "nome": "Estratégia e Gestão de Compras",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4532": {
+      "nome": "Sist de Inform Gerenciais II",
+      "creditos": 3,
+      "pre": "ENG1556 | ENG4514",
+      "co": ""
+    },
+    "ENG4533": {
+      "nome": "Logíst e Oper Humanitárias",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4535": {
+      "nome": "Apoio ao Capstone Project",
+      "creditos": 2,
+      "pre": "140cr",
+      "co": "ENG4140"
+    },
+    "ENG4536": {
+      "nome": "Estatística Multivariada",
+      "creditos": 4,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "ENG4537": {
+      "nome": "Inferência Causal",
+      "creditos": 4,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "ENG4539": {
+      "nome": "IA Explicável",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4540": {
+      "nome": "Mineração de Processos",
+      "creditos": 4,
+      "pre": "(ENG4517 & (ENG4502 | ENG9502 | ENG9517)) | (ENG4502 & ENG9517)",
+      "co": ""
+    },
+    "ENG4541": {
+      "nome": "IA na Cadeia de Suprimentos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4550": {
+      "nome": "Projeto Integrado em Sistemas Produtivos",
+      "creditos": 2,
+      "pre": "",
+      "co": "(ENG1506 | ENG4505 | ENG9505) & (ENG1538 | ENG4504)"
+    },
+    "ENG4560": {
+      "nome": "Projeto Integrado em Distribuição Física",
+      "creditos": 2,
+      "pre": "",
+      "co": "ENG4509 & (ENG4508 | ENG9508)"
+    },
+    "ENG4570": {
+      "nome": "Projeto Integrado em Finanças e Análise de Risco",
+      "creditos": 2,
+      "pre": "",
+      "co": "(ENG1542 | ENG4512 | ENG9512 | ENG9542 | IND2601) & (ENG4513 | ENG9513)"
+    },
+    "ENG4580": {
+      "nome": "Tópicos Especiais em FAR I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4581": {
+      "nome": "Tópicos Especiais em FAR II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4582": {
+      "nome": "Tópicos Especiais em FAR III",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4583": {
+      "nome": "Tópicos Especiais em FAR IV",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4584": {
+      "nome": "Tópicos Especiais em SPR I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4585": {
+      "nome": "Tópicos Especiais em SPR II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4586": {
+      "nome": "Tópicos Especiais em SPR III",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4587": {
+      "nome": "Tópicos Especiais em SPR IV",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4588": {
+      "nome": "Tópicos Especiais em POA I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4589": {
+      "nome": "Tópicos Especiais em POA II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4590": {
+      "nome": "Tópicos Especiais em POA III",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4591": {
+      "nome": "Tópicos Especiais em POA IV",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "ENG4700": {
+      "nome": "Estática",
+      "creditos": 4,
+      "pre": "(FIS1026 | FIS1033 | FIS1045 | FIS4001) & (MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": "MAT1162 | MAT1182 | MAT4162 | MAT4182"
+    },
+    "ENG4701": {
+      "nome": "Termodinâmica para Eng. Mecânica",
+      "creditos": 4,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182)",
+      "co": ""
+    },
+    "ENG4702": {
+      "nome": "Desenho de Máquinas",
+      "creditos": 4,
+      "pre": "ENG1004 | ENG4004",
+      "co": ""
+    },
+    "ENG4703": {
+      "nome": "Mecânica dos Sólidos I",
+      "creditos": 4,
+      "pre": "ENG1700 | ENG4202 | ENG4700",
+      "co": ""
+    },
+    "ENG4704": {
+      "nome": "Mecânica dos Sólidos II",
+      "creditos": 4,
+      "pre": "ENG1703 | ENG4703",
+      "co": ""
+    },
+    "ENG4705": {
+      "nome": "Dinâmica de Corpos Rígidos",
+      "creditos": 4,
+      "pre": "(ENG1700 | ENG4700) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "ENG4707": {
+      "nome": "Mecânica dos Fluidos II",
+      "creditos": 3,
+      "pre": "(ENG1031 | ENG4031) & (FIS1051 | FIS4003) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "ENG4709": {
+      "nome": "Comportamento Mecânico dos Materiais",
+      "creditos": 4,
+      "pre": "(ENG1016 | ENG4016) & (ENG1704 | ENG4704)",
+      "co": ""
+    },
+    "ENG4710": {
+      "nome": "Vibrações Mecânicas",
+      "creditos": 4,
+      "pre": "(ENG1705 | ENG4705) & (MAT1202 | MAT4202)",
+      "co": ""
+    },
+    "ENG4712": {
+      "nome": "Tecnologia da Usinagem dos Materiais",
+      "creditos": 4,
+      "pre": "80cr",
+      "co": ""
+    },
+    "ENG4713": {
+      "nome": "Métodos Experimentais em Engenharia Mecânica",
+      "creditos": 4,
+      "pre": "(ENG1027 | ENG4027) & (ENG1029 | ENG4501) & 160cr",
+      "co": ""
+    },
+    "ENG4714": {
+      "nome": "Métodos Numéricos",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1026 | INF1037) & (MAT1154 | MAT4154 | MAT4164 | MAT4174) & (MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "ENG4715": {
+      "nome": "Elementos de Máquinas",
+      "creditos": 4,
+      "pre": "ENG1709 | ENG4709",
+      "co": ""
+    },
+    "ENG4716": {
+      "nome": "Máquinas Térmicas",
+      "creditos": 4,
+      "pre": "ENG1701 | ENG4701",
+      "co": ""
+    },
+    "ENG4717": {
+      "nome": "Fundamentos da Conformação Mecânica",
+      "creditos": 4,
+      "pre": "(ENG1016 | ENG4016) & (ENG1702 | ENG4702) & (ENG1703 | ENG4703)",
+      "co": ""
+    },
+    "ENG4718": {
+      "nome": "Modelagem de Sistemas Dinâmicos",
+      "creditos": 4,
+      "pre": "((ENG1705 | ENG4705) & (ENG1011 | ENG1031 | ENG4011 | ENG4031)) | (ENG1012 & (ENG1421 | ENG4421))",
+      "co": ""
+    },
+    "ENG4719": {
+      "nome": "Controle de Sistemas",
+      "creditos": 4,
+      "pre": "((ENG1421 | ENG4421) & (ENG1407 | ENG1718 | ENG4407 | ENG4718)) | ((ENG1710 | ENG4710) & (ENG1718 | ENG4718))",
+      "co": ""
+    },
+    "ENG4720": {
+      "nome": "Projeto de Sistemas Mecânicos",
+      "creditos": 3,
+      "pre": "(ENG1029 | ENG4501) & (ENG1709 | ENG4709)",
+      "co": ""
+    },
+    "ENG4721": {
+      "nome": "Projeto de Sistemas Energéticos",
+      "creditos": 3,
+      "pre": "(ENG1031 | ENG4031) & (ENG1032 | ENG4032) & (ENG1716 | ENG4716)",
+      "co": ""
+    },
+    "ENG4722": {
+      "nome": "Controle da Poluição Atmosférica",
+      "creditos": 3,
+      "pre": "ENG1011 | ENG1028 | ENG1030 | ENG1031 | ENG1032 | ENG1701 | ENG1822 | ENG4011 | ENG4028 | ENG4031 | ENG4032 | ENG4701 | QUI1103 | QUI1817 | QUI1818",
+      "co": ""
+    },
+    "ENG4724": {
+      "nome": "Mecânica Computacional",
+      "creditos": 3,
+      "pre": "(ENG1704 | ENG4704) & (ENG1707 | ENG4707) & (ENG1714 | ENG4714)",
+      "co": ""
+    },
+    "ENG4725": {
+      "nome": "Projeto de Engenharia Mecânica",
+      "creditos": 4,
+      "pre": "(ENG1125 | ENG4020) & (FIS1033 | FIS1045 | FIS4001)",
+      "co": "MAT1162 | MAT1182 | MAT4162 | MAT4182"
+    },
+    "ENG4727": {
+      "nome": "Biologia Geoambiental",
+      "creditos": 3,
+      "pre": "ENG1907 | QUI4907",
+      "co": ""
+    },
+    "ENG4731": {
+      "nome": "Fundamentos de Mecatrônica",
+      "creditos": 4,
+      "pre": "(ENG1400 & (MAT1154 | MAT4154)) | MAT4174",
+      "co": ""
+    },
+    "ENG4732": {
+      "nome": "Robótica Industrial",
+      "creditos": 4,
+      "pre": "(ENG1413 & ENG1414) | ENG4413 | (FIS4001 & INF1037 & MAT4202)",
+      "co": ""
+    },
+    "ENG4782": {
+      "nome": "Sistemas de Atuação",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "ENG4784": {
+      "nome": "Automação da Manufatura",
+      "creditos": 4,
+      "pre": "ENG1782 | (ENG4004 & 140cr) | ENG4782",
+      "co": ""
+    },
+    "ENG4800": {
+      "nome": "Introdução ao Cálculo de Processos Químicos",
+      "creditos": 4,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182) & (QUI1740 | QUI1741 | QUI1972 | QUI4740)",
+      "co": ""
+    },
+    "ENG4803": {
+      "nome": "Termodinâmica Aplicada",
+      "creditos": 2,
+      "pre": "ENG1028 | ENG4028",
+      "co": ""
+    },
+    "ENG4804": {
+      "nome": "Tecnologia de Processos Industriais",
+      "creditos": 2,
+      "pre": "(QUI1709 & (FIS1027 | FIS1029 | FIS1034 | FIS1039 | FIS1044)) | QUI4740",
+      "co": ""
+    },
+    "ENG4805": {
+      "nome": "Instrumentação na Indústria Química",
+      "creditos": 3,
+      "pre": "(ENG1018 | ENG4018) & (ENG1029 | ENG4501)",
+      "co": ""
+    },
+    "ENG4806": {
+      "nome": "Engenharia de Bioprocessos",
+      "creditos": 4,
+      "pre": "QUI1768 & (ENG1030 | ENG4830)",
+      "co": ""
+    },
+    "ENG4807": {
+      "nome": "Engenharia de Processos Químicos I",
+      "creditos": 3,
+      "pre": "(ENG1809 | ENG4809) & (ENG1813 | ENG4813) & (ENG1814 | ENG4814)",
+      "co": ""
+    },
+    "ENG4808": {
+      "nome": "Engenharia de Processos Químicos II",
+      "creditos": 3,
+      "pre": "ENG1807 | ENG4807",
+      "co": ""
+    },
+    "ENG4809": {
+      "nome": "Cálculo de Reatores",
+      "creditos": 4,
+      "pre": "(ENG1028 | ENG4028) & (ENG1030 | ENG4830)",
+      "co": ""
+    },
+    "ENG4813": {
+      "nome": "Operações Unitárias A",
+      "creditos": 4,
+      "pre": "(ENG1030 | ENG4830) & (ENG1031 | ENG4031)",
+      "co": ""
+    },
+    "ENG4814": {
+      "nome": "Operações Unitárias B",
+      "creditos": 4,
+      "pre": "(ENG4803 & (ENG1030 | ENG4032 | ENG4830)) | (ENG1803 & (ENG1030 | ENG4830))",
+      "co": ""
+    },
+    "ENG4816": {
+      "nome": "Projeto de Processos Químicos",
+      "creditos": 4,
+      "pre": "(ENG1807 | ENG4807) & (ENG1817 | ENG4817)",
+      "co": ""
+    },
+    "ENG4817": {
+      "nome": "Controle de Processos Químicos",
+      "creditos": 3,
+      "pre": "(ENG1809 | ENG4809) & (ENG1813 | ENG4813) & (ENG1814 | ENG4814)",
+      "co": ""
+    },
+    "ENG4818": {
+      "nome": "Simulação e Otimização",
+      "creditos": 3,
+      "pre": "(ENG1714 | ENG4714) & (ENG1807 | ENG4807)",
+      "co": ""
+    },
+    "ENG4819": {
+      "nome": "Laboratório de Engenharia Química",
+      "creditos": 3,
+      "pre": "(ENG4805 & (ENG1807 | ENG4807)) | (ENG1809 & ENG1813 & ENG1814)",
+      "co": ""
+    },
+    "ENG4830": {
+      "nome": "Transferência de Massa",
+      "creditos": 4,
+      "pre": "(ENG4804 & (ENG1800 | ENG4800) & (FIS1041 | FIS1071 | FIS4002) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)) | (FIS4002 & MAT4154 & 60cr)",
+      "co": ""
+    },
+    "ENG4860": {
+      "nome": "Projeto de Processos Integrado às Etapas Fenomenológicas",
+      "creditos": 2,
+      "pre": "ENG4040",
+      "co": "(ENG1803 | ENG4803) & (ENG1813 | ENG4813)"
+    },
+    "ENG4870": {
+      "nome": "Projeto de Processos Integrado às Operações Industriais",
+      "creditos": 2,
+      "pre": "ENG4040",
+      "co": "ENG4805 & (ENG1809 | ENG4809) & (ENG1814 | ENG4814)"
+    },
+    "ENG4880": {
+      "nome": "Projeto Conceitual Integrado a Controle de Processos",
+      "creditos": 2,
+      "pre": "ENG4860 | ENG4870",
+      "co": "ENG4714 & ENG4817 & (ENG1807 | ENG4807)"
+    },
+    "ENG4890": {
+      "nome": "Projeto Conceitual Integrado a Simulação e Otimização",
+      "creditos": 2,
+      "pre": "ENG4860 | ENG4870",
+      "co": "ENG4808 & ENG4818 & ENG4819"
+    },
+    "ENG4900": {
+      "nome": "Avaliação e Contabilização de Impactos Ambientais",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG4901": {
+      "nome": "Bioengenharia de Solos",
+      "creditos": 4,
+      "pre": "ENG1209 | ENG4242",
+      "co": ""
+    },
+    "ENG4904": {
+      "nome": "Saúde Ambiental",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG4905": {
+      "nome": "Sistemas de Gestão e de Qualidade Ambiental",
+      "creditos": 4,
+      "pre": "140cr",
+      "co": ""
+    },
+    "ENG4906": {
+      "nome": "Análise de Risco Ambiental",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG4910": {
+      "nome": "Geoprocessamento",
+      "creditos": 4,
+      "pre": "(ENG1208 | ENG1234 | ENG4261) & (ENG4502 | ENG9502)",
+      "co": ""
+    },
+    "ENG4911": {
+      "nome": "Resíduos Sólidos",
+      "creditos": 2,
+      "pre": "ENG1209 | ENG4242",
+      "co": ""
+    },
+    "ENG4912": {
+      "nome": "Fluxo e Transporte de Contaminantes em Meios Porosos",
+      "creditos": 2,
+      "pre": "(ENG1209 | ENG4242) & (ENG1910 | ENG4910) & (QUI1788 | QUI4788)",
+      "co": ""
+    },
+    "ENG4913": {
+      "nome": "Remediação de Áreas Contaminadas",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG4914": {
+      "nome": "Tecnologias de Descarbonização",
+      "creditos": 2,
+      "pre": "(ENG1908 | QUI4908) & 100cr",
+      "co": ""
+    },
+    "ENG4915": {
+      "nome": "Perícia Judicial Ambiental",
+      "creditos": 2,
+      "pre": "140cr",
+      "co": ""
+    },
+    "ENG4920": {
+      "nome": "Projeto Integrado V - Águas Naturais",
+      "creditos": 4,
+      "pre": "(ENG1908 & ENG1909) | QUI4908",
+      "co": "QUI4797"
+    },
+    "ENG4921": {
+      "nome": "Projeto Integrado VI - Tratamento de Águas e Efluentes",
+      "creditos": 4,
+      "pre": "ENG4920 & (QUI1788 | QUI4788)",
+      "co": ""
+    },
+    "ENG4922": {
+      "nome": "Projeto Integrado VII - Destinação de Resíduos",
+      "creditos": 3,
+      "pre": "ENG4921",
+      "co": "ENG4911"
+    },
+    "ENG4923": {
+      "nome": "Projeto Integrado VIII - Passivo Ambiental",
+      "creditos": 3,
+      "pre": "ENG4922",
+      "co": "ENG4912 & ENG4913"
+    },
+    "ENG4924": {
+      "nome": "Projeto Integrado IX - Avaliação de Riscos e Mitigação de Desastres",
+      "creditos": 3,
+      "pre": "ENG4923",
+      "co": ""
+    },
+    "ENG9001": {
+      "nome": "Sclm",
+      "creditos": 3,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG9021": {
+      "nome": "Business For Engineers",
+      "creditos": 2,
+      "pre": "90cr",
+      "co": ""
+    },
+    "ENG9500": {
+      "nome": "Business/Economics for Engineers",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "ENG9502": {
+      "nome": "Introduction To Data Science",
+      "creditos": 4,
+      "pre": "((INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (BIA1004 & MAT4200)",
+      "co": ""
+    },
+    "ENG9503": {
+      "nome": "Operational Research I",
+      "creditos": 4,
+      "pre": "BIA1004 | INF1007 | INF1026 | INF1037",
+      "co": ""
+    },
+    "ENG9505": {
+      "nome": "Prod Planning And Control",
+      "creditos": 4,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG9506": {
+      "nome": "Statistical Methods",
+      "creditos": 4,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "ENG9508": {
+      "nome": "Physical Distribution",
+      "creditos": 3,
+      "pre": "((MAT1154 | MAT4154) & (ENG1537 | ENG4503 | ENG9503) & (MAT1310 | MAT1320)) | (MAT4164 & (ENG1537 | ENG4503 | ENG9503))",
+      "co": ""
+    },
+    "ENG9510": {
+      "nome": "Simulation",
+      "creditos": 2,
+      "pre": "ENG1029 | ENG1536 | ENG4501",
+      "co": ""
+    },
+    "ENG9511": {
+      "nome": "Economic Theory",
+      "creditos": 6,
+      "pre": "((MAT1154 | MAT4154) & (MAT1310 | MAT1320)) | MAT4164",
+      "co": ""
+    },
+    "ENG9512": {
+      "nome": "Decision Making Under Uncert",
+      "creditos": 4,
+      "pre": "(ENG1537 | ENG4503 | ENG9503) & (ENG1538 | ENG4504)",
+      "co": ""
+    },
+    "ENG9513": {
+      "nome": "Investment Science",
+      "creditos": 4,
+      "pre": "ENG1548 | ENG4507",
+      "co": ""
+    },
+    "ENG9515": {
+      "nome": "Operations Strategy",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "ENG9517": {
+      "nome": "Business Process Management",
+      "creditos": 3,
+      "pre": "ENG1556 | ENG4514 | 100cr",
+      "co": ""
+    },
+    "ENG9518": {
+      "nome": "Business Logistics",
+      "creditos": 3,
+      "pre": "ENG1551 | ENG4515 | ENG9515 | ENG9551",
+      "co": ""
+    },
+    "ENG9534": {
+      "nome": "Oper Supply Chain Integ Pract",
+      "creditos": 3,
+      "pre": "160cr",
+      "co": ""
+    },
+    "ENG9542": {
+      "nome": "Decision And Risk Analysis",
+      "creditos": 4,
+      "pre": "ENG1536",
+      "co": ""
+    },
+    "ENG9545": {
+      "nome": "Physical Distribution",
+      "creditos": 3,
+      "pre": "MAT1310 & (ENG1502 | ENG1537)",
+      "co": ""
+    },
+    "ENG9551": {
+      "nome": "Operations Strategy",
+      "creditos": 2,
+      "pre": "100cr",
+      "co": ""
+    },
+    "ENG9910": {
+      "nome": "Finance And Ai",
+      "creditos": 3,
+      "pre": "ENG4501",
+      "co": ""
+    },
+    "EQM2202": {
+      "nome": "Tra Fases Diagra de Equilibrio",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2203": {
+      "nome": "Teoria de Defeitos em Solidos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2204": {
+      "nome": "Propriedades Fisicas Materiais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2207": {
+      "nome": "Difusao",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2208": {
+      "nome": "Cristalografia Difra Raios-X",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2209": {
+      "nome": "Cristalografia Aplicada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2212": {
+      "nome": "Processamento Digital Imagens",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2214": {
+      "nome": "Materiais Metalicos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2215": {
+      "nome": "Materiais Ceramicos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2216": {
+      "nome": "Materiais Polimericos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2217": {
+      "nome": "Materiais Compositos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2218": {
+      "nome": "Introd a Ciencia Biomateriais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2221": {
+      "nome": "Fratura Materiais Estruturais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2222": {
+      "nome": "Integridade Estrutural",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2234": {
+      "nome": "Phase Trans-Phase Diagrams",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EQM2235": {
+      "nome": "Physical Prop. Of Materials",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1100": {
+      "nome": "Tópicos Especiais de Extensão",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1200": {
+      "nome": "Tópicos Especiais de Extensão",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1300": {
+      "nome": "Tópicos Especiais de Extensão",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1307": {
+      "nome": "Top Esp Ext 3 Tec Inovação",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1308": {
+      "nome": "Top Esp Ext 3 Lin Ex Ar Cult",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1400": {
+      "nome": "Tópicos Especiais de Extensão",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1401": {
+      "nome": "Ext Pré-Vest Comunitário I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1402": {
+      "nome": "Ext Pré-Vest Comunitário II",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1403": {
+      "nome": "Top Especiais Projeto Rondon",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1404": {
+      "nome": "Top Esp Pol Teoria Prática Ext",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1405": {
+      "nome": "Top Esp Cidad e Patrim Cult",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1406": {
+      "nome": "Top Esp Ext 4 Dial Soc Cid Ati",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1407": {
+      "nome": "Top Esp Ext 4 Tec Inovação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1408": {
+      "nome": "Top Esp Ext 4 Lin Ex Ar Cult",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1410": {
+      "nome": "Top Esp Ext 4 Cid Sust Resi",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1414": {
+      "nome": "Top Esp IV: Sustentab e Asg",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1415": {
+      "nome": "Top Esp Ext 4 Dir Hum Jus Soc",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "EXT1416": {
+      "nome": "Top Esp Ext 4 Emp Eco Criativ",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1000": {
+      "nome": "Introducao a Filosofia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1002": {
+      "nome": "Filosofia da Ciencia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1005": {
+      "nome": "Filosofia da Ciencia(para CTC)",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1006": {
+      "nome": "Historia do Pensamento",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1200": {
+      "nome": "Historia da Filosofia I",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1210": {
+      "nome": "Corr do Pens Contemporaneo I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1211": {
+      "nome": "Corr do Pens Contemporaneo II",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1212": {
+      "nome": "Corr do Pens Contemporaneo III",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1251": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1252": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1253": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1254": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1255": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1256": {
+      "nome": "Seminario",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1304": {
+      "nome": "Logica I (Intr Fil a Logica)",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1310": {
+      "nome": "Logica II(Intr a Log Moderna)",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1315": {
+      "nome": "Logica Matematica I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1318": {
+      "nome": "Fundamentos da Matematica",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1400": {
+      "nome": "Filosofia Geral I",
+      "creditos": 4,
+      "pre": "NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "FIL1500": {
+      "nome": "Filosofia da Natureza",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1702": {
+      "nome": "Ética II",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1800": {
+      "nome": "Filosofia da Cultura",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1801": {
+      "nome": "Filosofia da Historia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1802": {
+      "nome": "Filosofia da Linguagem",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1803": {
+      "nome": "Filosofia da Arte",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1813": {
+      "nome": "Filosofia Social",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1814": {
+      "nome": "Filosofia Politica",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIL1901": {
+      "nome": "Filosofia da Tecnologia",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "FIS1051": {
+      "nome": "Eletromagnetismo",
+      "creditos": 4,
+      "pre": "(FIS1041 | FIS1071) & (MAT1162 | MAT1182)",
+      "co": "FIS1052"
+    },
+    "FIS1052": {
+      "nome": "Lab de Eletromagnetismo",
+      "creditos": 2,
+      "pre": "(FIS1041 | FIS1071) & (MAT1162 | MAT1182)",
+      "co": "FIS1051"
+    },
+    "FIS1059": {
+      "nome": "Met. Exp. Eletromag.",
+      "creditos": 2,
+      "pre": "FIS1041 | FIS1071",
+      "co": ""
+    },
+    "FIS1061": {
+      "nome": "Fisica Moderna",
+      "creditos": 4,
+      "pre": "FIS1051",
+      "co": ""
+    },
+    "FIS1062": {
+      "nome": "Lab de Fisica Moderna",
+      "creditos": 2,
+      "pre": "FIS1051",
+      "co": ""
+    },
+    "FIS1069": {
+      "nome": "Met. Exp. Fis. Mod.",
+      "creditos": 2,
+      "pre": "FIS1051",
+      "co": ""
+    },
+    "FIS1201": {
+      "nome": "Mecanica Geral I",
+      "creditos": 4,
+      "pre": "(FIS1032 & ((FIS1031 & (MAT1001 | MAT1004 | MAT1105 | MAT1151 | MAT1158 | MAT1161 | MAT1171 | MAT1181)) | (FIS1021 & MAT1181))) | (FIS1105 & (MAT1001 | MAT1004 | MAT1105 | MAT1115 | MAT1151 | MAT1161 | MAT1171 | MAT1181)) | ((FIS1003 | FIS1004) & (MAT1001 | MAT1004 | MAT1105 | MAT1151 | MAT1161 | MAT1171 | MAT1181)) | (FIS1021 & FIS1022 & (MAT1001 | MAT1004 | MAT1105 | MAT1151 | MAT1161 | MAT1171)) | (FIS1043 & (MAT1158 | MAT1161 | MAT1181)) | (FIS1033 & (MAT1158 | MAT1161)) | (FIS1026 & MAT1158) | FIS1045 | (FIS1101 & MAT1105)",
+      "co": ""
+    },
+    "FIS1221": {
+      "nome": "Mecanica Quantica I",
+      "creditos": 4,
+      "pre": "FIS1400 & MAT1154",
+      "co": ""
+    },
+    "FIS1400": {
+      "nome": "Estrutura da Materia I",
+      "creditos": 4,
+      "pre": "(FIS1051 & FIS1062) | FIS1061 | FIS4003 | FIS4004",
+      "co": ""
+    },
+    "FIS1405": {
+      "nome": "Estrutura da Materia III",
+      "creditos": 6,
+      "pre": "FIS1221",
+      "co": ""
+    },
+    "FIS1602": {
+      "nome": "Fisica Estatistica",
+      "creditos": 4,
+      "pre": "FIS1400",
+      "co": ""
+    },
+    "FIS4001": {
+      "nome": "Física I",
+      "creditos": 5,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "FIS4002": {
+      "nome": "Física II",
+      "creditos": 5,
+      "pre": "(FIS1033 | FIS1045 | FIS4001) & (MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181)",
+      "co": ""
+    },
+    "FIS4003": {
+      "nome": "Física III",
+      "creditos": 6,
+      "pre": "FIS1041 | FIS1071 | FIS4002",
+      "co": ""
+    },
+    "FIS4004": {
+      "nome": "Princípios de Óptica",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4005": {
+      "nome": "Relatividade Especial",
+      "creditos": 2,
+      "pre": "(FIS1051 | FIS4003) & (MAT1163 | MAT4163)",
+      "co": ""
+    },
+    "FIS4006": {
+      "nome": "Termodinâmica Clássica",
+      "creditos": 4,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182)",
+      "co": ""
+    },
+    "FIS4011": {
+      "nome": "Laboratório de Física I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "FIS4012": {
+      "nome": "Laboratório de Física II",
+      "creditos": 2,
+      "pre": "(FIS1026 | FIS1033 | FIS1045 | FIS4001) & (MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181)",
+      "co": ""
+    },
+    "FIS4013": {
+      "nome": "Laboratório de Física III",
+      "creditos": 2,
+      "pre": "FIS1041 | FIS1071 | FIS4002",
+      "co": ""
+    },
+    "FIS4201": {
+      "nome": "Mecânica Geral I",
+      "creditos": 4,
+      "pre": "FIS1026 | FIS1033 | FIS1045 | FIS4001",
+      "co": ""
+    },
+    "FIS4211": {
+      "nome": "Mecânica Analítica",
+      "creditos": 4,
+      "pre": "FIS1201 | FIS4201",
+      "co": ""
+    },
+    "FIS4221": {
+      "nome": "Mecânica Quântica I",
+      "creditos": 4,
+      "pre": "(FIS1400 | FIS4400) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "FIS4222": {
+      "nome": "Mecânica Quântica II",
+      "creditos": 4,
+      "pre": "FIS1221 | FIS4221",
+      "co": ""
+    },
+    "FIS4301": {
+      "nome": "Eletromagnetismo I",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4302": {
+      "nome": "Eletromagnetismo II",
+      "creditos": 4,
+      "pre": "FIS1301 | FIS4301",
+      "co": ""
+    },
+    "FIS4400": {
+      "nome": "Estrutura da Matéria I",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4402": {
+      "nome": "Física Atômica e Molecular",
+      "creditos": 4,
+      "pre": "FIS1221 | FIS4221",
+      "co": ""
+    },
+    "FIS4406": {
+      "nome": "Física Nuclear e de Partículas",
+      "creditos": 4,
+      "pre": "(FIS1221 | FIS4221) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "FIS4407": {
+      "nome": "Física do Estado Sólido",
+      "creditos": 4,
+      "pre": "FIS1221 | FIS4221",
+      "co": ""
+    },
+    "FIS4451": {
+      "nome": "Laboratório de Física Moderna I",
+      "creditos": 4,
+      "pre": "FIS1061 | FIS1400 | FIS4004 | FIS4400",
+      "co": ""
+    },
+    "FIS4452": {
+      "nome": "Laboratório de Física Moderna II",
+      "creditos": 4,
+      "pre": "FIS1061 | FIS4004",
+      "co": ""
+    },
+    "FIS4505": {
+      "nome": "Métodos Matemáticos da Física I",
+      "creditos": 4,
+      "pre": "MAT1154 | MAT4154 | MAT4164 | MAT4174",
+      "co": ""
+    },
+    "FIS4506": {
+      "nome": "Métodos Matemáticos da Física II",
+      "creditos": 4,
+      "pre": "MAT1154 | MAT4154 | MAT4164 | MAT4174",
+      "co": ""
+    },
+    "FIS4507": {
+      "nome": "Mét Matemáticos da Física III",
+      "creditos": 4,
+      "pre": "(FIS1505 | FIS4505) & (FIS1506 | FIS4506)",
+      "co": ""
+    },
+    "FIS4602": {
+      "nome": "Física Estatística",
+      "creditos": 4,
+      "pre": "FIS1400 | FIS4400",
+      "co": ""
+    },
+    "FIS4801": {
+      "nome": "Teoria Quântica de Campos",
+      "creditos": 4,
+      "pre": "MAT1154 | MAT4154 | MAT4164 | MAT4174",
+      "co": ""
+    },
+    "FIS4802": {
+      "nome": "Relat Geral e Cosmologia",
+      "creditos": 4,
+      "pre": "MAT1154 | MAT4154 | MAT4164 | MAT4174",
+      "co": ""
+    },
+    "FIS4803": {
+      "nome": "Magnetismo",
+      "creditos": 4,
+      "pre": "(FIS1221 | FIS4221) & (FIS1301 | FIS4301)",
+      "co": ""
+    },
+    "FIS4804": {
+      "nome": "Física Computacional",
+      "creditos": 4,
+      "pre": "(CTC4002 | INF1005 | INF1025) & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "FIS4805": {
+      "nome": "Biofísica",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4901": {
+      "nome": "Tóp Extensão para Física I",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4902": {
+      "nome": "Tóp Extensão para Física II",
+      "creditos": 4,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "FIS4903": {
+      "nome": "Tóp Extensão para Física III",
+      "creditos": 2,
+      "pre": "FIS1051 | FIS4003",
+      "co": ""
+    },
+    "GEO1100": {
+      "nome": "Climatologia para Engenharia Ambiental",
+      "creditos": 2,
+      "pre": "BIO1129 | BIO1302 | GEO1600 | GEO1603 | GEO1632",
+      "co": ""
+    },
+    "GEO1600": {
+      "nome": "Ecologia para Eng Ambiental",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "GEO1708": {
+      "nome": "Cartografia/Sensoriam Remoto",
+      "creditos": 3,
+      "pre": "CIV1300 | GEO1731",
+      "co": ""
+    },
+    "GEO1931": {
+      "nome": "Ações Susten Espaços Públicos",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "GEO1933": {
+      "nome": "Ações Amb Prop Sol Prob Espac",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "GEO1934": {
+      "nome": "Educação Ambiental Comunidade",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "HIS1641": {
+      "nome": "História Econômica Geral",
+      "creditos": 4,
+      "pre": "NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "IND1036": {
+      "nome": "Topico Especial VI",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2272": {
+      "nome": "Analise de Invest Opcoes Reais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2443": {
+      "nome": "Pratica Modelagem Matematica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2467": {
+      "nome": "Otimiz Sob Incerteza e Riscos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2600": {
+      "nome": "Analise Simulacao de Processos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2601": {
+      "nome": "Analise de Decisao e Risco",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2602": {
+      "nome": "Heuristicas e Metaheuristicas",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2605": {
+      "nome": "Programacao Matematica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2609": {
+      "nome": "Sistemas de Producao I",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2610": {
+      "nome": "Sistemas de Producao II",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2611": {
+      "nome": "Gestao da Cadeia de Suprimento",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2615": {
+      "nome": "Logistica e Op Humanitarias",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2616": {
+      "nome": "Series Temporais",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2617": {
+      "nome": "Time Series",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2619": {
+      "nome": "Met Emp Research Engineering",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2620": {
+      "nome": "Healthcare Operat Management",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2621": {
+      "nome": "Optimization Under Uncertainty",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2622": {
+      "nome": "Cien. Dados Proc. de Negocio",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2624": {
+      "nome": "Dec. Multicrit. Gestao Oper.",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2625": {
+      "nome": "Mdcm. Oper. Management",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2626": {
+      "nome": "Introd Aprendizado Estatístico",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2627": {
+      "nome": "Intro. Stat. Learn",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2628": {
+      "nome": "Process Analysis & Simulation",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "IND2630": {
+      "nome": "Supply Chain Management",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "INF1006": {
+      "nome": "Programacao p/ Informatica II",
+      "creditos": 4,
+      "pre": "INF1001 | INF1004 | INF1381",
+      "co": ""
+    },
+    "INF1007": {
+      "nome": "Programação II",
+      "creditos": 4,
+      "pre": "INF1005 | INF1025",
+      "co": ""
+    },
+    "INF1008": {
+      "nome": "Introdução à Arquitetura de Computadores",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "INF1009": {
+      "nome": "Lógica para Computação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1010": {
+      "nome": "Estruturas de Dados Avançadas",
+      "creditos": 4,
+      "pre": "(INF1006 | INF1007 | INF1037 | INF1318 | INF1620) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "INF1011": {
+      "nome": "Semântica de Linguagens",
+      "creditos": 4,
+      "pre": "(INF1010 & (INF1022 | INF1626)) | (INF1620 & INF1626)",
+      "co": ""
+    },
+    "INF1012": {
+      "nome": "Modelagem de Dados",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "INF1013": {
+      "nome": "Modelagem de Software",
+      "creditos": 4,
+      "pre": "INF1012 & (INF1337 | INF1636)",
+      "co": ""
+    },
+    "INF1014": {
+      "nome": "Seminários",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "INF1015": {
+      "nome": "Computabilidade",
+      "creditos": 4,
+      "pre": "INF1721 & (INF1022 | INF1626)",
+      "co": ""
+    },
+    "INF1016": {
+      "nome": "Especificação e Análise Formal de Sistemas",
+      "creditos": 4,
+      "pre": "INF1626 & (INF1010 | INF1620)",
+      "co": ""
+    },
+    "INF1018": {
+      "nome": "Software Básico",
+      "creditos": 4,
+      "pre": "INF1006 | INF1007 | INF1037",
+      "co": ""
+    },
+    "INF1020": {
+      "nome": "Princípios de Sistemas de Informação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1021": {
+      "nome": "Princípios de Governança em TI",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1022": {
+      "nome": "Analisadores Léxicos e Sintáticos",
+      "creditos": 4,
+      "pre": "INF1009 & (INF1007 | INF1037)",
+      "co": ""
+    },
+    "INF1023": {
+      "nome": "Gerenciamento de Serviços em TI",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1025": {
+      "nome": "Introdução à Programação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1026": {
+      "nome": "Computacao Aplicada",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "INF1027": {
+      "nome": "Teste e Medição de Software",
+      "creditos": 4,
+      "pre": "INF1040 | INF1301",
+      "co": ""
+    },
+    "INF1029": {
+      "nome": "Introdução à Arquitetura de Computadores",
+      "creditos": 4,
+      "pre": "INF1018",
+      "co": ""
+    },
+    "INF1032": {
+      "nome": "Introdução à Ciência dos Dados",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1026 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "INF1034": {
+      "nome": "Práticas de Programação",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1036": {
+      "nome": "Probabilidade Computacional",
+      "creditos": 4,
+      "pre": "(INF1025 & (MAT1158 | MAT1161 | MAT1162 | MAT4161)) | (INF1005 & (MAT1158 | MAT1162)) | (CTC4002 & MAT4161)",
+      "co": ""
+    },
+    "INF1037": {
+      "nome": "Programação em C",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": ""
+    },
+    "INF1038": {
+      "nome": "Aprendizado Automático",
+      "creditos": 4,
+      "pre": "(INF1007 & (ENG1029 | ENG1410 | ENG4501 | INF1036) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (INF1037 & (((ENG1029 | ENG4501 | INF1036) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (ENG1410 & (MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (ENG4010 & MAT4200)))",
+      "co": ""
+    },
+    "INF1039": {
+      "nome": "Projetos: Aplicações Interativas",
+      "creditos": 4,
+      "pre": "CTC4002 | INF1025",
+      "co": "INF1403 & (INF1007 | INF1037)"
+    },
+    "INF1040": {
+      "nome": "Projetos: Programação Modular",
+      "creditos": 4,
+      "pre": "INF1007 | INF1037",
+      "co": "INF1010 & INF1018"
+    },
+    "INF1041": {
+      "nome": "Engenharia de Software",
+      "creditos": 4,
+      "pre": "INF1010 & INF1383 & (INF1040 | INF1301)",
+      "co": "INF1027 & INF1636"
+    },
+    "INF1045": {
+      "nome": "Projeto e Construção de Sistemas",
+      "creditos": 6,
+      "pre": "INF1027 & INF1383 & INF1636",
+      "co": ""
+    },
+    "INF1301": {
+      "nome": "Programação Modular",
+      "creditos": 4,
+      "pre": "INF1006 | INF1007 | INF1037 | INF1089 | INF1318 | INF1389 | INF1620",
+      "co": ""
+    },
+    "INF1304": {
+      "nome": "Distribuição e Concorrência",
+      "creditos": 4,
+      "pre": "INF1316",
+      "co": ""
+    },
+    "INF1316": {
+      "nome": "Sistemas Operacionais",
+      "creditos": 4,
+      "pre": "INF1008 | INF1018 | INF1315",
+      "co": ""
+    },
+    "INF1317": {
+      "nome": "Redes de Computadores",
+      "creditos": 4,
+      "pre": "INF1019 | INF1316",
+      "co": ""
+    },
+    "INF1340": {
+      "nome": "Banco de Dados II",
+      "creditos": 4,
+      "pre": "INF1383 | INF1731",
+      "co": ""
+    },
+    "INF1341": {
+      "nome": "Banco de Dados III",
+      "creditos": 4,
+      "pre": "INF1383 | INF1731",
+      "co": ""
+    },
+    "INF1350": {
+      "nome": "Programação de Sistemas Reativos",
+      "creditos": 4,
+      "pre": "INF1010 | INF1018",
+      "co": ""
+    },
+    "INF1370": {
+      "nome": "Ferramentas do UNIX",
+      "creditos": 4,
+      "pre": "INF1019 | INF1316 | INF1627",
+      "co": ""
+    },
+    "INF1374": {
+      "nome": "Banco de Dados IV",
+      "creditos": 4,
+      "pre": "INF1383 | INF1731",
+      "co": ""
+    },
+    "INF1377": {
+      "nome": "Engenharia de Requisitos",
+      "creditos": 4,
+      "pre": "70cr",
+      "co": ""
+    },
+    "INF1383": {
+      "nome": "Bancos de Dados",
+      "creditos": 4,
+      "pre": "INF1012 & (INF1006 | INF1007 | INF1037 | INF1515)",
+      "co": ""
+    },
+    "INF1403": {
+      "nome": "Introdução à Interação Humano-Computador",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "INF1406": {
+      "nome": "Programação Distribuída e Concorrente",
+      "creditos": 4,
+      "pre": "INF1018 | INF1337 | INF1636",
+      "co": ""
+    },
+    "INF1407": {
+      "nome": "Programação para a Web",
+      "creditos": 4,
+      "pre": "INF1026 | INF1337 | INF1636",
+      "co": ""
+    },
+    "INF1408": {
+      "nome": "Análise de Processos",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1410": {
+      "nome": "Gerência de Projeto em Informática",
+      "creditos": 4,
+      "pre": "100cr",
+      "co": ""
+    },
+    "INF1413": {
+      "nome": "Teste de Software",
+      "creditos": 4,
+      "pre": "INF1301",
+      "co": ""
+    },
+    "INF1414": {
+      "nome": "Qualidade de Software",
+      "creditos": 4,
+      "pre": "INF1413",
+      "co": ""
+    },
+    "INF1416": {
+      "nome": "Segurança da Informação",
+      "creditos": 4,
+      "pre": "(INF1317 | INF1640 | INF1643) & (INF1383 | INF1731)",
+      "co": ""
+    },
+    "INF1608": {
+      "nome": "Análise Numérica I",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1037) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "INF1626": {
+      "nome": "Linguagens Formais e Autômatos",
+      "creditos": 4,
+      "pre": "(FIL1304 & (INF1001 | INF1004 | INF1005 | INF1025)) | ((INF1004 | INF1005 | INF1025 | INF1381) & (INF1009 | MAT1082))",
+      "co": ""
+    },
+    "INF1631": {
+      "nome": "Estruturas Discretas",
+      "creditos": 4,
+      "pre": "(INF1007 | INF1037) & (MAT1310 | MAT1320)",
+      "co": ""
+    },
+    "INF1636": {
+      "nome": "Programação Orientada a Objetos",
+      "creditos": 4,
+      "pre": "INF1040 | INF1301 | INF1628",
+      "co": ""
+    },
+    "INF1640": {
+      "nome": "Redes de Comunicação de Dados",
+      "creditos": 4,
+      "pre": "(ENG1413 & ENG1414) | ENG4413 | (ENG4418 & ENG4419) | INF1019 | INF1316",
+      "co": ""
+    },
+    "INF1643": {
+      "nome": "Redes de Comunicação de Dados",
+      "creditos": 4,
+      "pre": "ENG4413 | INF1019 | INF1316",
+      "co": ""
+    },
+    "INF1721": {
+      "nome": "Análise de Algoritmos",
+      "creditos": 4,
+      "pre": "(INF1631 & (INF1006 | INF1007 | INF1010 | INF1037 | INF1389 | INF1620)) | (INF1308 & (INF1010 | INF1389))",
+      "co": ""
+    },
+    "INF1761": {
+      "nome": "Computação Gráfica",
+      "creditos": 4,
+      "pre": "(INF1007 & (MAT1200 | MAT1210 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (INF1037 & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280)) | (MAT1200 & (INF1006 | INF1318 | INF1620)) | (MAT1210 & (INF1006 | INF1318))",
+      "co": ""
+    },
+    "INF1771": {
+      "nome": "Inteligência Artificial",
+      "creditos": 4,
+      "pre": "((FIL1304 | INF1009) & (INF1010 | INF1389 | INF1620)) | (INF1389 & MAT1082)",
+      "co": ""
+    },
+    "INF1920": {
+      "nome": "Estágio Supervisionado",
+      "creditos": 1,
+      "pre": "118cr",
+      "co": ""
+    },
+    "INF1950": {
+      "nome": "Projeto Final I",
+      "creditos": 2,
+      "pre": "120cr & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "INF1951": {
+      "nome": "Projeto Final II",
+      "creditos": 2,
+      "pre": "INF1372 | INF1390 | (INF1405 & INF1411) | INF1915 | INF1950",
+      "co": ""
+    },
+    "INF2070": {
+      "nome": "Top Inteligencia Artificial I",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1016": {
+      "nome": "Legislacao Social",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1022": {
+      "nome": "Nocoes de Direito p/ Empreend",
+      "creditos": 4,
+      "pre": "48cr",
+      "co": ""
+    },
+    "JUR1099": {
+      "nome": "Regulação da Inteligência Artificial",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1111": {
+      "nome": "Direito Ambiental",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1240": {
+      "nome": "Negociac,Mediacao/Arbitragem",
+      "creditos": 4,
+      "pre": "150cr",
+      "co": ""
+    },
+    "JUR1250": {
+      "nome": "Mercado de Capitais",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1251": {
+      "nome": "Propriedade Intelectual",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1653": {
+      "nome": "Contratos Internacionais",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "JUR1809": {
+      "nome": "Direito do Autor",
+      "creditos": 2,
+      "pre": "ART1021 | ART1022 | JUR1802 | JUR1831 | 100cr",
+      "co": ""
+    },
+    "JUR1855": {
+      "nome": "Direito da Informatica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "LET1333": {
+      "nome": "Ling. e Interv. na Sociedade",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "LET1801": {
+      "nome": "Lingua Brasileira de Sinais I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "LET1802": {
+      "nome": "Lingua Brasileira de Sinais II",
+      "creditos": 2,
+      "pre": "LET1801",
+      "co": ""
+    },
+    "LET1920": {
+      "nome": "Compreensão e Produção de Texto Técnico",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1154": {
+      "nome": "Equacoes Difer e de Diferencas",
+      "creditos": 4,
+      "pre": "((MAT1158 | MAT1161 | MAT1181) & (MAT1200 | MAT1215 | MAT1250 | MAT1260 | MAT1280)) | MAT1129",
+      "co": ""
+    },
+    "MAT1161": {
+      "nome": "Cálculo de Uma Variável",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1162": {
+      "nome": "Cálculo a Várias Variáveis I",
+      "creditos": 4,
+      "pre": "MAT1158 | MAT1161 | MAT1181 | MAT1341",
+      "co": ""
+    },
+    "MAT1163": {
+      "nome": "Calculo a Varias Variaveis II",
+      "creditos": 4,
+      "pre": "(MAT1162 | MAT1182) & (MAT1200 | MAT1250 | MAT1260 | MAT1280)",
+      "co": ""
+    },
+    "MAT1202": {
+      "nome": "Algebra Linear II",
+      "creditos": 3,
+      "pre": "MAT1200 | MAT1250 | MAT1260 | MAT1280",
+      "co": ""
+    },
+    "MAT1223": {
+      "nome": "Espaços Vetoriais e Transformações Lineares",
+      "creditos": 4,
+      "pre": "MAT1200 | MAT1215 | MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280",
+      "co": ""
+    },
+    "MAT1224": {
+      "nome": "Estruturas Algébricas I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1231": {
+      "nome": "Algebra Linear Numerica",
+      "creditos": 4,
+      "pre": "((CTC4002 | INF1005 | INF1025) & (MAT1202 | MAT1220 | MAT1223 | MAT4202)) | (INF1001 & (MAT1202 | MAT1220 | MAT1223))",
+      "co": ""
+    },
+    "MAT1260": {
+      "nome": "Álgebra Linear I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1320": {
+      "nome": "Introdução à Matemática Discreta",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1414": {
+      "nome": "Introdução à Probabilidade e Estatística",
+      "creditos": 4,
+      "pre": "MAT1604 | MAT1605",
+      "co": ""
+    },
+    "MAT1502": {
+      "nome": "Introdução às Funções de Variável Complexa",
+      "creditos": 4,
+      "pre": "MAT1604 | MAT1605",
+      "co": ""
+    },
+    "MAT1605": {
+      "nome": "Introdução à Análise",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT1606": {
+      "nome": "Análise Real",
+      "creditos": 4,
+      "pre": "MAT1604 | MAT1605",
+      "co": ""
+    },
+    "MAT1612": {
+      "nome": "Análise no Rn",
+      "creditos": 4,
+      "pre": "MAT1606 | MAT1610",
+      "co": ""
+    },
+    "MAT1811": {
+      "nome": "Geometria Diferencial",
+      "creditos": 4,
+      "pre": "(MAT1605 & (MAT1153 | MAT1163 | MAT1173 | MAT1183 | MAT4163)) | (MAT1604 & (MAT1153 | MAT1163 | MAT1173 | MAT4163))",
+      "co": ""
+    },
+    "MAT1907": {
+      "nome": "Introdução às Equações Diferenciais Parciais",
+      "creditos": 4,
+      "pre": "(MAT1154 | MAT4154 | MAT4164 | MAT4174) & (MAT1604 | MAT1605) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "MAT2229": {
+      "nome": "Algebra Linear Computacional",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MAT2330": {
+      "nome": "Mat para Aprend de Máquinas",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MAT4055": {
+      "nome": "Tóp Avançado de Matemática A",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1224 & MAT1605",
+      "co": ""
+    },
+    "MAT4056": {
+      "nome": "Tóp Avançado de Matemática B",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1224 & MAT1605",
+      "co": ""
+    },
+    "MAT4057": {
+      "nome": "Top Avancado de Matematica C",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1224 & MAT1605",
+      "co": ""
+    },
+    "MAT4058": {
+      "nome": "Top Avancado de Matematica D",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1224 & MAT1605",
+      "co": ""
+    },
+    "MAT4154": {
+      "nome": "Equações Diferenciais e de Diferenças",
+      "creditos": 4,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT1341 | MAT4161 | MAT4181) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "MAT4161": {
+      "nome": "Cálculo a uma Variável",
+      "creditos": 6,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "MAT4162": {
+      "nome": "Cálculo a Várias Variáveis I",
+      "creditos": 4,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT4161 | MAT4181) & NIVEL:MATEMÁTICA:3",
+      "co": ""
+    },
+    "MAT4163": {
+      "nome": "Cálculo a Várias Variáveis II",
+      "creditos": 4,
+      "pre": "(MAT1162 | MAT1182 | MAT1342 | MAT4162 | MAT4182) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "MAT4164": {
+      "nome": "Equações Diferenciais e de Diferenças e Matemática Discreta",
+      "creditos": 6,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT1341 | MAT4161 | MAT4181) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "MAT4174": {
+      "nome": "Equações Diferenciais, Sinais e Sistemas",
+      "creditos": 6,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT1341 | MAT4161 | MAT4181) & (MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280) & NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "MAT4200": {
+      "nome": "Álgebra Linear I",
+      "creditos": 4,
+      "pre": "NIVEL:CTC:2 | NIVEL:MATEMÁTICA:2",
+      "co": ""
+    },
+    "MAT4202": {
+      "nome": "Álgebra Linear II",
+      "creditos": 4,
+      "pre": "MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280",
+      "co": ""
+    },
+    "MAT4225": {
+      "nome": "Estruturas Algébricas II",
+      "creditos": 4,
+      "pre": "MAT1224",
+      "co": ""
+    },
+    "MAT4231": {
+      "nome": "Algebra Linear Numérica",
+      "creditos": 4,
+      "pre": "(CTC4002 | INF1005 | INF1025) & (MAT1202 | MAT1223 | MAT4202)",
+      "co": ""
+    },
+    "MAT4232": {
+      "nome": "Álg Linear p Ciência de Dados",
+      "creditos": 4,
+      "pre": "MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200",
+      "co": ""
+    },
+    "MAT4303": {
+      "nome": "Elem Matemat de Comput Grafica",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MAT4330": {
+      "nome": "Matemática para Aprendizado de Máquina",
+      "creditos": 4,
+      "pre": "(MAT1158 | MAT1161 | MAT1181 | MAT1341 | MAT4161 | MAT4181) & (MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT1343 | MAT4200 | MAT4280)",
+      "co": ""
+    },
+    "MAT4403": {
+      "nome": "Tópicos de Extensão para Matemática I",
+      "creditos": 4,
+      "pre": "MAT1605",
+      "co": ""
+    },
+    "MAT4404": {
+      "nome": "Tópicos de Extensão para Matemática II",
+      "creditos": 4,
+      "pre": "MAT1605",
+      "co": ""
+    },
+    "MAT4406": {
+      "nome": "Met Numer Equac Diferenciais",
+      "creditos": 4,
+      "pre": "(MAT1154 | MAT4154 | MAT4164 | MAT4174) & (MAT1202 | MAT1231 | MAT4202)",
+      "co": ""
+    },
+    "MAT4640": {
+      "nome": "Introdução Análise de Fourier",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1612 & (MAT1502 | MAT1510)",
+      "co": ""
+    },
+    "MAT4702": {
+      "nome": "Introdução à Topologia",
+      "creditos": 4,
+      "pre": "MAT1605 & (MAT1163 | MAT4163)",
+      "co": ""
+    },
+    "MAT4901": {
+      "nome": "Equações Diferenc Ordinárias",
+      "creditos": 4,
+      "pre": "MAT1223 & MAT1606 & (MAT1154 | MAT4154 | MAT4164 | MAT4174)",
+      "co": ""
+    },
+    "MEC1801": {
+      "nome": "Introd a Eco do Petroleo",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2120": {
+      "nome": "Elem Finitos na Eng Mecanica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2335": {
+      "nome": "Dinamica Fluidos Computacional",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2341": {
+      "nome": "Comput Avanc Fenom Transporte",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2349": {
+      "nome": "Controle Poluicao Atmosferica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2350": {
+      "nome": "Elementos Finitos em Fluidos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2380": {
+      "nome": "Completacao de Pocos Petroleo",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2381": {
+      "nome": "Perfuracao de Pocos Petroleo",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2382": {
+      "nome": "Engenharia de Gas Natural",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2384": {
+      "nome": "Engenharia de Reservatorios",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2385": {
+      "nome": "Engenharia de Producao",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2387": {
+      "nome": "Sistemas de Producao Offshore",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2401": {
+      "nome": "Introducao a Robotica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2402": {
+      "nome": "Contr de Sistemas Roboticos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MEC2403": {
+      "nome": "Otimiz:Alg e Aplic na Eng Mec",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MET1851": {
+      "nome": "Fontes Cont Pol Industrial",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "MET1852": {
+      "nome": "Trat de Efluentes Industriais",
+      "creditos": 2,
+      "pre": "MET1851",
+      "co": ""
+    },
+    "MET1855": {
+      "nome": "Operacoes Unitarias em Eng Amb",
+      "creditos": 3,
+      "pre": "120cr",
+      "co": ""
+    },
+    "MET2838": {
+      "nome": "Materiais Ceramicos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MET2839": {
+      "nome": "Materiais Polimericos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MET2840": {
+      "nome": "Materiais Compositos",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2001": {
+      "nome": "Fundamentos da Metrologia",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2002": {
+      "nome": "Fund Tecnol Industrial Basica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2003": {
+      "nome": "Estatistica para Metrologia",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2101": {
+      "nome": "Incerteza de Medicao",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2103": {
+      "nome": "Sensores e Instrumentacao",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "MQI2401": {
+      "nome": "Eficiencia Energetica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "NEC1605": {
+      "nome": "Tec Assistivas em Neuro",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "PSI1063": {
+      "nome": "Aprendizagem e Memoria",
+      "creditos": 2,
+      "pre": "",
+      "co": "PSI1064"
+    },
+    "PSI1064": {
+      "nome": "Lab Aprendizagem e Memoria",
+      "creditos": 2,
+      "pre": "",
+      "co": "PSI1063"
+    },
+    "PSI1067": {
+      "nome": "Pensamento e Linguagem",
+      "creditos": 2,
+      "pre": "NIVEL:PORTUGUÊS:3",
+      "co": "PSI1068"
+    },
+    "PSI1068": {
+      "nome": "Lab de Pensamento e Linguagem",
+      "creditos": 2,
+      "pre": "",
+      "co": "PSI1067"
+    },
+    "PSI1101": {
+      "nome": "Teorias da Personalidade",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "PSI1240": {
+      "nome": "Psi Social:Proc Individuais",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "PSI1241": {
+      "nome": "Psi Social:Proc Grupais",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "PSI1245": {
+      "nome": "Psicologia Organizacional",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1703": {
+      "nome": "Química Inorgânica I",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "QUI1712": {
+      "nome": "Laboratório de Química Inorgânica",
+      "creditos": 3,
+      "pre": "QUI1703",
+      "co": ""
+    },
+    "QUI1721": {
+      "nome": "Química Analítica A",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "QUI1722": {
+      "nome": "Laboratório Química Analítica A",
+      "creditos": 3,
+      "pre": "CTC4001 | QUI1709",
+      "co": "QUI1721"
+    },
+    "QUI1723": {
+      "nome": "Química Analítica B",
+      "creditos": 3,
+      "pre": "QUI1721",
+      "co": ""
+    },
+    "QUI1735": {
+      "nome": "Química Analítica C",
+      "creditos": 4,
+      "pre": "QUI1723",
+      "co": ""
+    },
+    "QUI1736": {
+      "nome": "Laboratório de Química Analítica C",
+      "creditos": 3,
+      "pre": "QUI1724 | QUI4724",
+      "co": ""
+    },
+    "QUI1737": {
+      "nome": "Quimiometria",
+      "creditos": 4,
+      "pre": "MAT1200 | MAT1250 | MAT1260 | MAT1280 | MAT4200 | MAT4280 | QUI1721",
+      "co": ""
+    },
+    "QUI1740": {
+      "nome": "Quimica Geral",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1741": {
+      "nome": "Quimica Geral A",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1742": {
+      "nome": "Laboratório Físico-química B",
+      "creditos": 3,
+      "pre": "QUI1789 | QUI4789",
+      "co": ""
+    },
+    "QUI1767": {
+      "nome": "Bioquimica II",
+      "creditos": 3,
+      "pre": "QUI1451 | QUI1765 | QUI1768",
+      "co": ""
+    },
+    "QUI1768": {
+      "nome": "Bioquímica",
+      "creditos": 3,
+      "pre": "QUI1750 | QUI4750",
+      "co": ""
+    },
+    "QUI1798": {
+      "nome": "Quimica para Eng Ambiental",
+      "creditos": 4,
+      "pre": "(QUI1701 | QUI1709) & (QUI1720 | QUI1740 | QUI1741)",
+      "co": ""
+    },
+    "QUI1799": {
+      "nome": "Laboratorio Quimica Ambiental",
+      "creditos": 3,
+      "pre": "QUI1798",
+      "co": ""
+    },
+    "QUI1828": {
+      "nome": "Quimica do Petroleo",
+      "creditos": 4,
+      "pre": "QUI1101 | QUI1700 | QUI1720 | QUI1740 | QUI1741",
+      "co": ""
+    },
+    "QUI1845": {
+      "nome": "Trabalho Orientado",
+      "creditos": 2,
+      "pre": "NIVEL:PORTUGUÊS:3",
+      "co": ""
+    },
+    "QUI1958": {
+      "nome": "Tóp Esp Extensão em Química I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1959": {
+      "nome": "Tóp Esp Extensão em Química II",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1963": {
+      "nome": "Análise Orgânica",
+      "creditos": 3,
+      "pre": "QUI1751 | QUI4751",
+      "co": ""
+    },
+    "QUI1964": {
+      "nome": "Laboratório Síntese Orgânica",
+      "creditos": 4,
+      "pre": "QUI1753 | QUI1963 | QUI4753",
+      "co": ""
+    },
+    "QUI1965": {
+      "nome": "Est Dir Quimica Organica I",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1966": {
+      "nome": "Est Dir em Quimica Organica II",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1967": {
+      "nome": "Est Dir Quimica Inorganica I",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1968": {
+      "nome": "Est Dir em Quimica Analitica A",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1969": {
+      "nome": "Est Dir em Quimica Analitica B",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1970": {
+      "nome": "Est Dir em Bioquimica",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI1971": {
+      "nome": "Quimica Geral A",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2220": {
+      "nome": "Quimica Analitica Avancada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2221": {
+      "nome": "Quimica Inorganica Avancada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2222": {
+      "nome": "Laboratorio Quimica Avancada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2223": {
+      "nome": "Sintese Organica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2224": {
+      "nome": "Quimica Analitica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2226": {
+      "nome": "Med e Analise de Espalhamento",
+      "creditos": 1,
+      "pre": "",
+      "co": "QUI2434"
+    },
+    "QUI2227": {
+      "nome": "Fisico-Quimica de Interfaces",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2320": {
+      "nome": "Quimica Analitica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2322": {
+      "nome": "Quimica Organica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2323": {
+      "nome": "Quimica Inorganica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2324": {
+      "nome": "Fisico-Quimica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2412": {
+      "nome": "Quimica Inorganica Avancada I",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2431": {
+      "nome": "Fisico-Quimica Avancada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2432": {
+      "nome": "Catalise Heterogenea",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2433": {
+      "nome": "Fisico-Quimica Avancada",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2434": {
+      "nome": "Tec Esp Aplicada Nanomateriais",
+      "creditos": 3,
+      "pre": "",
+      "co": "QUI2226"
+    },
+    "QUI2523": {
+      "nome": "Laboratorio Quimica Avancada",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2527": {
+      "nome": "Metodos Espectrometricos II",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2528": {
+      "nome": "Espectrometria de Massas",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2529": {
+      "nome": "Radioquimica Aplicada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2530": {
+      "nome": "Quimica Ambiental",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2531": {
+      "nome": "Quimica Atmosferica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2533": {
+      "nome": "Geoquimica Organica Marinha",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2535": {
+      "nome": "Fontes Alternativas de Energia",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2538": {
+      "nome": "Aplicação de IA em Química",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2612": {
+      "nome": "Top Esp de Quimica Inorganica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2615": {
+      "nome": "Top Esp de Quimica Inorganica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2616": {
+      "nome": "Top Esp de Quimica Inorganica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2618": {
+      "nome": "Top Esp de Química Inorganica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2619": {
+      "nome": "Top Esp de Quimica Inorganica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2621": {
+      "nome": "Metodos Espectroscopicos I",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2622": {
+      "nome": "Metodos Espectroscopicos II",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2624": {
+      "nome": "Metod Radioqui/Nucl Qui Analit",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2632": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2633": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2634": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2635": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2636": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2637": {
+      "nome": "Top Esp de Fisico-Quimica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2640": {
+      "nome": "Top Esp de Quimica Organica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2641": {
+      "nome": "Top Esp de Quimica Organica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2643": {
+      "nome": "Top Esp de Quimica Organica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2647": {
+      "nome": "Quimica Organica Avancada",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2650": {
+      "nome": "Top Especiais de Bioquimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2651": {
+      "nome": "Top Especiais de Bioquimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2667": {
+      "nome": "Top Esp de Quimica Analitica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2668": {
+      "nome": "Top Esp de Quimica Analitica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2672": {
+      "nome": "Top Esp de Quimica Analitica",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2685": {
+      "nome": "Quimica Oceanografica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2689": {
+      "nome": "Quimica Computacional",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2694": {
+      "nome": "Top Esp Quimica Fisico-Quimica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2695": {
+      "nome": "Top Esp Quimica Fisico-Quimica",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2708": {
+      "nome": "Top Esp Fisico-Quimica",
+      "creditos": 1,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2721": {
+      "nome": "Lab Metod Espectroscopicos I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2722": {
+      "nome": "Lab Metod Espectroscopicos II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2724": {
+      "nome": "Lab de Qui Analit Nuclear I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2725": {
+      "nome": "Metodos Espectrometricos III",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2726": {
+      "nome": "Lab Metod Analit em Qui do Mar",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2741": {
+      "nome": "Lab Met Espectrometricos II",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI2950": {
+      "nome": "Metrologia em Quimica",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI4705": {
+      "nome": "Química Inorgânica II",
+      "creditos": 4,
+      "pre": "QUI1703",
+      "co": ""
+    },
+    "QUI4706": {
+      "nome": "Laboratório de Química Inorgânica II",
+      "creditos": 3,
+      "pre": "(QUI1705 & QUI1712) | QUI4705",
+      "co": ""
+    },
+    "QUI4713": {
+      "nome": "Química Ambiental Aplicada",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI4715": {
+      "nome": "Química de Polímeros",
+      "creditos": 2,
+      "pre": "ENG1028 | ENG4028 | QUI1788 | QUI4788",
+      "co": ""
+    },
+    "QUI4716": {
+      "nome": "Laboratório de Química Analítica para Engenharia Química",
+      "creditos": 3,
+      "pre": "",
+      "co": "QUI1723"
+    },
+    "QUI4724": {
+      "nome": "Laboratório Química Analítica B",
+      "creditos": 3,
+      "pre": "",
+      "co": "QUI1723"
+    },
+    "QUI4740": {
+      "nome": "Química Geral",
+      "creditos": 4,
+      "pre": "CTC4001 | NIVEL:CTC:2",
+      "co": ""
+    },
+    "QUI4743": {
+      "nome": "Toxicologia",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "QUI4745": {
+      "nome": "Química Inorgânica III",
+      "creditos": 2,
+      "pre": "QUI1705 | QUI4705",
+      "co": ""
+    },
+    "QUI4750": {
+      "nome": "Química Orgânica I",
+      "creditos": 3,
+      "pre": "QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "QUI4751": {
+      "nome": "Química Orgânica II",
+      "creditos": 2,
+      "pre": "QUI1750 | QUI4750",
+      "co": ""
+    },
+    "QUI4753": {
+      "nome": "Química Orgânica III",
+      "creditos": 4,
+      "pre": "QUI1751 | QUI4751",
+      "co": ""
+    },
+    "QUI4755": {
+      "nome": "Laboratório de Química Orgânica",
+      "creditos": 3,
+      "pre": "QUI1750 | QUI4750",
+      "co": ""
+    },
+    "QUI4767": {
+      "nome": "Bioquímica II",
+      "creditos": 3,
+      "pre": "QUI1768",
+      "co": ""
+    },
+    "QUI4769": {
+      "nome": "Laboratório de Bioquímica",
+      "creditos": 3,
+      "pre": "",
+      "co": "QUI1768"
+    },
+    "QUI4787": {
+      "nome": "Laboratório de Físico-química A",
+      "creditos": 3,
+      "pre": "QUI1786 | QUI1788 | QUI4788",
+      "co": ""
+    },
+    "QUI4788": {
+      "nome": "Físico-química A",
+      "creditos": 3,
+      "pre": "(FIS1041 | FIS1071 | FIS4002) & (MAT1162 | MAT1182 | MAT4162 | MAT4182) & (QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740)",
+      "co": ""
+    },
+    "QUI4789": {
+      "nome": "Físico-química B",
+      "creditos": 4,
+      "pre": "(CTC4002 | INF1005 | INF1025) & (ENG1028 | ENG4028 | QUI1788 | QUI4788)",
+      "co": ""
+    },
+    "QUI4797": {
+      "nome": "Química Ambiental",
+      "creditos": 3,
+      "pre": "",
+      "co": ""
+    },
+    "QUI4907": {
+      "nome": "Química Analítica Ambiental",
+      "creditos": 3,
+      "pre": "QUI1103 | QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "QUI4908": {
+      "nome": "Química Orgânica Ambiental",
+      "creditos": 3,
+      "pre": "QUI1103 | QUI1720 | QUI1740 | QUI1741 | QUI1972 | QUI4740",
+      "co": ""
+    },
+    "QUI4962": {
+      "nome": "Fenômenos de Interface",
+      "creditos": 4,
+      "pre": "ENG1028 | ENG4028",
+      "co": "ENG1028 | ENG4028 | QUI1788 | QUI4788"
+    },
+    "SOC1214": {
+      "nome": "Construcao da Cidadania",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "SOC1286": {
+      "nome": "Gestao/Aval Politicas Publicas",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "SOC1326": {
+      "nome": "Relacoes de Genero",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "SOC1430": {
+      "nome": "Pol Publica e Meio Ambiente",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "SOC1501": {
+      "nome": "Intro a Metodologias Digitais",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "SOC1502": {
+      "nome": "Metodol Digitais para Cs",
+      "creditos": 4,
+      "pre": "",
+      "co": ""
+    },
+    "TEO1230": {
+      "nome": "Cristologia",
+      "creditos": 4,
+      "pre": "TEO1241 & TEO1814",
+      "co": ""
+    },
+    "TEO1242": {
+      "nome": "Antrop Teo I:Criacao e Pecado",
+      "creditos": 4,
+      "pre": "TEO1241 & TEO1814",
+      "co": ""
+    },
+    "TEO1243": {
+      "nome": "Cristologia",
+      "creditos": 6,
+      "pre": "",
+      "co": ""
+    },
+    "TEO1245": {
+      "nome": "Eclesiologia",
+      "creditos": 4,
+      "pre": "TEO1241 & TEO1814",
+      "co": ""
+    },
+    "TEO1246": {
+      "nome": "Antrop Teo II:A Vida da Graca",
+      "creditos": 4,
+      "pre": "TEO1242",
+      "co": ""
+    },
+    "TEO1255": {
+      "nome": "Teologia do Laicato",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    },
+    "TEO1322": {
+      "nome": "Evang Sin e Atos dos Apostolos",
+      "creditos": 4,
+      "pre": "TEO1321",
+      "co": ""
+    },
+    "TEO1328": {
+      "nome": "Escrit Paulin e Carta Hebreus",
+      "creditos": 4,
+      "pre": "TEO1321",
+      "co": ""
+    },
+    "TEO1802": {
+      "nome": "Pastoral I",
+      "creditos": 2,
+      "pre": "",
+      "co": ""
+    }
+  }
+}

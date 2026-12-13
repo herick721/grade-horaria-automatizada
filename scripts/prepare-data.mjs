@@ -90,6 +90,12 @@ const dataset = {
 }
 await mkdir(new URL('public/data/', root), { recursive: true })
 await writeFile(new URL('public/data/offering.json', root), JSON.stringify(dataset))
+// Aba "Meu Progresso": currículos e requisitos curados em data/progress/ (validados em tests/progress.test.ts).
+const progress = {
+  requisitos: JSON.parse(await readFile(new URL('data/progress/requisitos.json', root), 'utf8')),
+  curriculos: JSON.parse(await readFile(new URL('data/progress/curriculos.json', root), 'utf8')),
+}
+await writeFile(new URL('public/data/progress.json', root), JSON.stringify(progress))
 await writeFile(new URL('data/quality-report.json', root), JSON.stringify(dataset.meta, null, 2) + '\n')
 console.log(JSON.stringify({ rows: rows.length, sections: sections.size, logicalSlots, includedSlots, excluded, periods: dataset.periods.map((period) => ({ period: period.label, courses: period.courses.length, sections: period.courses.reduce((sum, course) => sum + course.sections.length, 0) })) }, null, 2))
 }

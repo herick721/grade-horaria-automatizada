@@ -40,6 +40,30 @@ Site: <https://herick721.github.io/grade-horaria-automatizada/>
 - Configuração salva neste navegador, exportação JSON e estilo de impressão.
 - Explicações de incompatibilidade e aviso quando a busca não é exaustiva.
 
+### Meu progresso
+
+Aba para saber o que você já pode cursar (endereço direto: `#progresso`).
+
+- Escolha curso e currículo, marque as disciplinas cursadas (uma a uma ou o período inteiro) e veja créditos cumpridos.
+- Cada disciplina aparece como **cursada**, **liberada**, **liberada com co-requisito** ou **bloqueada**, com o que falta.
+- Pré-requisitos com combinações de "e"/"ou", mínimo de créditos e nivelamentos; co-requisitos exigem cursar junto ou já ter cursado (ex.: INF1040 com INF1010 e INF1018).
+- Ao abrir uma disciplina: requisitos cumpridos destacados, o que ela libera ao ser concluída e onde mais aparece como requisito.
+- Grupos de optativas com membros conhecidos mostram quais opções estão liberadas.
+- Um clique envia as liberadas escolhidas (e seus co-requisitos) ao gerador, que já monta as grades com a oferta selecionada.
+- Opcional: colar o texto da página "Falta Cursar" do SAU para marcar automaticamente o que já foi cumprido.
+
+Cursos incluídos (todos do CTC, currículo atual de cada um): Ciência da Computação, Engenharias Ambiental, Civil, de Computação, de Controle e Automação, de Materiais e Nanotecnologia, de Produção (ênfases FAR, SPR e POA), Elétrica (ênfases ESC e SEE), Mecânica e Química, Física, Inteligência Artificial, Matemática, Matemática Aplicada e Computacional, Química e Sistemas de Informação.
+
+Currículos e requisitos ficam em `data/progress/` (`curriculos.json` e `requisitos.json`), copiados das [páginas de cursos](https://www.puc-rio.br/ensinopesq/ccg/cursos.html) e das [ementas](https://www.puc-rio.br/ferramentas/ementas/ementa.aspx?cd=INF1040) da PUC-Rio. Para conferir ou atualizar requisitos e listas dos grupos de optativas direto das ementas (precisa de acesso a puc-rio.br; atrás de proxy, use `NODE_USE_ENV_PROXY=1`):
+
+```bash
+node scripts/update-requisitos.mjs           # mostra diferenças
+node scripts/update-requisitos.mjs --write   # grava
+npm test                                     # valida expressões, créditos e grupos
+```
+
+Disciplinas que só aparecem em grupos de optativas usam o nome da ementa, que às vezes vem abreviado e sem acento (ex.: "Otimizacao").
+
 ## Dados e interpretação
 
 Usamos **somente** os CSVs do [repositório oficial do Impact Lab](https://github.com/igor-peres/impact-lab-sieng2026). Cópias intactas e README da fonte ficam em `data/raw/`; hashes SHA-256 e exclusões em [quality-report.json](data/quality-report.json). Recorte extraído em 17/08/2026: **não é a oferta atual de matrícula**.
@@ -89,13 +113,18 @@ src/solver.ts              Restrições, métricas e busca
 src/solver.worker.ts       Execução em segundo plano
 src/ui.tsx                 Calendário e ícones
 src/App.tsx                Configuração e fluxo do aluno
+src/progress.ts            Pré/co-requisitos, liberadas e o que cada disciplina libera
+src/Progress.tsx           Aba Meu Progresso
+data/progress/             Currículos e requisitos (PUC-Rio)
+scripts/update-requisitos.mjs  Atualiza requisitos a partir das ementas
 tests/solver.test.ts       Testes de dados e motor
+tests/progress.test.ts     Testes de requisitos e dados curriculares
 docs/                     Documentação editável
 ```
 
 ## Limites e privacidade
 
-Não efetiva matrícula, verifica vagas, pré-requisitos, histórico, elegibilidade ou integralização curricular. Não importa oferta externa nem integra Micro-Horário. Sem login, chamadas a modelos de IA, analytics ou envio de preferências a servidor: baixa a oferta e calcula localmente. Armazenamento local pode ser limpo/desativado pelo navegador; a aplicação funciona sem ele.
+Não efetiva matrícula nem verifica vagas. A aba Meu Progresso usa pré-requisitos copiados das ementas, mas não conhece equivalências, quebras de pré-requisito, nivelamentos reais nem o histórico oficial: confira no SAU. Não importa oferta externa nem integra Micro-Horário. Sem login, chamadas a modelos de IA, analytics ou envio de preferências a servidor: baixa a oferta e calcula localmente. Armazenamento local pode ser limpo/desativado pelo navegador; a aplicação funciona sem ele.
 
 ## Documentação e entrega
 

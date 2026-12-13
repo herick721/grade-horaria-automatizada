@@ -1,0 +1,104 @@
+/* Aba "Meu Progresso" e seletor de seções no cabeçalho. */
+.view-switch { display: flex; gap: 4px; padding: 4px; background: #f3f6f8; border-radius: 10px; }
+.view-switch button { border: 0; background: none; padding: 8px 13px; border-radius: 7px; color: #6c818c; font-size: 12px; font-weight: 600; gap: 7px; white-space: nowrap; }
+.view-switch button:hover { color: var(--ink); }
+.view-switch button[aria-pressed='true'] { background: #fff; color: var(--accent); box-shadow: 0 1px 4px #142f3b14; }
+
+.progress-fields .period-field { margin-bottom: 10px; }
+.progress-fields .period-field select { max-width: 225px; text-align: right; }
+.progress-fields .period-field > span { flex-shrink: 0; margin-right: 8px; }
+.progress-fields { padding-bottom: 11px; border-bottom: 1px solid var(--line); }
+.progress-summary { display: grid; gap: 9px; }
+.progress-summary p { font-size: 12px; color: var(--muted); }
+.progress-summary p strong { color: var(--ink); font-size: 20px; font-weight: 650; margin-right: 3px; }
+.progress-bar { height: 8px; border-radius: 99px; background: #edf2f4; overflow: hidden; }
+.progress-bar span { display: block; height: 100%; background: linear-gradient(90deg, #2aa08c, var(--accent)); border-radius: inherit; transition: width .3s; }
+.progress-counts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.progress-counts span { display: grid; gap: 2px; padding: 8px; background: #f7f9fa; border-radius: 8px; font-size: 10px; color: #8696a0; text-align: center; }
+.progress-counts b { font-size: 15px; color: #3e5a66; font-weight: 650; }
+
+.release-list { display: grid; gap: 8px; }
+.release-item { display: flex; gap: 10px; align-items: start; border: 1px solid var(--line); border-radius: 9px; padding: 11px; cursor: pointer; }
+.release-item:hover { border-color: #b8d6cd; }
+.release-item:has(input:checked) { border-color: #8fc2b4; background: #f4faf8; }
+.release-item input { margin-top: 2px; accent-color: var(--accent); }
+.release-item > span { display: grid; gap: 4px; min-width: 0; flex: 1; }
+.release-item small { font-size: 10px; color: #8a9ba4; line-height: 1.45; }
+.not-offered { cursor: default; opacity: .7; }
+.release-heading { display: flex; align-items: center; gap: 6px; }
+.release-heading strong { font-size: 11px; color: var(--ink); }
+.release-name { font-size: 12px; color: #5d7380; line-height: 1.35; }
+.optional-tag { font-size: 9px; padding: 2px 5px; border-radius: 4px; background: #f1eefa; color: #7a62a8; }
+.offering-field { margin: 18px 0 14px !important; }
+.progress-options { margin-top: 12px; padding-bottom: 4px; }
+.progress-options textarea { width: 100%; margin: 10px 0 8px; border: 1px solid #dce5e9; border-radius: 7px; padding: 9px; font: inherit; font-size: 11px; color: var(--ink); resize: vertical; }
+.extra-credits { display: grid; gap: 6px; margin-top: 10px; color: #6e8490; font-size: 11px; }
+.extra-credits input { width: 100px; border: 1px solid #dce5e9; border-radius: 7px; padding: 7px 9px; color: var(--ink); }
+.check-row { display: flex; gap: 8px; align-items: start; margin-top: 12px; font-size: 11px; color: #6e8490; }
+.check-row input { accent-color: var(--accent); margin-top: 2px; }
+.other-form { display: flex; gap: 6px; margin-top: 10px; }
+.other-form input { flex: 1; border: 1px solid #dce5e9; border-radius: 7px; padding: 8px 9px; font-size: 11px; color: var(--ink); }
+.other-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.other-chips .icon-button { width: 16px; height: 16px; color: inherit; }
+.sau-notice { color: #3f7e6f; background: #eef8f4; border-radius: 7px; padding: 8px 10px; }
+
+.progress-filters { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+.progress-filters button { border: 1px solid var(--line); background: #fff; padding: 8px 13px; border-radius: 99px; font-size: 11px; color: #6c818c; }
+.progress-filters button[aria-pressed='true'] { border-color: #8fc2b4; background: #eef8f4; color: var(--accent); font-weight: 650; }
+.period-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; align-items: start; }
+.period-column { background: #fff; border: 1px solid var(--line); border-radius: 13px; padding: 13px; display: grid; gap: 8px; }
+.period-column header { display: flex; align-items: baseline; gap: 8px; padding: 2px 3px 6px; }
+.period-column h3 { font-size: 13px; color: var(--ink); font-weight: 650; }
+.period-column header > span { font-size: 10px; color: #98a6ae; }
+.period-column header .text-button { margin-left: auto; font-size: 10px; }
+.progress-card { display: flex; gap: 9px; align-items: start; border: 1px solid var(--line); border-radius: 9px; padding: 10px; background: #fff; }
+.progress-card.status-done { background: #f6faf9; }
+.progress-card.status-done .release-name { color: #8a9ca5; }
+.progress-card.status-available, .progress-card.status-corequisite { border-color: #a9d3c7; box-shadow: inset 3px 0 0 #2aa08c; }
+.progress-card.status-blocked { background: #fbfcfc; }
+.done-toggle { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid #b8c7ce; background: #fff; padding: 0; color: #fff; margin-top: 1px; }
+.done-toggle:hover { border-color: var(--accent); }
+.done-toggle[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); }
+.progress-card-body { border: 0; background: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); justify-content: stretch; gap: 5px; text-align: left; flex: 1; min-width: 0; justify-items: start; color: inherit; }
+.progress-card-body .release-heading { width: 100%; }
+.progress-card-body small { font-size: 10px; color: #8d9ca5; line-height: 1.4; }
+.status-chip { display: inline-flex; align-items: center; gap: 4px; font-size: 9px; font-weight: 650; padding: 3px 7px; border-radius: 99px; letter-spacing: .2px; }
+.chip-done { background: #e8f1ee; color: #5a8a7d; }
+.chip-available { background: #def3ec; color: #137c70; }
+.chip-corequisite { background: #e5eefb; color: #3b6fa8; }
+.chip-blocked { background: #f2f4f6; color: #8796a0; }
+.chip-open-group { background: #f6f1e6; color: #9a7638; }
+.progress-disclaimer { display: flex; gap: 8px; align-items: start; margin-top: 20px; font-size: 10px; color: #8d9ca5; line-height: 1.6; }
+.progress-disclaimer svg { margin-top: 2px; }
+
+.progress-dialog { max-width: 560px; }
+.progress-dialog .detail-tags { flex-wrap: wrap; align-items: center; }
+.progress-dialog h3 small { font-weight: 400; color: #98a6ae; margin-left: 6px; font-size: 10px; }
+.req-options { display: grid; gap: 8px; }
+.req-option { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.req-or { font-size: 10px; color: #98a6ae; margin-right: 4px; text-transform: uppercase; letter-spacing: .5px; }
+.req-chip { display: inline-flex; gap: 4px; align-items: center; padding: 5px 9px; border-radius: 6px; border: 1px solid #e0e7eb; font-size: 11px; color: #5d7380; background: #fff; }
+.req-ok { background: #e9f6f1; border-color: #bfe0d5; color: #137c70; }
+.unlock-line { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 12px; margin-bottom: 10px; }
+.muted-line { color: #8d9da6; font-size: 11px; }
+.code-link { border: 1px solid #cfe5de; background: #f4faf8; color: var(--accent); border-radius: 5px; padding: 3px 7px; font-size: 11px; font-weight: 600; }
+.code-link:hover { background: #e3f3ee; }
+.member-list { list-style: none; padding: 0; margin: 0 0 12px; }
+.member-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+.member-list label { display: flex; gap: 8px; align-items: center; cursor: pointer; }
+.member-list input { accent-color: var(--accent); }
+.member-list strong { font-weight: 650; color: var(--ink); }
+.progress-dialog .source-link { margin-top: 18px; }
+
+@media (max-width: 1100px) { .header-label { display: none; } }
+@media (max-width: 900px) {
+  .progress-fields .period-field { margin-inline: 22px; }
+  .progress-layout .planner-content { max-height: none; }
+}
+@media (max-width: 640px) {
+  header.app-header { flex-wrap: wrap; height: auto; padding-block: 12px; row-gap: 10px; }
+  .view-switch { order: 3; width: 100%; }
+  .view-switch button { flex: 1; }
+  .period-grid { grid-template-columns: 1fr; }
+}
+@media print { .view-switch, .progress-filters, .done-toggle { display: none !important; } }
