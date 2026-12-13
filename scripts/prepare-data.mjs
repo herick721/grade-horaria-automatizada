@@ -1,6 +1,7 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { pathToFileURL } from 'node:url'
+import { displayName } from './names.mjs'
 
 // CSV com campos citados, vírgulas internas, aspas escapadas e CRLF.
 export function parseCsv(text) {
@@ -33,6 +34,10 @@ const raw = await readFile(new URL('data/raw/turmas_horarios.csv', root), 'utf8'
 const catalogText = await readFile(new URL('data/raw/disciplinas.csv', root), 'utf8')
 const rows = parseCsv(raw)
 const catalog = new Map(parseCsv(catalogText).map((row) => [row.cod_disciplina, row.disciplina]))
+// Nomes revisados das páginas de currículo/ementas têm prioridade: a mesma disciplina aparece igual nas duas abas.
+const requisitos = JSON.parse(await readFile(new URL('data/progress/requisitos.json', root), 'utf8'))
+for (const item of Object.values(requisitos.disciplinas)) item.nome = displayName(item.nome)
+const courseName = (code, fallback) => requisitos.disciplinas[code]?.nome || displayName(catalog.get(code) || fallback)
 const days = ['Segunda', 'Terca', 'Quarta', 'Quinta', 'Sexta', 'Sabado']
 const sections = new Map()
 const minutes = (time) => {
@@ -67,7 +72,7 @@ for (const section of sections.values()) {
   if (!periods.has(section.period)) periods.set(section.period, new Map())
   const courses = periods.get(section.period)
   if (!courses.has(section.courseCode)) courses.set(section.courseCode, {
-    code: section.courseCode, name: catalog.get(section.courseCode) || section.abbreviation,
+    code: section.courseCode, name: courseName(section.courseCode, section.abbreviation),
     abbreviation: section.abbreviation, catalogMatched: catalog.has(section.courseCode), sections: [],
   })
   courses.get(section.courseCode).sections.push({ id: section.id, label: section.label, credits: section.credits, slots })
@@ -92,7 +97,7 @@ await mkdir(new URL('public/data/', root), { recursive: true })
 await writeFile(new URL('public/data/offering.json', root), JSON.stringify(dataset))
 // Aba "Meu Progresso": currículos e requisitos curados em data/progress/ (validados em tests/progress.test.ts).
 const progress = {
-  requisitos: JSON.parse(await readFile(new URL('data/progress/requisitos.json', root), 'utf8')),
+  requisitos,
   curriculos: JSON.parse(await readFile(new URL('data/progress/curriculos.json', root), 'utf8')),
 }
 await writeFile(new URL('public/data/progress.json', root), JSON.stringify(progress))

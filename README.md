@@ -36,8 +36,11 @@ Site: <https://herick721.github.io/grade-horaria-automatizada/>
 - Bloqueios por dia ou de segunda a sexta, horário e nome opcionais; até 60 blocos.
 - Pesos de 0 a 5 para intervalos, dias no campus, início cedo/tarde e fim cedo; cinco perfis e ajustes personalizados.
 - Até oito grades com horários distintos, métricas e pontuação explicada.
-- Grade segunda a sábado, duração proporcional, cores por disciplina e detalhes de todos os encontros ao clicar. Layout responsivo com rolagem na grade/alternativas quando necessário.
+- Grade de segunda a sexta (o sábado aparece só quando há aula ou bloqueio nele), duração proporcional, cores por disciplina e detalhes de todos os encontros ao clicar. Cada alternativa mostra os dias de aula e o que muda em relação à mais alinhada.
+- Mudar bloqueios ou preferências mantém a grade na tela e oferece "Atualizar grades".
 - Configuração salva neste navegador, exportação JSON e estilo de impressão.
+- Tema claro e escuro (segue o sistema, com botão para trocar), fonte Inter embutida no site e layout pensado para celular.
+- Apresentação na primeira visita (reabre pelo botão "?"): como funciona, escolha do curso e o que acontece com os dados. O site não tem cadastro nem rastreamento; tudo fica no `localStorage` do navegador.
 - Explicações de incompatibilidade e aviso quando a busca não é exaustiva.
 
 ### Meu progresso
@@ -62,7 +65,7 @@ node scripts/update-requisitos.mjs --write   # grava
 npm test                                     # valida expressões, créditos e grupos
 ```
 
-Disciplinas que só aparecem em grupos de optativas usam o nome da ementa, que às vezes vem abreviado e sem acento (ex.: "Otimizacao").
+Disciplinas que só aparecem em grupos de optativas usam o nome da ementa, que às vezes vem abreviado. Na geração dos dados (`scripts/names.mjs`), os nomes passam por um ajuste de caixa, preposições, algarismos romanos e acentos frequentes ("Fisica Ii" → "Física II"), e a oferta usa o mesmo nome da aba Meu Progresso quando a disciplina está nos currículos.
 
 ## Dados e interpretação
 
