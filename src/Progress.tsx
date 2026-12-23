@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import type { Dataset } from './types.ts'
 import type { Curriculum, CurriculumItem, Evaluation, ProgressData, ProgressState, RawProgressData, Requirement, Status } from './progress.ts'
 import { buildProgressData, completedCredits, curriculumCodes, dependents, describeDnf, describeRequirement, evaluateCourse, evaluateItem, parseSauText, unlockedBy, withCorequisites } from './progress.ts'
+import { plural } from './format.ts'
 import { Icon } from './ui.tsx'
 import './Progress.css'
 
@@ -180,7 +181,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
     setState({ completed: [...completed, ...others] })
     const met = entries.filter((entry) => entry.prerequisiteMet).map((entry) => entry.code)
     setPicks(Object.fromEntries(met.map((code) => [code, true])))
-    setSauNotice(`${entries.length} disciplinas pendentes lidas; ${completed.length} itens do currículo marcados como cursados.${notInCurriculum ? ` ${notInCurriculum} códigos não estão neste currículo.` : ''}${met.length ? ` ${met.length} com "Cumpriu pré-req" = Sim.` : ''}`)
+    setSauNotice(`${plural(entries.length, 'disciplina pendente lida', 'disciplinas pendentes lidas')}; ${plural(completed.length, 'item do currículo marcado como cursado', 'itens do currículo marcados como cursados')}.${notInCurriculum ? ` ${plural(notInCurriculum, 'código não está', 'códigos não estão')} neste currículo.` : ''}${met.length ? ` ${met.length} com "Cumpriu pré-req" = Sim.` : ''}`)
     setSauText('')
   }
 
@@ -220,7 +221,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
         <div className="progress-summary">
           <p><strong>{credits}</strong> de {curriculum.totalCredits} créditos <span>{Math.round(Math.min(100, credits / curriculum.totalCredits * 100))}%</span></p>
           <div className="progress-bar" role="progressbar" aria-valuemin={0} aria-valuemax={curriculum.totalCredits} aria-valuenow={Math.min(credits, curriculum.totalCredits)} aria-label="Créditos cumpridos"><span style={{ width: `${Math.min(100, credits / curriculum.totalCredits * 100)}%` }} /></div>
-          <div className="progress-counts"><span><b>{counts.done}</b>cursadas</span><span><b>{counts.available}</b>liberadas</span><span><b>{counts.blocked}</b>bloqueadas</span></div>
+          <div className="progress-counts"><span><b>{counts.done}</b>{counts.done === 1 ? 'cursada' : 'cursadas'}</span><span><b>{counts.available}</b>{counts.available === 1 ? 'liberada' : 'liberadas'}</span><span><b>{counts.blocked}</b>{counts.blocked === 1 ? 'bloqueada' : 'bloqueadas'}</span></div>
           {counts.available > 0 && <p className="progress-hint">Liberadas: {releasedMandatory.length} obrigatória{releasedMandatory.length === 1 ? '' : 's'}{counts.groupSlots > 0 && ` + ${counts.groupSlots} vaga${counts.groupSlots === 1 ? '' : 's'} de optativas`}. <a href="#liberadas" className="jump-link">Ver lista</a></p>}
         </div>
       </div>
@@ -277,7 +278,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
                 <span className="release-name">{name(item.code)}</span>
                 {evaluation.status !== 'done' && <span className="card-status">
                   <span className={`status-chip chip-${evaluation.status}`}>{evaluation.status === 'blocked' && <Icon name="lock" size={11} />}{STATUS_LABEL[evaluation.status]}</span>
-                  {evaluation.status === 'blocked' && evaluation.missing.length > 0 && <small>Falta {evaluation.missing.slice(0, 3).map(describeRequirement).join(', ')}{evaluation.missing.length > 3 ? '…' : ''}</small>}
+                  {evaluation.status === 'blocked' && evaluation.missing.length > 0 && <small>{evaluation.missing.length > 1 || evaluation.missing[0].kind === 'credits' ? 'Faltam' : 'Falta'} {evaluation.missing.slice(0, 3).map(describeRequirement).join(', ')}{evaluation.missing.length > 3 ? '…' : ''}</small>}
                   {evaluation.status === 'corequisite' && <small>Junto com {evaluation.together.join(', ')}</small>}
                   {evaluation.members && <small>{evaluation.members.filter((member) => member.evaluation.status === 'available' || member.evaluation.status === 'corequisite').length} de {evaluation.members.length} opções liberadas</small>}
                 </span>}
@@ -294,7 +295,7 @@ export function Progress({ offering, periodId, onPeriod, onSend }: Props) {
       {detail && detailEvaluation && <>
         <span className="eyebrow">{detailCode}{detailItem ? ` · ${detailItem.period ? `${detailItem.period}º PERÍODO` : 'SEM PERÍODO'}` : ''}</span>
         <h2>{name(detailCode)}</h2>
-        <div className="detail-tags"><span className={`status-chip chip-${detailEvaluation.status}`}>{STATUS_LABEL[detailEvaluation.status]}</span>{(detailCourse || detailItem) && <span>{detailItem?.credits ?? detailCourse?.credits} créditos</span>}{offered.has(detailCode) && <span>{offered.get(detailCode)!.sections.length} turmas em {period.label}</span>}</div>
+        <div className="detail-tags"><span className={`status-chip chip-${detailEvaluation.status}`}>{STATUS_LABEL[detailEvaluation.status]}</span>{(detailCourse || detailItem) && <span>{plural(detailItem?.credits ?? detailCourse?.credits ?? 0, 'crédito', 'créditos')}</span>}{offered.has(detailCode) && <span>{plural(offered.get(detailCode)!.sections.length, 'turma', 'turmas')} em {period.label}</span>}</div>
         {detailEvaluation.members ? <>
           <h3>Opções deste grupo</h3>
           <ul className="member-list">{detailEvaluation.members.map((member) => <li key={member.code}>
