@@ -1,4 +1,4 @@
-import { readFile, writeFile, mkdir } from 'node:fs/promises'
+import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises'
 import { createHash } from 'node:crypto'
 import { pathToFileURL } from 'node:url'
 import { displayName } from './names.mjs'
@@ -27,6 +27,11 @@ export function parseCsv(text) {
     return Object.fromEntries(headers.map((header, i) => [header, values[i]]))
   })
 }
+
+const selfOverlap = (slots) => slots.some((slot, i) => slots.slice(i + 1).some((other) => slot.day === other.day && slot.start < other.end && other.start < slot.end))
+const sortCourses = (courses) => [...courses.values()].sort((a, b) => a.code.localeCompare(b.code)).map((course) => ({
+  ...course, sections: course.sections.sort((a, b) => a.label.localeCompare(b.label)),
+}))
 
 export async function prepareData() {
 const root = new URL('../', import.meta.url)
@@ -64,7 +69,7 @@ for (const section of sections.values()) {
   if (!catalog.has(section.courseCode)) missingCatalog.add(section.courseCode)
   const slots = [...section.slots.values()].sort((a, b) => a.day - b.day || a.start - b.start || a.end - b.end)
   logicalSlots += slots.length
-  const overlaps = slots.some((slot, i) => slots.slice(i + 1).some((other) => slot.day === other.day && slot.start < other.end && other.start < slot.end))
+  const overlaps = selfOverlap(slots)
   if (section.invalid || overlaps) {
     excluded.push({ period: section.period, section: section.id, reason: section.invalid ? 'Horário inválido' : 'Blocos da própria turma se sobrepõem' })
     continue
@@ -88,11 +93,28 @@ const dataset = {
   },
   periods: [...periods].sort(([a], [b]) => b.localeCompare(a)).map(([id, courses]) => ({
     id, label: `${id.slice(0, 4)}.${id.slice(4)}`,
-    courses: [...courses.values()].sort((a, b) => a.code.localeCompare(b.code)).map((course) => ({
-      ...course, sections: course.sections.sort((a, b) => a.label.localeCompare(b.label)),
-    })),
+    courses: sortCourses(courses),
   })),
 }
+// Ofertas do microhorário (scripts/update-oferta.mjs): uma por período, com vagas por destino e hora da atualização.
+// Se o período também estiver nos CSVs do case, vale a do microhorário.
+const officialDir = new URL('data/oferta/', root)
+for (const file of (await readdir(officialDir)).filter((name) => name.endsWith('.json'))) {
+  const oferta = JSON.parse(await readFile(new URL(file, officialDir), 'utf8'))
+  const courses = new Map()
+  let conflicting = 0
+  for (const { id, code, label, name, credits, slots, seats } of oferta.sections) {
+    if (selfOverlap(slots)) { conflicting++; continue }
+    if (!courses.has(code)) courses.set(code, { code, name: courseName(code, name), abbreviation: name, catalogMatched: catalog.has(code) || !!requisitos.disciplinas[code], sections: [] })
+    courses.get(code).sections.push({ id, label, credits, slots, seats })
+  }
+  const period = {
+    id: oferta.period, label: `${oferta.period.slice(0, 4)}.${oferta.period.slice(4)}`, updatedAt: oferta.updatedAt,
+    skipped: { withoutSchedule: oferta.withoutSchedule, unread: oferta.unread.length, conflicting }, courses: sortCourses(courses),
+  }
+  dataset.periods = [...dataset.periods.filter((item) => item.id !== period.id), period]
+}
+dataset.periods.sort((a, b) => b.id.localeCompare(a.id))
 await mkdir(new URL('public/data/', root), { recursive: true })
 await writeFile(new URL('public/data/offering.json', root), JSON.stringify(dataset))
 // Aba "Meu Progresso": currículos e requisitos curados em data/progress/ (validados em tests/progress.test.ts).
@@ -102,6 +124,6 @@ const progress = {
 }
 await writeFile(new URL('public/data/progress.json', root), JSON.stringify(progress))
 await writeFile(new URL('data/quality-report.json', root), JSON.stringify(dataset.meta, null, 2) + '\n')
-console.log(JSON.stringify({ rows: rows.length, sections: sections.size, logicalSlots, includedSlots, excluded, periods: dataset.periods.map((period) => ({ period: period.label, courses: period.courses.length, sections: period.courses.reduce((sum, course) => sum + course.sections.length, 0) })) }, null, 2))
+console.log(JSON.stringify({ rows: rows.length, sections: sections.size, logicalSlots, includedSlots, excluded, periods: dataset.periods.map((period) => ({ period: period.label, updatedAt: period.updatedAt, courses: period.courses.length, sections: period.courses.reduce((sum, course) => sum + course.sections.length, 0) })) }, null, 2))
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await prepareData()

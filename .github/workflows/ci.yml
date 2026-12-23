@@ -24,6 +24,11 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      # Só confere se o microhorário ainda responde no formato esperado; não bloqueia o PR.
+      - name: Conferir microhorário
+        if: github.event_name == 'pull_request'
+        run: node scripts/update-oferta.mjs
+        continue-on-error: true
       - run: npm run lint
       - run: npm test
       - run: npm run build

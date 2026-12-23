@@ -31,7 +31,7 @@ Site: <https://herick721.github.io/grade-horaria-automatizada/>
 
 ## Funcionalidades
 
-- Ofertas 2025.2 e 2026.1; busca por nome ou código, sem distinção de acentos/caixa.
+- Oferta atual (2027.1) direto do microhorário da PUC-Rio, com vagas por destino e hora da última atualização, além das históricas 2025.2 e 2026.1; busca por nome ou código, sem distinção de acentos/caixa.
 - Até 12 disciplinas, uma turma completa de cada; turma específica pode ser fixada.
 - Bloqueios por dia ou de segunda a sexta, horário e nome opcionais; até 60 blocos.
 - Pesos de 0 a 5 para intervalos, dias no campus, início cedo/tarde e fim cedo; cinco perfis e ajustes personalizados.
@@ -69,7 +69,22 @@ Disciplinas que só aparecem em grupos de optativas usam o nome da ementa, que �
 
 ## Dados e interpretação
 
-Usamos **somente** os CSVs do [repositório oficial do Impact Lab](https://github.com/igor-peres/impact-lab-sieng2026). Cópias intactas e README da fonte ficam em `data/raw/`; hashes SHA-256 e exclusões em [quality-report.json](data/quality-report.json). Recorte extraído em 17/08/2026: **não é a oferta atual de matrícula**.
+### Oferta atual: microhorário
+
+`scripts/update-oferta.mjs` abre a consulta pública do [microhorário](https://www.puc-rio.br/microhorario), busca toda a graduação e usa o botão "Baixar" em CSV (três requisições, sem login). O resultado vai para `data/oferta/<periodo>.json`, uma turma por linha, sem nome de professor.
+
+```bash
+node scripts/update-oferta.mjs           # mostra o que mudaria
+node scripts/update-oferta.mjs --write   # grava
+```
+
+O workflow de Pages roda esse script de hora em hora, das 7h às 23h, e publica o site com a oferta nova, sem criar commits. Quando a PUC abrir outro período, ele aparece sozinho e vira o padrão. Planilha incompleta ou com formato diferente é recusada, e o site continua com a última versão publicada. `data/oferta/` guarda uma cópia usada no desenvolvimento e como reserva; vale regravá-la de vez em quando. O GitHub desativa agendamentos após 60 dias sem commits no repositório: se isso acontecer, reative em **Actions → Deploy no GitHub Pages**.
+
+As vagas são o **total oferecido** por destino, não quantas ainda estão livres. Turmas sem horário fixo ficam de fora. O `robots.txt` do microhorário pede que robôs não acessem o site; por isso a consulta é uma só por hora. Se a PUC pedir para parar, remova o `schedule` de `.github/workflows/pages.yml`.
+
+### Ofertas históricas: Impact Lab
+
+Usamos os CSVs do [repositório oficial do Impact Lab](https://github.com/igor-peres/impact-lab-sieng2026). Cópias intactas e README da fonte ficam em `data/raw/`; hashes SHA-256 e exclusões em [quality-report.json](data/quality-report.json). Recorte extraído em 17/08/2026: **não é a oferta atual de matrícula**.
 
 | Tratamento | Resultado |
 | --- | ---: |
@@ -111,7 +126,9 @@ Limite: **1.000.000 nós ou aproximadamente 3,5 segundos**, com checagem periód
 ```text
 data/raw/                 CSVs oficiais preservados
 data/quality-report.json  Auditoria da normalização
-scripts/prepare-data.mjs   CSV → public/data/offering.json
+data/oferta/               Oferta do microhorário (cópia de reserva)
+scripts/update-oferta.mjs  Microhorário → data/oferta/
+scripts/prepare-data.mjs   CSV e data/oferta/ → public/data/offering.json
 src/solver.ts              Restrições, métricas e busca
 src/solver.worker.ts       Execução em segundo plano
 src/ui.tsx                 Calendário e ícones
@@ -122,12 +139,13 @@ data/progress/             Currículos e requisitos (PUC-Rio)
 scripts/update-requisitos.mjs  Atualiza requisitos a partir das ementas
 tests/solver.test.ts       Testes de dados e motor
 tests/progress.test.ts     Testes de requisitos e dados curriculares
+tests/oferta.test.ts       Testes da leitura do microhorário
 docs/                     Documentação editável
 ```
 
 ## Limites e privacidade
 
-Não efetiva matrícula nem verifica vagas. A aba Meu Progresso usa pré-requisitos copiados das ementas, mas não conhece equivalências, quebras de pré-requisito, nivelamentos reais nem o histórico oficial: confira no SAU. Não importa oferta externa nem integra Micro-Horário. Sem login, chamadas a modelos de IA, analytics ou envio de preferências a servidor: baixa a oferta e calcula localmente. Armazenamento local pode ser limpo/desativado pelo navegador; a aplicação funciona sem ele.
+Não efetiva matrícula nem verifica vagas livres. A aba Meu Progresso usa pré-requisitos copiados das ementas, mas não conhece equivalências, quebras de pré-requisito, nivelamentos reais nem o histórico oficial: confira no SAU. Sem login, chamadas a modelos de IA, analytics ou envio de preferências a servidor: baixa a oferta e calcula localmente. Armazenamento local pode ser limpo/desativado pelo navegador; a aplicação funciona sem ele.
 
 ## Documentação e entrega
 

@@ -16,3 +16,13 @@ export function sectionTimes(section: Section): string {
 export function gradeDays(grade: Grade): Set<number> {
   return new Set(grade.sections.flatMap((section) => section.slots.map((slot) => slot.day)))
 }
+
+/** Total de vagas oferecidas na turma, somando os destinos. */
+export function seatTotal(section: Section): number | null {
+  return section.seats ? section.seats.reduce((sum, [, seats]) => sum + seats, 0) : null
+}
+/** "2026-12-23T11:00" → "23/12 às 11:00", sem converter fuso (a PUC informa o horário de Brasília). */
+export function stamp(value: string): string {
+  const [date, clock] = value.split('T'), [, month, day] = date.split('-')
+  return `${day}/${month} às ${clock}`
+}

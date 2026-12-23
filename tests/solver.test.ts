@@ -91,12 +91,12 @@ test('busca por nome e código ignora acentos, caixa e exige todos os termos', (
 })
 
 const dataset: Dataset = JSON.parse(readFileSync(new URL('../public/data/offering.json', import.meta.url), 'utf8'))
-test('base real: integridade da normalização em ambos os períodos', () => {
+test('base real: integridade da normalização nos dois períodos do case', () => {
   assert.equal(dataset.meta.rawRows, 74381); assert.equal(dataset.meta.rawSections, 4947)
   assert.equal(dataset.meta.logicalSlots, 7952); assert.equal(dataset.meta.excluded.length, 4)
   assert.equal(dataset.meta.missingCatalogCodes, 927)
   let sectionCount = 0, slots = 0
-  for (const period of dataset.periods) {
+  for (const period of dataset.periods.filter((item) => !item.updatedAt)) {
     assert.equal(new Set(period.courses.map((item) => item.code)).size, period.courses.length)
     for (const item of period.courses) for (const group of item.sections) {
       assert.equal(validSection(group), true, `${period.id}/${group.id}`)

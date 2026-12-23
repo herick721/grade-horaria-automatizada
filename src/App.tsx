@@ -6,10 +6,11 @@ import { Calendar, Icon, WeekStrip } from './ui.tsx'
 import { Progress } from './Progress.tsx'
 import { Welcome } from './Welcome.tsx'
 import { useTheme, welcomeSeen } from './theme.ts'
-import { COLORS, DAYS, SHORT_DAYS, duration, gradeDays, sectionTimes, time } from './format.ts'
+import { COLORS, DAYS, SHORT_DAYS, duration, gradeDays, seatTotal, sectionTimes, stamp, time } from './format.ts'
 import './App.css'
 
-interface Config { period: string; selected: string[]; locks: Record<string, string>; blocks: Block[]; preferences: Preferences }
+// latest: oferta mais nova que a pessoa já viu; quando sai uma mais nova, o app passa para ela.
+interface Config { period: string; latest?: string; selected: string[]; locks: Record<string, string>; blocks: Block[]; preferences: Preferences }
 const STORAGE_KEY = 'gradelia.config.v1'
 const PRESETS: { id: string; label: string; description: string; preferences: Preferences }[] = [
   { id: 'compact', label: 'Menos intervalos', description: 'Prioriza aulas em sequência e menos dias no campus.', preferences: { gaps: 5, days: 2, start: 0, finish: 0, startMode: 'neutral' } },
@@ -18,7 +19,7 @@ const PRESETS: { id: string; label: string; description: string; preferences: Pr
   { id: 'finish', label: 'Terminar cedo', description: 'Prioriza sair mais cedo, em média, nos dias de aula.', preferences: { gaps: 2, days: 1, start: 0, finish: 5, startMode: 'neutral' } },
   { id: 'days', label: 'Menos dias', description: 'Prioriza concentrar as aulas em menos dias da semana.', preferences: { gaps: 2, days: 5, start: 0, finish: 0, startMode: 'neutral' } },
 ]
-const DEFAULT_CONFIG: Config = { period: '20261', selected: [], locks: {}, blocks: [], preferences: PRESETS[0].preferences }
+const DEFAULT_CONFIG: Config = { period: '', selected: [], locks: {}, blocks: [], preferences: PRESETS[0].preferences }
 function restoreConfig(): Config {
   try {
     const value = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null')
@@ -26,13 +27,14 @@ function restoreConfig(): Config {
     const prefs = value.preferences
     if (!prefs || !['early', 'late', 'neutral'].includes(prefs.startMode) || !['gaps', 'days', 'start', 'finish'].every((key) => Number.isFinite(prefs[key]) && prefs[key] >= 0 && prefs[key] <= 5)) return DEFAULT_CONFIG
     return {
-      period: value.period, selected: [...new Set<string>(value.selected.filter((item: unknown) => typeof item === 'string'))].slice(0, 12),
+      period: value.period, latest: typeof value.latest === 'string' ? value.latest : undefined, selected: [...new Set<string>(value.selected.filter((item: unknown) => typeof item === 'string'))].slice(0, 12),
       locks: value.locks && typeof value.locks === 'object' ? Object.fromEntries(Object.entries(value.locks).filter(([, item]) => typeof item === 'string')) as Record<string, string> : {},
       blocks: value.blocks.filter((block: Block) => block && typeof block.id === 'string' && typeof block.label === 'string' && Number.isInteger(block.day) && block.day >= 0 && block.day <= 5 && Number.isFinite(block.start) && Number.isFinite(block.end) && block.start >= 0 && block.end <= 1440 && block.start < block.end).slice(0, 60),
       preferences: prefs,
     }
   } catch { return DEFAULT_CONFIG }
 }
+const MICROHORARIO = 'https://www.puc-rio.br/microhorario'
 function presetFor(prefs: Preferences) { return PRESETS.find((preset) => JSON.stringify(preset.preferences) === JSON.stringify(prefs)) }
 
 function App() {
@@ -65,10 +67,12 @@ function App() {
         if (!data.periods?.length) throw new Error('Base sem períodos')
         setDataset(data)
         setConfig((previous) => {
-          const period = data.periods.find((item) => item.id === previous.period) ?? data.periods[0]
+          const latest = data.periods[0]
+          const isNew = previous.latest !== latest.id
+          const period = (!isNew && data.periods.find((item) => item.id === previous.period)) || latest
           const selected = previous.selected.filter((code) => period.courses.some((course) => course.code === code))
-          const locks = Object.fromEntries(Object.entries(previous.locks).filter(([code, id]) => selected.includes(code) && period.courses.some((course) => course.code === code && course.sections.some((section) => section.id === id))))
-          return { ...previous, period: period.id, selected, locks }
+          const locks = Object.fromEntries(Object.entries(period.id === previous.period ? previous.locks : {}).filter(([code, id]) => selected.includes(code) && period.courses.some((course) => course.code === code && course.sections.some((section) => section.id === id))))
+          return { ...previous, period: period.id, latest: latest.id, selected, locks }
         })
       }).catch((error: Error) => { if (error.name !== 'AbortError') setDataError(true) })
     return () => controller.abort()
@@ -140,9 +144,9 @@ function App() {
   }
   function example() {
     if (!dataset) return
-    const examplePeriod = dataset.periods.find((item) => item.id === '20261')!
+    const examplePeriod = period ?? dataset.periods[0]
     const selected = ['MAT4162', 'INF1383', 'FIS4002', 'CRE1227'].filter((code) => examplePeriod.courses.some((course) => course.code === code))
-    const next = { ...DEFAULT_CONFIG, selected }
+    const next = { ...DEFAULT_CONFIG, period: examplePeriod.id, latest: config.latest, selected }
     update(next); setTab('courses'); run(next)
   }
   // Recebe as disciplinas liberadas da aba Meu Progresso e já monta as grades.
@@ -155,7 +159,7 @@ function App() {
   }
   function saveGrade() {
     if (!grade) return
-    const file = JSON.stringify({ application: 'GradeLIA', period: period?.label, source: dataset?.meta.sourceUrl, sourceDate: dataset?.meta.sourceDate, optimalSearchComplete: result?.complete, preferences: config.preferences, blocks: config.blocks, metrics: grade.metrics, courses: grade.sections.map((section) => ({ code: courses.find((course) => course.sections.some((item) => item.id === section.id))?.code, ...section })) }, null, 2)
+    const file = JSON.stringify({ application: 'GradeLIA', period: period?.label, source: period?.updatedAt ? MICROHORARIO : dataset?.meta.sourceUrl, sourceDate: period?.updatedAt ?? dataset?.meta.sourceDate, optimalSearchComplete: result?.complete, preferences: config.preferences, blocks: config.blocks, metrics: grade.metrics, courses: grade.sections.map((section) => ({ code: courses.find((course) => course.sections.some((item) => item.id === section.id))?.code, ...section })) }, null, 2)
     const url = URL.createObjectURL(new Blob([file], { type: 'application/json' }))
     const link = document.createElement('a'); link.href = url; link.download = `grade-${period?.label}.json`; link.click(); URL.revokeObjectURL(url)
   }
@@ -196,7 +200,7 @@ function App() {
     {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={(id) => update({ ...config, period: id, selected: [], locks: {} })} onSend={sendFromProgress} /> : <main className="app-layout">
       <div className="page-title">
         <div><h1>{grade ? 'Encontramos seu encaixe' : 'Monte sua grade sem choques'}</h1><p>{grade ? 'Uma turma por disciplina, com todos os encontros no calendário. Clique numa aula para ver os detalhes.' : 'Escolha as disciplinas, bloqueie seus compromissos e compare as grades possíveis.'}</p></div>
-        <span className="period-badge"><Icon name="calendar" size={15} />Oferta {period.label}</span>
+        <span className="period-badge"><Icon name="calendar" size={15} />Oferta {period.label} · {period.updatedAt ? `atualizada em ${stamp(period.updatedAt)}` : 'histórica'}</span>
       </div>
       <aside className="planner">
         <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => { update({ ...config, period: event.target.value, selected: [], locks: {} }); setQuery('') }}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
@@ -213,7 +217,7 @@ function App() {
             {!courses.length ? <div className="selection-empty"><Icon name="plus" size={24} /><p>Adicione sua primeira disciplina</p><small>Busque por nome ou código, como INF1383.</small></div> : <div className="selected-list">{courses.map((course, index) => <article className="selected-course" key={course.code}>
               <div className="course-heading"><span className={`course-dot color-${COLORS[index % COLORS.length]}`} /><strong>{course.code}</strong><span className="credits-tag">{course.sections[0].credits} créd.</span><button className="icon-button remove-course" aria-label={`Remover ${course.code}`} onClick={() => removeCourse(course.code)}><Icon name="close" size={16} /></button></div>
               <p>{course.name}</p>
-              <label className="section-selector"><Icon name={config.locks[course.code] ? 'lock' : 'sliders'} size={14} /><select aria-label={`Turma de ${course.code}`} value={config.locks[course.code] || ''} onChange={(event) => update({ ...config, locks: { ...config.locks, [course.code]: event.target.value } })}><option value="">Qualquer turma · {course.sections.length} opções</option>{course.sections.map((section) => <option key={section.id} value={section.id}>{section.label} · {sectionTimes(section)}</option>)}</select></label>
+              <label className="section-selector"><Icon name={config.locks[course.code] ? 'lock' : 'sliders'} size={14} /><select aria-label={`Turma de ${course.code}`} value={config.locks[course.code] || ''} onChange={(event) => update({ ...config, locks: { ...config.locks, [course.code]: event.target.value } })}><option value="">Qualquer turma · {course.sections.length} opções</option>{course.sections.map((section) => <option key={section.id} value={section.id}>{section.label} · {sectionTimes(section)}{seatTotal(section) !== null && ` · ${seatTotal(section)} vagas`}</option>)}</select></label>
             </article>)}</div>}
             <div className="tip"><Icon name="info" size={16} /><p>Uma disciplina inclui todos os encontros da turma. Você também pode fixar uma turma específica.</p></div>
           </>}
@@ -257,17 +261,23 @@ function App() {
         <div className="calendar-card">
           <div className="calendar-toolbar"><h2><Icon name="calendar" />Grade semanal{grade && <span className="calendar-days">{days.size} dias de aula</span>}</h2><div>{grade ? <><button className="text-button" onClick={() => window.print()} title="Imprimir"><Icon name="print" size={16} /><span className="tool-label">Imprimir</span></button><button className="text-button" onClick={saveGrade} title="Salvar grade (JSON)"><Icon name="download" size={16} /><span className="tool-label">Salvar grade</span></button></> : <span className="calendar-hint">Cada bloco é um encontro</span>}</div></div>
           <div className="calendar-container"><Calendar grade={grade} courses={courses} blocks={config.blocks} onSection={(section, course) => setDetails({ section, course })} />
-            {!grade && !busy && !result && !config.blocks.length && <div className="calendar-empty"><div className="empty-calendar-icon"><Icon name="calendar" size={28} /></div><h3>Sua próxima semana começa aqui</h3><p>Adicione disciplinas e bloqueios para encontrar uma grade que faça sentido para você.</p><button className="secondary" onClick={example}>Experimentar um exemplo <Icon name="arrow" size={16} /></button><small>4 disciplinas reais da oferta 2026.1</small></div>}
+            {!grade && !busy && !result && !config.blocks.length && <div className="calendar-empty"><div className="empty-calendar-icon"><Icon name="calendar" size={28} /></div><h3>Sua próxima semana começa aqui</h3><p>Adicione disciplinas e bloqueios para encontrar uma grade que faça sentido para você.</p><button className="secondary" onClick={example}>Experimentar um exemplo <Icon name="arrow" size={16} /></button><small>Disciplinas reais da oferta {period.label}</small></div>}
             {busy && <div className="calendar-busy"><div className="spinner" /><strong>Encontrando os melhores encaixes</strong><span>Testando turmas e respeitando seus bloqueios…</span></div>}
           </div>
           <div className="calendar-footer"><div className="legend"><span className="legend-class" /> Aula<span className="legend-block" /> Horário bloqueado</div><span>{grade ? 'Clique em uma aula para ver os detalhes' : 'Sua grade aparecerá aqui'}{(days.has(5) || config.blocks.some((block) => block.day === 5)) && <span className="mobile-scroll-note"> · Deslize para ver o sábado</span>}</span></div>
         </div>
-        <footer className="workspace-footer"><span>Feito para o LIA Impact Lab · PUC-Rio</span><button className="text-button" onClick={() => setSourceOpen(true)}>Oferta histórica, sem integração de matrícula <Icon name="info" size={14} /></button></footer>
+        <footer className="workspace-footer"><span>Feito para o LIA Impact Lab · PUC-Rio</span><button className="text-button" onClick={() => setSourceOpen(true)}>{period.updatedAt ? 'Dados do microhorário, sem integração de matrícula' : 'Oferta histórica, sem integração de matrícula'} <Icon name="info" size={14} /></button></footer>
       </section>
     </main>}
     <dialog ref={dialog} className="detail-dialog" aria-label={details ? `Detalhes de ${details.course.code}` : 'Sobre os dados'} onCancel={closeDialog} onClick={(event) => { if (event.target === dialog.current) closeDialog() }}><button className="icon-button dialog-close" aria-label="Fechar" onClick={closeDialog}><Icon name="close" /></button>
-      {details && <><span className="eyebrow">{details.course.code} · Oferta {period.label}</span><h2>{details.course.name}</h2><div className="detail-tags"><span>Turma {details.section.label}</span><span>{details.section.credits} créditos</span></div><h3>Todos os encontros desta turma</h3><ul className="meeting-list">{details.section.slots.map((slot) => <li key={`${slot.day}/${slot.start}`}><span>{DAYS[slot.day]}</span><strong>{time(slot.start)}–{time(slot.end)}</strong></li>)}</ul><p className="small-muted">A escolha da turma inclui todos esses encontros. Nomes de professores e salas não são exibidos porque a base do case usa identificadores anônimos.</p>{!details.course.catalogMatched && <p className="small-muted">Nome abreviado da oferta: esta disciplina não está no catálogo complementar.</p>}</>}
-      {sourceOpen && <><span className="eyebrow">Dados e limites</span><h2>Uma oferta real.<br />Um recorte transparente.</h2><p>Usamos somente os CSVs oficiais do Case 3 do LIA Impact Lab, com ofertas de 2025.2 e 2026.1. Estes dados foram extraídos em 17/08/2026 e não representam a matrícula atual.</p><div className="source-stats"><div><strong>{dataset.meta.rawRows.toLocaleString('pt-BR')}</strong><span>linhas de origem</span></div><div><strong>{dataset.meta.logicalSlots.toLocaleString('pt-BR')}</strong><span>blocos distintos</span></div></div><p>Linhas repetidas de horário foram agrupadas. {dataset.meta.excluded.length} turmas com encontros internos sobrepostos foram excluídas da busca. O período escolhido contém {period.courses.length.toLocaleString('pt-BR')} disciplinas com turmas utilizáveis.</p><p>Não verificamos pré-requisitos, histórico do aluno, disponibilidade de vagas ou elegibilidade para matrícula. A turma é escolhida sempre por inteiro.</p><a className="source-link" href={dataset.meta.sourceUrl} target="_blank" rel="noreferrer">Ver repositório oficial dos dados <Icon name="arrow" size={16} /></a></>}
+      {details && <><span className="eyebrow">{details.course.code} · Oferta {period.label}</span><h2>{details.course.name}</h2><div className="detail-tags"><span>Turma {details.section.label}</span><span>{details.section.credits} créditos</span></div><h3>Todos os encontros desta turma</h3><ul className="meeting-list">{details.section.slots.map((slot) => <li key={`${slot.day}/${slot.start}`}><span>{DAYS[slot.day]}</span><strong>{time(slot.start)}–{time(slot.end)}</strong></li>)}</ul>{details.section.seats && <><h3>Vagas oferecidas por destino</h3><ul className="meeting-list">{details.section.seats.map(([target, seats]) => <li key={target}><span>{target === 'QQC' ? 'QQC · qualquer curso' : target === 'CCI' ? 'CCI · intercâmbio' : target || 'Sem bloqueio'}</span><strong>{seats}</strong></li>)}</ul><p className="small-muted">Total oferecido pela PUC, não quantas ainda estão livres. Na matrícula, cada vaga só vale para o curso ou habilitação de destino.</p></>}<p className="small-muted">A escolha da turma inclui todos esses encontros. {period.updatedAt ? <>Professor e sala: veja no <a href={MICROHORARIO} target="_blank" rel="noreferrer">microhorário</a>.</> : 'Nomes de professores e salas não são exibidos porque a base do case usa identificadores anônimos.'}</p>{!details.course.catalogMatched && <p className="small-muted">Nome abreviado da oferta: esta disciplina não está no catálogo complementar.</p>}</>}
+      {sourceOpen && <><span className="eyebrow">Dados e limites</span><h2>Uma oferta real.<br />Um recorte transparente.</h2>
+        {period.updatedAt && period.skipped ? <><p>A oferta {period.label} vem do microhorário da PUC-Rio, consultado automaticamente várias vezes ao dia. Última atualização informada pela PUC: <strong>{stamp(period.updatedAt)}</strong>. Os horários podem mudar: confira no microhorário antes da matrícula.</p>
+          <div className="source-stats"><div><strong>{period.courses.length.toLocaleString('pt-BR')}</strong><span>disciplinas</span></div><div><strong>{period.courses.reduce((sum, course) => sum + course.sections.length, 0).toLocaleString('pt-BR')}</strong><span>turmas com horário</span></div></div>
+          <p>Ficam de fora da busca {period.skipped.withoutSchedule.toLocaleString('pt-BR')} turmas sem horário fixo (estágio, orientação, TCC){period.skipped.conflicting + period.skipped.unread > 0 && ` e ${period.skipped.conflicting + period.skipped.unread} com horário inconsistente`}. As vagas são o total oferecido por destino, não quantas ainda estão livres.</p></>
+          : <><p>A oferta {period.label} vem dos CSVs oficiais do Case 3 do LIA Impact Lab, extraídos em 17/08/2026. É histórica e não representa a matrícula atual.</p><div className="source-stats"><div><strong>{dataset.meta.rawRows.toLocaleString('pt-BR')}</strong><span>linhas de origem</span></div><div><strong>{dataset.meta.logicalSlots.toLocaleString('pt-BR')}</strong><span>blocos distintos</span></div></div><p>Linhas repetidas de horário foram agrupadas. {dataset.meta.excluded.length} turmas com encontros internos sobrepostos foram excluídas da busca. O período escolhido contém {period.courses.length.toLocaleString('pt-BR')} disciplinas com turmas utilizáveis.</p></>}
+        <p>Não verificamos histórico do aluno, vagas livres ou elegibilidade para matrícula. A turma é escolhida sempre por inteiro.</p>
+        <a className="source-link" href={period.updatedAt ? MICROHORARIO : dataset.meta.sourceUrl} target="_blank" rel="noreferrer">{period.updatedAt ? 'Abrir o microhorário' : 'Ver repositório oficial dos dados'} <Icon name="arrow" size={16} /></a></>}
     </dialog>
     <Welcome open={welcomeOpen} onClose={(goTo) => { setWelcomeOpen(false); if (goTo === 'progress') { setView('progress'); window.scrollTo({ top: 0 }) } }} />
   </>
