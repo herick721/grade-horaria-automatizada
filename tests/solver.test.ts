@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { solve, measure, gradeCost, overlaps, normalizeSearch, searchCourses, validSection } from '../src/solver.ts'
+import { solve, measure, gradeCost, overlaps, normalizeSearch, searchCourses, splitOffered, validSection } from '../src/solver.ts'
 import { parseCsv } from '../scripts/prepare-data.mjs'
 import type { Course, Dataset, Preferences, Section, Slot } from '../src/types.ts'
 
@@ -91,6 +91,11 @@ test('busca por nome e código ignora acentos, caixa e exige todos os termos', (
 })
 
 const dataset: Dataset = JSON.parse(readFileSync(new URL('../public/data/offering.json', import.meta.url), 'utf8'))
+test('troca de período mantém, na ordem, só as disciplinas com turma na nova oferta', () => {
+  const offered = [course('A', []), course('C', [])]
+  assert.deepEqual(splitOffered(['C', 'B', 'A'], offered), { kept: ['C', 'A'], dropped: ['B'] })
+  assert.deepEqual(splitOffered([], offered), { kept: [], dropped: [] })
+})
 test('base real: integridade da normalização nos dois períodos do case', () => {
   assert.equal(dataset.meta.rawRows, 74381); assert.equal(dataset.meta.rawSections, 4947)
   assert.equal(dataset.meta.logicalSlots, 7952); assert.equal(dataset.meta.excluded.length, 4)

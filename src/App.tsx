@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import type { FormEvent, KeyboardEvent } from 'react'
 import type { Block, Course, Dataset, Preferences, Section, SolveResult } from './types.ts'
-import { searchCourses } from './solver.ts'
+import { searchCourses, splitOffered } from './solver.ts'
 import { Calendar, Icon, WeekStrip } from './ui.tsx'
 import { Progress } from './Progress.tsx'
 import { Welcome } from './Welcome.tsx'
@@ -51,6 +51,7 @@ function App() {
   const [active, setActive] = useState(0)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
+  const [periodNote, setPeriodNote] = useState('')
   const [details, setDetails] = useState<{ section: Section; course: Course } | null>(null)
   const [sourceOpen, setSourceOpen] = useState(false)
   const [blockDay, setBlockDay] = useState('weekdays')
@@ -73,7 +74,7 @@ function App() {
           const latest = data.periods[0]
           const isNew = previous.latest !== latest.id
           const period = (!isNew && data.periods.find((item) => item.id === previous.period)) || latest
-          const selected = previous.selected.filter((code) => period.courses.some((course) => course.code === code))
+          const selected = splitOffered(previous.selected, period.courses).kept
           const locks = Object.fromEntries(Object.entries(period.id === previous.period ? previous.locks : {}).filter(([code, id]) => selected.includes(code) && period.courses.some((course) => course.code === code && course.sections.some((section) => section.id === id))))
           return { ...previous, period: period.id, latest: latest.id, selected, locks }
         })
@@ -105,9 +106,21 @@ function App() {
   // keep: bloqueios e preferências não mudam as disciplinas, então a grade anterior continua na tela até gerar de novo.
   function update(next: Config, keep = false) {
     worker.current?.terminate(); worker.current = null
-    setBusy(false); setNotice(''); setConfig(next)
+    setBusy(false); setNotice(''); setPeriodNote(''); setConfig(next)
     if (keep && result?.grades.length) setStale(true)
     else { setResult(null); setActive(0); setStale(false) }
+  }
+  // As disciplinas que também existem no novo período continuam; as turmas fixadas não, porque os horários são outros.
+  function changePeriod(id: string) {
+    const next = dataset?.periods.find((item) => item.id === id)
+    if (!next || id === config.period) return
+    const { kept, dropped } = splitOffered(config.selected, next.courses)
+    const unlocked = kept.some((code) => config.locks[code])
+    update({ ...config, period: id, selected: kept, locks: {} }); search('')
+    setPeriodNote([
+      dropped.length ? `Sem turma em ${next.label}, ${dropped.length === 1 ? 'saiu' : 'saíram'} da lista: ${dropped.join(', ')}.` : '',
+      unlocked ? 'Escolha de novo as turmas que estavam fixadas.' : '',
+    ].filter(Boolean).join(' '))
   }
   function run(next: Config = config) {
     if (!dataset || !next.selected.length) return
@@ -220,13 +233,14 @@ function App() {
         <button className="text-button source-button" onClick={() => setSourceOpen(true)}><Icon name="info" /><span>Sobre os dados</span></button>
       </div>
     </header>
-    {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={(id) => update({ ...config, period: id, selected: [], locks: {} })} onSend={sendFromProgress} /> : <main className="app-layout">
+    {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={changePeriod} onSend={sendFromProgress} /> : <main className="app-layout">
       <div className="page-title">
         <div><h1>{grade ? 'Encontramos seu encaixe' : 'Monte sua grade sem choques'}</h1><p>{grade ? 'Uma turma por disciplina, com todos os encontros no calendário. Clique numa aula para ver os detalhes.' : 'Escolha as disciplinas, bloqueie seus compromissos e compare as grades possíveis.'}</p></div>
         <span className="period-badge"><Icon name="calendar" size={15} />Oferta {period.label} · {period.updatedAt ? `atualizada em ${stamp(period.updatedAt)}` : 'histórica'}</span>
       </div>
       <aside className="planner">
-        <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => { update({ ...config, period: event.target.value, selected: [], locks: {} }); search('') }}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
+        <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => changePeriod(event.target.value)}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
+        <div aria-live="polite">{periodNote && <p className="period-note"><Icon name="info" size={16} /><span>{periodNote}</span></p>}</div>
         <div className="planner-tabs" role="tablist" aria-label="Configurar grade">
           <button role="tab" id="tab-courses" aria-selected={tab === 'courses'} aria-controls="planner-panel" onClick={() => setTab('courses')}><Icon name="calendar" size={16} />Disciplinas{config.selected.length > 0 && <span className="tab-count">{config.selected.length}</span>}</button>
           <button role="tab" id="tab-blocks" aria-selected={tab === 'blocks'} aria-controls="planner-panel" onClick={() => setTab('blocks')}><Icon name="lock" size={16} />Bloqueios{config.blocks.length > 0 && <span className="tab-count">{config.blocks.length}</span>}</button>
