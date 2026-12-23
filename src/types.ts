@@ -1,7 +1,11 @@
 export interface Slot { day: number; start: number; end: number }
-export interface Section { id: string; label: string; credits: number; slots: Slot[] }
+export interface Section { id: string; label: string; credits: number; slots: Slot[]; /** Vagas oferecidas por destino, só nas ofertas do microhorário. */ seats?: [string, number][] }
 export interface Course { code: string; name: string; abbreviation: string; catalogMatched: boolean; sections: Section[] }
-export interface Period { id: string; label: string; courses: Course[] }
+export interface Period {
+  id: string; label: string; courses: Course[]
+  /** Ofertas do microhorário: hora da última atualização na PUC (Brasília) e turmas que não entram na busca. */
+  updatedAt?: string; skipped?: { withoutSchedule: number; unread: number; conflicting: number }
+}
 export interface Dataset {
   meta: { sourceDate: string; sourceUrl: string; rawRows: number; rawSections: number; logicalSlots: number; includedSlots: number; missingCatalogCodes: number; excluded: { period: string; section: string; reason: string }[] }
   periods: Period[]

@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Atualiza a oferta pelo microhorário: de hora em hora, das 7h às 23h de Brasília.
+  schedule:
+    - cron: '17 10-23,0-2 * * *'
 
 permissions:
   contents: read
@@ -27,6 +30,11 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      # Sem commit: a oferta nova entra só nesta publicação. Se o microhorário estiver fora do ar, a execução
+      # agendada para aqui e o site continua com a última versão; num push, usa a cópia de data/oferta/.
+      - name: Atualizar oferta pelo microhorário
+        run: node scripts/update-oferta.mjs --write
+        continue-on-error: ${{ github.event_name != 'schedule' }}
       - run: npm run lint
       - run: npm test
       - run: npm run build

@@ -69,7 +69,7 @@ export function Welcome({ open, onClose }: { open: boolean; onClose: (goTo?: 'pr
       <h2 id="welcome-title">Seus dados ficam com você</h2>
       <ul className="welcome-list">
         <li><Icon name="lock" /><span><strong>Sem cadastro e sem rastreamento</strong>O que você marca fica salvo só neste navegador. Nada é enviado para nenhum servidor.</span></li>
-        <li><Icon name="info" /><span><strong>Dados públicos</strong>Oferta do LIA Impact Lab e ementas da PUC-Rio. Confira no SAU antes da matrícula.</span></li>
+        <li><Icon name="info" /><span><strong>Dados públicos</strong>Oferta do microhorário e ementas da PUC-Rio. Confira no SAU antes da matrícula.</span></li>
         <li><Icon name="code" /><span><strong>Código aberto</strong><a href={REPO_URL} target="_blank" rel="noreferrer">Conheça o repositório no GitHub <Icon name="external" size={13} /></a></span></li>
       </ul>
     </>,
