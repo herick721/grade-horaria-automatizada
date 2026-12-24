@@ -12,6 +12,11 @@ export function sectionTimes(section: Section): string {
   return section.slots.map((slot) => `${SHORT_DAYS[slot.day]} ${time(slot.start)}–${time(slot.end)}`).join(' · ')
 }
 
+/** Número com o substantivo no singular ou no plural: "1 opção", "1.332 opções". */
+export function plural(count: number, one: string, many: string): string {
+  return `${count.toLocaleString('pt-BR')} ${count === 1 ? one : many}`
+}
+
 /** Dias da semana com aula em uma grade (0 = segunda … 5 = sábado). */
 export function gradeDays(grade: Grade): Set<number> {
   return new Set(grade.sections.flatMap((section) => section.slots.map((slot) => slot.day)))

@@ -1,17 +1,19 @@
 import { useEffect, useRef, useState } from 'react'
-import type { FormEvent } from 'react'
+import type { FormEvent, KeyboardEvent } from 'react'
 import type { Block, Course, Dataset, Preferences, Section, SolveResult } from './types.ts'
-import { searchCourses } from './solver.ts'
+import { searchCourses, splitOffered } from './solver.ts'
 import { Calendar, Icon, WeekStrip } from './ui.tsx'
 import { Progress } from './Progress.tsx'
 import { Welcome } from './Welcome.tsx'
 import { useTheme, welcomeSeen } from './theme.ts'
-import { COLORS, DAYS, SHORT_DAYS, duration, gradeDays, seatTotal, sectionTimes, stamp, time } from './format.ts'
+import { COLORS, DAYS, SHORT_DAYS, duration, gradeDays, plural, seatTotal, sectionTimes, stamp, time } from './format.ts'
 import './App.css'
 
 // latest: oferta mais nova que a pessoa já viu; quando sai uma mais nova, o app passa para ela.
 interface Config { period: string; latest?: string; selected: string[]; locks: Record<string, string>; blocks: Block[]; preferences: Preferences }
 const STORAGE_KEY = 'gradelia.config.v1'
+const MAX_COURSES = 12
+const MAX_RESULTS = 12
 const PRESETS: { id: string; label: string; description: string; preferences: Preferences }[] = [
   { id: 'compact', label: 'Menos intervalos', description: 'Prioriza aulas em sequência e menos dias no campus.', preferences: { gaps: 5, days: 2, start: 0, finish: 0, startMode: 'neutral' } },
   { id: 'early', label: 'Começar cedo', description: 'Prioriza a primeira aula mais cedo, em média, nos dias de aula.', preferences: { gaps: 2, days: 1, start: 5, finish: 0, startMode: 'early' } },
@@ -27,7 +29,7 @@ function restoreConfig(): Config {
     const prefs = value.preferences
     if (!prefs || !['early', 'late', 'neutral'].includes(prefs.startMode) || !['gaps', 'days', 'start', 'finish'].every((key) => Number.isFinite(prefs[key]) && prefs[key] >= 0 && prefs[key] <= 5)) return DEFAULT_CONFIG
     return {
-      period: value.period, latest: typeof value.latest === 'string' ? value.latest : undefined, selected: [...new Set<string>(value.selected.filter((item: unknown) => typeof item === 'string'))].slice(0, 12),
+      period: value.period, latest: typeof value.latest === 'string' ? value.latest : undefined, selected: [...new Set<string>(value.selected.filter((item: unknown) => typeof item === 'string'))].slice(0, MAX_COURSES),
       locks: value.locks && typeof value.locks === 'object' ? Object.fromEntries(Object.entries(value.locks).filter(([, item]) => typeof item === 'string')) as Record<string, string> : {},
       blocks: value.blocks.filter((block: Block) => block && typeof block.id === 'string' && typeof block.label === 'string' && Number.isInteger(block.day) && block.day >= 0 && block.day <= 5 && Number.isFinite(block.start) && Number.isFinite(block.end) && block.start >= 0 && block.end <= 1440 && block.start < block.end).slice(0, 60),
       preferences: prefs,
@@ -44,10 +46,12 @@ function App() {
   const [view, setView] = useState<'planner' | 'progress'>(() => location.hash === '#progresso' ? 'progress' : 'planner')
   const [tab, setTab] = useState<'courses' | 'blocks' | 'preferences'>('courses')
   const [query, setQuery] = useState('')
+  const [highlighted, setHighlighted] = useState(0)
   const [result, setResult] = useState<SolveResult | null>(null)
   const [active, setActive] = useState(0)
   const [busy, setBusy] = useState(false)
   const [notice, setNotice] = useState('')
+  const [periodNote, setPeriodNote] = useState('')
   const [details, setDetails] = useState<{ section: Section; course: Course } | null>(null)
   const [sourceOpen, setSourceOpen] = useState(false)
   const [blockDay, setBlockDay] = useState('weekdays')
@@ -70,7 +74,7 @@ function App() {
           const latest = data.periods[0]
           const isNew = previous.latest !== latest.id
           const period = (!isNew && data.periods.find((item) => item.id === previous.period)) || latest
-          const selected = previous.selected.filter((code) => period.courses.some((course) => course.code === code))
+          const selected = splitOffered(previous.selected, period.courses).kept
           const locks = Object.fromEntries(Object.entries(period.id === previous.period ? previous.locks : {}).filter(([code, id]) => selected.includes(code) && period.courses.some((course) => course.code === code && course.sections.some((section) => section.id === id))))
           return { ...previous, period: period.id, latest: latest.id, selected, locks }
         })
@@ -88,15 +92,35 @@ function App() {
   const period = dataset?.periods.find((item) => item.id === config.period)
   const courses = config.selected.map((code) => period?.courses.find((course) => course.code === code)).filter((course): course is Course => !!course)
   const grade = result?.grades[active]
-  const matches = period && query.trim() ? searchCourses(period.courses, query).filter((course) => !config.selected.includes(course.code)) : []
+  const found = period && query.trim() ? searchCourses(period.courses, query) : []
+  const matches = found.filter((course) => !config.selected.includes(course.code))
+  const full = config.selected.length >= MAX_COURSES
+  const shown = full ? [] : matches.slice(0, MAX_RESULTS)
+  const searchCaption = full ? `Limite de ${MAX_COURSES} disciplinas atingido. Remova uma para adicionar outra.`
+    : matches.length ? plural(matches.length, 'disciplina encontrada', 'disciplinas encontradas')
+    : found.length === 1 ? `${found[0].code} já está nas suas disciplinas`
+    : found.length ? 'Todas as disciplinas com esse termo já estão na sua lista'
+    : 'Nenhuma disciplina disponível com esse termo'
   const preset = presetFor(config.preferences)
 
   // keep: bloqueios e preferências não mudam as disciplinas, então a grade anterior continua na tela até gerar de novo.
   function update(next: Config, keep = false) {
     worker.current?.terminate(); worker.current = null
-    setBusy(false); setNotice(''); setConfig(next)
+    setBusy(false); setNotice(''); setPeriodNote(''); setConfig(next)
     if (keep && result?.grades.length) setStale(true)
     else { setResult(null); setActive(0); setStale(false) }
+  }
+  // As disciplinas que também existem no novo período continuam; as turmas fixadas não, porque os horários são outros.
+  function changePeriod(id: string) {
+    const next = dataset?.periods.find((item) => item.id === id)
+    if (!next || id === config.period) return
+    const { kept, dropped } = splitOffered(config.selected, next.courses)
+    const unlocked = kept.some((code) => config.locks[code])
+    update({ ...config, period: id, selected: kept, locks: {} }); search('')
+    setPeriodNote([
+      dropped.length ? `Sem turma em ${next.label}, ${dropped.length === 1 ? 'saiu' : 'saíram'} da lista: ${dropped.join(', ')}.` : '',
+      unlocked ? 'Escolha de novo as turmas que estavam fixadas.' : '',
+    ].filter(Boolean).join(' '))
   }
   function run(next: Config = config) {
     if (!dataset || !next.selected.length) return
@@ -120,8 +144,20 @@ function App() {
     instance.postMessage({ courses: selectedCourses, blocks: next.blocks, locks: next.locks, preferences: next.preferences })
   }
   function addCourse(course: Course) {
-    if (config.selected.length >= 12) { setNotice('Você pode selecionar até 12 disciplinas por busca.'); return }
-    update({ ...config, selected: [...config.selected, course.code] }); setQuery('')
+    if (full) return
+    update({ ...config, selected: [...config.selected, course.code] }); search('')
+  }
+  function search(value: string) { setQuery(value); setHighlighted(0) }
+  // Setas escolhem o resultado, Enter adiciona o destacado (o primeiro, se nada mudou) e Esc limpa a busca.
+  function searchKey(event: KeyboardEvent<HTMLInputElement>) {
+    if (event.nativeEvent.isComposing) return
+    if (event.key === 'Escape') { search(''); return }
+    if (!shown.length || !['Enter', 'ArrowDown', 'ArrowUp'].includes(event.key)) return
+    event.preventDefault()
+    if (event.key === 'Enter') { addCourse(shown[highlighted]); return }
+    const next = (highlighted + (event.key === 'ArrowDown' ? 1 : -1) + shown.length) % shown.length
+    setHighlighted(next)
+    document.getElementById(`search-option-${next}`)?.scrollIntoView({ block: 'nearest' })
   }
   function removeCourse(code: string) {
     const locks = { ...config.locks }; delete locks[code]
@@ -152,9 +188,9 @@ function App() {
   // Recebe as disciplinas liberadas da aba Meu Progresso e já monta as grades.
   function sendFromProgress(codes: string[]) {
     if (!dataset) return
-    const selected = codes.filter((code) => period?.courses.some((course) => course.code === code)).slice(0, 12)
+    const selected = codes.filter((code) => period?.courses.some((course) => course.code === code)).slice(0, MAX_COURSES)
     const next = { ...config, selected, locks: {} }
-    update(next); setTab('courses'); setView('planner'); setQuery(''); run(next)
+    update(next); setTab('courses'); setView('planner'); search(''); run(next)
     window.scrollTo({ top: 0 })
   }
   function saveGrade() {
@@ -175,7 +211,7 @@ function App() {
     if (!best || index === 0) return 'Melhor pelos seus critérios'
     const notes: string[] = []
     const dayDiff = item.metrics.days - best.metrics.days
-    if (dayDiff) notes.push(`${Math.abs(dayDiff)} dia${Math.abs(dayDiff) > 1 ? 's' : ''} a ${dayDiff > 0 ? 'mais' : 'menos'}`)
+    if (dayDiff) notes.push(`${plural(Math.abs(dayDiff), 'dia', 'dias')} a ${dayDiff > 0 ? 'mais' : 'menos'}`)
     const gapDiff = item.metrics.gapMinutes - best.metrics.gapMinutes
     if (gapDiff) notes.push(`${gapDiff > 0 ? '+' : '−'}${duration(Math.abs(gapDiff))} de intervalo`)
     if (item.metrics.earliest !== best.metrics.earliest) notes.push(`começa ${time(item.metrics.earliest)}`)
@@ -197,13 +233,14 @@ function App() {
         <button className="text-button source-button" onClick={() => setSourceOpen(true)}><Icon name="info" /><span>Sobre os dados</span></button>
       </div>
     </header>
-    {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={(id) => update({ ...config, period: id, selected: [], locks: {} })} onSend={sendFromProgress} /> : <main className="app-layout">
+    {view === 'progress' ? <Progress offering={dataset} periodId={config.period} onPeriod={changePeriod} onSend={sendFromProgress} /> : <main className="app-layout">
       <div className="page-title">
         <div><h1>{grade ? 'Encontramos seu encaixe' : 'Monte sua grade sem choques'}</h1><p>{grade ? 'Uma turma por disciplina, com todos os encontros no calendário. Clique numa aula para ver os detalhes.' : 'Escolha as disciplinas, bloqueie seus compromissos e compare as grades possíveis.'}</p></div>
         <span className="period-badge"><Icon name="calendar" size={15} />Oferta {period.label} · {period.updatedAt ? `atualizada em ${stamp(period.updatedAt)}` : 'histórica'}</span>
       </div>
       <aside className="planner">
-        <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => { update({ ...config, period: event.target.value, selected: [], locks: {} }); setQuery('') }}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
+        <label className="period-field"><span>Período da oferta</span><select value={config.period} onChange={(event) => changePeriod(event.target.value)}>{dataset.periods.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
+        <div aria-live="polite">{periodNote && <p className="period-note"><Icon name="info" size={16} /><span>{periodNote}</span></p>}</div>
         <div className="planner-tabs" role="tablist" aria-label="Configurar grade">
           <button role="tab" id="tab-courses" aria-selected={tab === 'courses'} aria-controls="planner-panel" onClick={() => setTab('courses')}><Icon name="calendar" size={16} />Disciplinas{config.selected.length > 0 && <span className="tab-count">{config.selected.length}</span>}</button>
           <button role="tab" id="tab-blocks" aria-selected={tab === 'blocks'} aria-controls="planner-panel" onClick={() => setTab('blocks')}><Icon name="lock" size={16} />Bloqueios{config.blocks.length > 0 && <span className="tab-count">{config.blocks.length}</span>}</button>
@@ -211,13 +248,13 @@ function App() {
         </div>
         <div className="planner-content" id="planner-panel" role="tabpanel" aria-labelledby={`tab-${tab}`} key={tab}>
           {tab === 'courses' && <>
-            <label className="search-field"><Icon name="search" /><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Nome ou código da disciplina" aria-label="Buscar disciplina" autoComplete="off" /></label>
-            {query.trim() && <div className="search-results" aria-live="polite"><div className="search-caption">{matches.length ? `${matches.length} disciplina${matches.length === 1 ? '' : 's'} encontrada${matches.length === 1 ? '' : 's'}` : 'Nenhuma disciplina disponível com esse termo'}</div>{matches.slice(0, 12).map((course) => <button key={course.code} className="search-result" onClick={() => addCourse(course)}><span><strong>{course.code}</strong><span>{course.name}</span><small>{course.sections.length} turma{course.sections.length > 1 ? 's' : ''}</small></span><Icon name="plus" /></button>)}{matches.length > 12 && <p className="small-muted">Refine a busca para ver as demais disciplinas.</p>}</div>}
+            <label className="search-field"><Icon name="search" /><input value={query} onChange={(event) => search(event.target.value)} onKeyDown={searchKey} placeholder="Nome ou código da disciplina" autoComplete="off" enterKeyHint="done" role="combobox" aria-label="Buscar disciplina" aria-autocomplete="list" aria-expanded={shown.length > 0} aria-controls="search-options" aria-activedescendant={shown.length ? `search-option-${highlighted}` : undefined} /></label>
+            {query.trim() && <div className="search-results"><div className="search-caption" aria-live="polite">{searchCaption}</div><div id="search-options" role="listbox" aria-label="Disciplinas encontradas">{shown.map((course, index) => <button key={course.code} id={`search-option-${index}`} role="option" aria-selected={index === highlighted} className="search-result" onClick={() => addCourse(course)}><span><strong>{course.code}</strong><span>{course.name}</span><small>{plural(course.sections.length, 'turma', 'turmas')}</small></span><Icon name="plus" /></button>)}</div>{shown.length < matches.length && !full && <p className="small-muted">Refine a busca para ver as demais disciplinas.</p>}</div>}
             <div className="section-label"><span>Suas disciplinas <b>{courses.length}</b></span>{courses.length > 0 && <button className="text-button" onClick={() => update({ ...config, selected: [], locks: {} })}>Limpar</button>}</div>
             {!courses.length ? <div className="selection-empty"><Icon name="plus" size={24} /><p>Adicione sua primeira disciplina</p><small>Busque por nome ou código, como INF1383.</small></div> : <div className="selected-list">{courses.map((course, index) => <article className="selected-course" key={course.code}>
               <div className="course-heading"><span className={`course-dot color-${COLORS[index % COLORS.length]}`} /><strong>{course.code}</strong><span className="credits-tag">{course.sections[0].credits} créd.</span><button className="icon-button remove-course" aria-label={`Remover ${course.code}`} onClick={() => removeCourse(course.code)}><Icon name="close" size={16} /></button></div>
               <p>{course.name}</p>
-              <label className="section-selector"><Icon name={config.locks[course.code] ? 'lock' : 'sliders'} size={14} /><select aria-label={`Turma de ${course.code}`} value={config.locks[course.code] || ''} onChange={(event) => update({ ...config, locks: { ...config.locks, [course.code]: event.target.value } })}><option value="">Qualquer turma · {course.sections.length} opções</option>{course.sections.map((section) => <option key={section.id} value={section.id}>{section.label} · {sectionTimes(section)}{seatTotal(section) !== null && ` · ${seatTotal(section)} vagas`}</option>)}</select></label>
+              <label className="section-selector"><Icon name={config.locks[course.code] ? 'lock' : 'sliders'} size={14} /><select aria-label={`Turma de ${course.code}`} value={config.locks[course.code] || ''} onChange={(event) => update({ ...config, locks: { ...config.locks, [course.code]: event.target.value } })}><option value="">Qualquer turma · {plural(course.sections.length, 'opção', 'opções')}</option>{course.sections.map((section) => <option key={section.id} value={section.id}>{section.label} · {sectionTimes(section)}{seatTotal(section) !== null && ` · ${plural(seatTotal(section)!, 'vaga', 'vagas')}`}</option>)}</select></label>
             </article>)}</div>}
             <div className="tip"><Icon name="info" size={16} /><p>Uma disciplina inclui todos os encontros da turma. Você também pode fixar uma turma específica.</p></div>
           </>}
@@ -247,19 +284,19 @@ function App() {
       <section className="workspace" ref={workspace}>
         <div aria-live="polite" className="announcements">
           {notice && <div className="notice"><Icon name="info" /><span>{notice}</span></div>}
-          {result && !result.grades.length && <div className="no-solution"><div><Icon name="info" /><h3>{result.complete ? 'Não há um encaixe com essas escolhas' : 'A busca precisa de uma seleção menor'}</h3></div>{result.issues.map((issue) => <p key={issue}>{issue}</p>)}<button className="text-button" onClick={() => setTab('blocks')}>Revisar meus bloqueios <Icon name="arrow" size={14} /></button></div>}
+          {result && !result.grades.length && <div className="no-solution"><div><Icon name="info" /><h3>{result.complete ? 'Não há um encaixe com essas escolhas' : 'A busca precisa de uma seleção menor'}</h3></div>{result.issues.map((issue) => <p key={issue}>{issue}</p>)}{config.blocks.length > 0 && <button className="text-button" onClick={() => setTab('blocks')}>Revisar meus bloqueios <Icon name="arrow" size={14} /></button>}</div>}
           {grade && result && stale && <div className="result-status stale-status"><Icon name="refresh" size={16} /><span>Você mudou bloqueios ou preferências. Estas grades ainda são as anteriores.</span><button className="secondary" onClick={() => run()}>Atualizar grades</button></div>}
-          {grade && result && !stale && <div className={`result-status ${result.complete ? '' : 'limited-status'}`}><Icon name={result.complete ? 'check' : 'info'} size={16} /><span>{result.complete ? `Busca concluída · ${result.feasibleCount.toLocaleString('pt-BR')} combinações válidas` : `Busca limitada · ${result.feasibleCount.toLocaleString('pt-BR')} combinações válidas encontradas`}</span><small>{result.complete ? 'Ordenadas pelos seus critérios' : 'O melhor resultado global ainda não foi comprovado'}</small></div>}
+          {grade && result && !stale && <div className={`result-status ${result.complete ? '' : 'limited-status'}`}><Icon name={result.complete ? 'check' : 'info'} size={16} /><span>{result.complete ? `Busca concluída · ${plural(result.feasibleCount, 'combinação válida', 'combinações válidas')}` : `Busca limitada · ${plural(result.feasibleCount, 'combinação válida encontrada', 'combinações válidas encontradas')}`}</span><small>{result.complete ? result.feasibleCount === 1 ? 'A única possível com essas escolhas' : 'Ordenadas pelos seus critérios' : 'O melhor resultado global ainda não foi comprovado'}</small></div>}
         </div>
         {grade && <div className="metrics" key={grade.signature}>
-          <div><span className="metric-icon"><Icon name="calendar" /></span><div><strong>{grade.metrics.days} dias</strong><span>no campus</span></div></div>
+          <div><span className="metric-icon"><Icon name="calendar" /></span><div><strong>{plural(grade.metrics.days, 'dia', 'dias')}</strong><span>no campus</span></div></div>
           <div><span className="metric-icon"><Icon name="clock" /></span><div><strong>{grade.metrics.gapMinutes ? duration(grade.metrics.gapMinutes) : 'Nenhum'}</strong><span>intervalo na semana</span></div></div>
-          <div><span className="metric-icon"><Icon name="spark" /></span><div><strong>{grade.metrics.credits} créditos</strong><span>{courses.length} disciplinas</span></div></div>
+          <div><span className="metric-icon"><Icon name="spark" /></span><div><strong>{plural(grade.metrics.credits, 'crédito', 'créditos')}</strong><span>{plural(courses.length, 'disciplina', 'disciplinas')}</span></div></div>
           <div><span className="metric-icon"><Icon name="clock" /></span><div><strong>{time(grade.metrics.earliest)}–{time(grade.metrics.latest)}</strong><span>primeira e última aula</span></div></div>
         </div>}
-        {result && result.grades.length > 0 && <div className="alternatives"><div className="alternatives-title"><h2>Explore os encaixes</h2><span>{result.grades.length} grades com horários diferentes</span></div><div className="alternative-cards">{result.grades.map((item, index) => <button key={item.signature} className={`alternative ${active === index ? 'chosen-alternative' : ''}`} onClick={() => setActive(index)} aria-pressed={active === index} title={`Pontuação ${item.cost.toFixed(1)} (menor é melhor)`}><span className="alternative-head"><strong>{index === 0 ? 'Mais alinhada' : `Alternativa ${index + 1}`}</strong>{active === index && <Icon name="check" size={15} />}</span><WeekStrip days={gradeDays(item)} /><span className="alternative-times">{time(item.metrics.earliest)}–{time(item.metrics.latest)} · {item.metrics.gapMinutes ? `${duration(item.metrics.gapMinutes)} de intervalo` : 'sem intervalos'}</span><small>{differences(index)}</small></button>)}</div></div>}
+        {result && result.grades.length > 0 && <div className="alternatives"><div className="alternatives-title"><h2>Explore os encaixes</h2><span>{plural(result.grades.length, 'grade possível', 'grades com horários diferentes')}</span></div><div className="alternative-cards">{result.grades.map((item, index) => <button key={item.signature} className={`alternative ${active === index ? 'chosen-alternative' : ''}`} onClick={() => setActive(index)} aria-pressed={active === index} title={`Pontuação ${item.cost.toFixed(1)} (menor é melhor)`}><span className="alternative-head"><strong>{index === 0 ? 'Mais alinhada' : `Alternativa ${index + 1}`}</strong>{active === index && <Icon name="check" size={15} />}</span><WeekStrip days={gradeDays(item)} /><span className="alternative-times">{time(item.metrics.earliest)}–{time(item.metrics.latest)} · {item.metrics.gapMinutes ? `${duration(item.metrics.gapMinutes)} de intervalo` : 'sem intervalos'}</span><small>{differences(index)}</small></button>)}</div></div>}
         <div className="calendar-card">
-          <div className="calendar-toolbar"><h2><Icon name="calendar" />Grade semanal{grade && <span className="calendar-days">{days.size} dias de aula</span>}</h2><div>{grade ? <><button className="text-button" onClick={() => window.print()} title="Imprimir"><Icon name="print" size={16} /><span className="tool-label">Imprimir</span></button><button className="text-button" onClick={saveGrade} title="Salvar grade (JSON)"><Icon name="download" size={16} /><span className="tool-label">Salvar grade</span></button></> : <span className="calendar-hint">Cada bloco é um encontro</span>}</div></div>
+          <div className="calendar-toolbar"><h2><Icon name="calendar" />Grade semanal{grade && <span className="calendar-days">{plural(days.size, 'dia', 'dias')} de aula</span>}</h2><div>{grade ? <><button className="text-button" onClick={() => window.print()} title="Imprimir"><Icon name="print" size={16} /><span className="tool-label">Imprimir</span></button><button className="text-button" onClick={saveGrade} title="Salvar grade (JSON)"><Icon name="download" size={16} /><span className="tool-label">Salvar grade</span></button></> : <span className="calendar-hint">Cada bloco é um encontro</span>}</div></div>
           <div className="calendar-container"><Calendar grade={grade} courses={courses} blocks={config.blocks} onSection={(section, course) => setDetails({ section, course })} />
             {!grade && !busy && !result && !config.blocks.length && <div className="calendar-empty"><div className="empty-calendar-icon"><Icon name="calendar" size={28} /></div><h3>Sua próxima semana começa aqui</h3><p>Adicione disciplinas e bloqueios para encontrar uma grade que faça sentido para você.</p><button className="secondary" onClick={example}>Experimentar um exemplo <Icon name="arrow" size={16} /></button><small>Disciplinas reais da oferta {period.label}</small></div>}
             {busy && <div className="calendar-busy"><div className="spinner" /><strong>Encontrando os melhores encaixes</strong><span>Testando turmas e respeitando seus bloqueios…</span></div>}
@@ -270,7 +307,7 @@ function App() {
       </section>
     </main>}
     <dialog ref={dialog} className="detail-dialog" aria-label={details ? `Detalhes de ${details.course.code}` : 'Sobre os dados'} onCancel={closeDialog} onClick={(event) => { if (event.target === dialog.current) closeDialog() }}><button className="icon-button dialog-close" aria-label="Fechar" onClick={closeDialog}><Icon name="close" /></button>
-      {details && <><span className="eyebrow">{details.course.code} · Oferta {period.label}</span><h2>{details.course.name}</h2><div className="detail-tags"><span>Turma {details.section.label}</span><span>{details.section.credits} créditos</span></div><h3>Todos os encontros desta turma</h3><ul className="meeting-list">{details.section.slots.map((slot) => <li key={`${slot.day}/${slot.start}`}><span>{DAYS[slot.day]}</span><strong>{time(slot.start)}–{time(slot.end)}</strong></li>)}</ul>{details.section.seats && <><h3>Vagas oferecidas por destino</h3><ul className="meeting-list">{details.section.seats.map(([target, seats]) => <li key={target}><span>{target === 'QQC' ? 'QQC · qualquer curso' : target === 'CCI' ? 'CCI · intercâmbio' : target || 'Sem bloqueio'}</span><strong>{seats}</strong></li>)}</ul><p className="small-muted">Total oferecido pela PUC, não quantas ainda estão livres. Na matrícula, cada vaga só vale para o curso ou habilitação de destino.</p></>}<p className="small-muted">A escolha da turma inclui todos esses encontros. {period.updatedAt ? <>Professor e sala: veja no <a href={MICROHORARIO} target="_blank" rel="noreferrer">microhorário</a>.</> : 'Nomes de professores e salas não são exibidos porque a base do case usa identificadores anônimos.'}</p>{!details.course.catalogMatched && <p className="small-muted">Nome abreviado da oferta: esta disciplina não está no catálogo complementar.</p>}</>}
+      {details && <><span className="eyebrow">{details.course.code} · Oferta {period.label}</span><h2>{details.course.name}</h2><div className="detail-tags"><span>Turma {details.section.label}</span><span>{plural(details.section.credits, 'crédito', 'créditos')}</span></div><h3>Todos os encontros desta turma</h3><ul className="meeting-list">{details.section.slots.map((slot) => <li key={`${slot.day}/${slot.start}`}><span>{DAYS[slot.day]}</span><strong>{time(slot.start)}–{time(slot.end)}</strong></li>)}</ul>{details.section.seats && <><h3>Vagas oferecidas por destino</h3><ul className="meeting-list">{details.section.seats.map(([target, seats]) => <li key={target}><span>{target === 'QQC' ? 'QQC · qualquer curso' : target === 'CCI' ? 'CCI · intercâmbio' : target || 'Sem bloqueio'}</span><strong>{seats}</strong></li>)}</ul><p className="small-muted">Total oferecido pela PUC, não quantas ainda estão livres. Na matrícula, cada vaga só vale para o curso ou habilitação de destino.</p></>}<p className="small-muted">A escolha da turma inclui todos esses encontros. {period.updatedAt ? <>Professor e sala: veja no <a href={MICROHORARIO} target="_blank" rel="noreferrer">microhorário</a>.</> : 'Nomes de professores e salas não são exibidos porque a base do case usa identificadores anônimos.'}</p>{!details.course.catalogMatched && <p className="small-muted">Nome abreviado da oferta: esta disciplina não está no catálogo complementar.</p>}</>}
       {sourceOpen && <><span className="eyebrow">Dados e limites</span><h2>Uma oferta real.<br />Um recorte transparente.</h2>
         {period.updatedAt && period.skipped ? <><p>A oferta {period.label} vem do microhorário da PUC-Rio, consultado automaticamente várias vezes ao dia. Última atualização informada pela PUC: <strong>{stamp(period.updatedAt)}</strong>. Os horários podem mudar: confira no microhorário antes da matrícula.</p>
           <div className="source-stats"><div><strong>{period.courses.length.toLocaleString('pt-BR')}</strong><span>disciplinas</span></div><div><strong>{period.courses.reduce((sum, course) => sum + course.sections.length, 0).toLocaleString('pt-BR')}</strong><span>turmas com horário</span></div></div>

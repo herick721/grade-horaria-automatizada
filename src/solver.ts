@@ -93,6 +93,11 @@ export function solve(request: SolveRequest): SolveResult {
 export function normalizeSearch(value: string): string {
   return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('pt-BR').trim()
 }
+/** Separa as disciplinas escolhidas entre as que têm turma na oferta e as que não têm. */
+export function splitOffered(codes: string[], courses: Course[]): { kept: string[]; dropped: string[] } {
+  const offered = new Set(courses.map((course) => course.code))
+  return { kept: codes.filter((code) => offered.has(code)), dropped: codes.filter((code) => !offered.has(code)) }
+}
 export function searchCourses(courses: Course[], query: string): Course[] {
   const terms = normalizeSearch(query).split(/\s+/).filter(Boolean)
   return courses.filter((course) => terms.every((term) => normalizeSearch(`${course.code} ${course.name} ${course.abbreviation}`).includes(term)))
